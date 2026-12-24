@@ -76,3 +76,7 @@ cloud-audit.cjs는 schedule·collection·location·website 네 영역을 독립 
 매각 schemaVersion=1, boards는 소스별 checkedAt·notices를 가진다. 구매 schemaVersion=1, 최상위 checkedAt·notices·recheckCursor를 가진다. 날짜는 KST다.
 
 
+
+## 장애인기업 구매 분류
+
+구매입찰에 장애인기업 참여 가능 공고 카드를 추가했다. 제목 키워드나 수의계약 가능 금액으로 추정 분류하지 않고, 별도 disability-evidence.json에 등록된 원문 참가자격·우대 조건 검토 완료 근거만 표시한다. 근거 등록은 현재 수동 검토이며 자동 원문 판독 완료로 보고하지 않는다. 공고 정정·마감·취소·근거 만료 시 제외하고 PC 5열·모바일 2열 및 기존 카드 크기·URL을 유지한다. 근거 등록 필드와 검증 결과는 DISABILITY-EVIDENCE.md를 따른다. 최초 등록 근거 0건이며 미검증 공고를 부적격으로 판정한 것은 아니다.
