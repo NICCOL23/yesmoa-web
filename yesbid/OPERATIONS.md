@@ -3,7 +3,7 @@ Production consumer: https://yesmoabid.cafe24.com/index.html
 Repository: NICCOL23/yesmoa-web
 Branch: yesbid-notice-feed
 Writable data path: yesbid/notices.json
-Public read URL: https://raw.githubusercontent.com/NICCOL23/yesmoa-web/refs/heads/yesbid-notice-feed/yesbid/notices.json
+Public read URL: https://raw.githubusercontent.com/NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/notices.json
 
 ## Production behavior
 Cafe24 index contains the inline validated client tagged ym-independent-notice-feed.
@@ -40,3 +40,5 @@ Existing schedule is local Codex, daily 08:00–18:00 KST hourly. It requires th
 This removes Cafe24 session dependence, not all source/runner outages.
 Official API keys have not yet been requested. Do not claim a server API collector or laptop-off cloud collection exists.
 Future API migration must verify source access, especially G2B other/private sale coverage, before replacing public-page collection.
+
+Legacy HTML modal sync is disabled when ym-independent-notice-feed exists, so stale index.html rows cannot overwrite the JSON feed.
