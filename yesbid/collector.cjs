@@ -10,7 +10,7 @@ const floor='2026-12-18';
 function computerItem(value){
   const s=String(value??'').replace(/(?:태블릿|테블릿)\s*(?:컴퓨터|PC)?/gi,'');
   if(/폴리염화|PCBs|PCB\s*함유/i.test(s))return false;
-  return /(?<![가-힣])컴퓨터(?![가-힣])|데스크[톱탑]|모니터|노트북|서버|전산장비|전자스크랩|폐회로|회로카드|메인보드|메모리|스토리지|\b(?:PCB|CPU|HDD|SSD|RAM)\b|(?<![A-Za-z0-9가-힣])PC(?![-_A-Za-z0-9])/i.test(s);
+  return /폐컴퓨터|불용컴퓨터|컴퓨터\s*본체|(?<![가-힣])컴퓨터(?![가-힣])|데스크[톱탑]|모니터|노트북|서버|전산장비|전자스크랩|폐회로|회로카드|메인보드|메모리|스토리지|\b(?:PCB|CPU|HDD|SSD|RAM)\b|(?<![A-Za-z0-9가-힣])PC(?![-_A-Za-z0-9])/i.test(s);
 }
 const kst=(now)=>new Date(now+32400000).toISOString().slice(0,16).replace('T',' ');
 const compact=(s)=>s.replace(/[- :]/g,'');
