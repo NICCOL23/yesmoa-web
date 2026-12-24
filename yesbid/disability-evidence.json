@@ -2,10 +2,11 @@
   "schemaVersion": 1,
   "records": [],
   "review": {
-    "checkedAt": "2026-12-24T14:57:25.808Z",
-    "feedCheckedAt": "2026-12-24 23:51",
+    "checkedAt": "2026-12-24T15:13:46.569Z",
+    "feedCheckedAt": "2026-12-25 00:13",
     "noticeCount": 74,
     "directlyConfirmed": 0,
-    "report": "disability-review-latest.json"
+    "mode": "automatic-explicit-clause-v1",
+    "report": "disability-scan-status.json"
   }
 }
