@@ -87,8 +87,9 @@ async function g2b(key,previous,now){
   const call=client(key),checkedAt=kst(now),rows=[],seen=new Set();
   // Seven calendar days per API request; rescan overlapping recent days for revisions.
   const start=Math.max(date(floor,true),now-6*86400000);
-  for(const op of ['getBidPblancListInfoThng02','getBidPblancListInfoEtc02']){
-    const data=await pages(call,'https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/'+op,{type:'json',inqryDiv:1,inqryBgnDt:compact(kst(start).slice(0,10))+'0000',inqryEndDt:compact(checkedAt)});
+  for(const op of ['getBidPblancListInfoThngPPSSrch02','getBidPblancListInfoEtcPPSSrch02']){
+   for(const keyword of ['매각','매도','불하']){
+    const data=await pages(call,'https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/'+op,{type:'json',inqryDiv:1,inqryBgnDt:compact(kst(start).slice(0,10))+'0000',inqryEndDt:compact(checkedAt),bidNtceNm:keyword});
     for(const n of data){
       const id=String(n.bidNtceNo??'')+'-'+String(n.bidNtceOrd??'');if(!n.bidNtceNo)throw Error('Missing G2B ID');seen.add(id);
       const title=String(n.bidNtceNm??'');if(!related.test(title)||!sale.test(title)||rejected.test(title)||/취소/.test(String(n.ntceKindNm)))continue;
@@ -97,6 +98,7 @@ async function g2b(key,previous,now){
       if(publishedAt<floor||date(deadline)<=now)continue;
       rows.push({id,region:'',publishedAt,organization:String(n.ntceInsttNm??''),title,items:title,deadline,url:official(n.bidNtceDtlUrl||n.bidNtceUrl,'www.g2b.go.kr'),disposition:'sale',cancelled:false});
     }
+   }
   }
   return mergeBoard(previous,'g2b',rows,checkedAt,seen);
 }
