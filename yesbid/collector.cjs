@@ -50,7 +50,11 @@ function client(key,fetchImpl=fetch){
       }
       await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));
     }
-    if(!resp.ok)throw Error('API HTTP '+resp.status);
+    if(!resp.ok){
+      let reason='';
+      try{const body=await resp.text();reason=body.match(/\b(?:SERVICE_ACCESS_DENIED_ERROR|SERVICE_KEY_IS_NOT_REGISTERED_ERROR|SERVICE_KEY_IS_NOT_REGISTERED|NOT_REGISTERED_SERVICE_KEY|SERVICE_KEY_IS_NOT_REGISTERED_IN_PROVIDER|SERVICE_KEY_IS_NOT_REGISTERED_IN_PORTAL)\b/)?.[0]||''}catch{}
+      throw Error('API HTTP '+resp.status+(reason?' ('+reason+')':''));
+    }
     let json;try{json=await resp.json();}catch{throw Error('API returned non-JSON');}
     return responseItems(json);
   };
