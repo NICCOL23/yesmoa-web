@@ -1,11 +1,22 @@
 {
-  "checkedAt": "2026-12-24T09:06:27.603Z",
+  "checkedAt": "2026-12-24T11:09:35.397Z",
   "trigger": "workflow_dispatch",
   "checks": [
     {
+      "type": "sale-popup",
+      "width": 1280,
+      "pageCounts": [
+        10,
+        10,
+        6
+      ],
+      "duplicates": 0,
+      "refreshPagePreserved": true
+    },
+    {
       "type": "live",
       "width": 1280,
-      "purchaseCount": 70,
+      "purchaseCount": 74,
       "closingCount": 0,
       "defaultSale": true,
       "resetSale": true,
@@ -33,6 +44,18 @@
         {
           "height": 65,
           "top": 473.359375
+        },
+        {
+          "height": 65,
+          "top": 546.359375
+        },
+        {
+          "height": 65,
+          "top": 546.359375
+        },
+        {
+          "height": 65,
+          "top": 546.359375
         },
         {
           "height": 65,
@@ -45,9 +68,20 @@
       ]
     },
     {
+      "type": "sale-popup",
+      "width": 390,
+      "pageCounts": [
+        10,
+        10,
+        6
+      ],
+      "duplicates": 0,
+      "refreshPagePreserved": true
+    },
+    {
       "type": "live",
       "width": 390,
-      "purchaseCount": 70,
+      "purchaseCount": 74,
       "closingCount": 0,
       "defaultSale": true,
       "resetSale": true,
@@ -58,31 +92,43 @@
       "layout": [
         {
           "height": 63,
-          "top": 339.171875
+          "top": 156.171875
         },
         {
           "height": 63,
-          "top": 339.171875
+          "top": 156.171875
         },
         {
           "height": 63,
-          "top": 410.171875
+          "top": 227.171875
         },
         {
           "height": 63,
-          "top": 410.171875
+          "top": 227.171875
         },
         {
           "height": 63,
-          "top": 481.171875
+          "top": 298.171875
         },
         {
           "height": 63,
-          "top": 481.171875
+          "top": 298.171875
         },
         {
           "height": 63,
-          "top": 552.171875
+          "top": 369.171875
+        },
+        {
+          "height": 63,
+          "top": 369.171875
+        },
+        {
+          "height": 63,
+          "top": 440.171875
+        },
+        {
+          "height": 63,
+          "top": 440.171875
         }
       ]
     },
@@ -113,6 +159,6 @@
   ],
   "errors": [],
   "collectionRun": null,
-  "feedCheckedAt": "2026-12-24 16:14",
+  "feedCheckedAt": "2026-12-24 20:07",
   "status": "passed"
 }
