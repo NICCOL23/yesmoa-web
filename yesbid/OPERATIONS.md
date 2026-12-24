@@ -1,51 +1,57 @@
-# YESBID notice feed
-Production consumer: https://yesmoabid.cafe24.com/index.html
-Repository: NICCOL23/yesmoa-web
-Branch: yesbid-notice-feed
-Writable data path: yesbid/notices.json
-Public read URL: https://raw.githubusercontent.com/NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/notices.json
+# YESBID 공고 수집·게시 운영
 
-## Production behavior
-Cafe24 index contains the inline validated client tagged ym-independent-notice-feed.
-Only the two notice tbody elements and their pre-existing status/check timestamp are replaced.
-All other HTML, layout, original links and the PC 5-column/mobile 2-column card CSS remain untouched.
-The JSON has no credentials. GitHub writes use the connected GitHub tool, never an exposed browser token.
-No Cafe24 login is needed for routine data publication.
-The public page checks data every minute while visible; raw GitHub CDN may lag several minutes.
-If feed loading or validation fails the last embedded/current rows are retained.
-Deadline filtering uses Korea timezone on every successful refresh. New/closing modals retain their existing date sorting.
+운영 홈페이지: https://yesmoabid.cafe24.com/index.html
+저장소: NICCOL23/yesmoa-web
+실행 정의: main 브랜치 .github/workflows
+수집 코드·공개 데이터·점검 보고서: yesbid-notice-feed 브랜치 yesbid/
 
-## Update procedure
-1. Read this file and notices.json with GitHub fetch_file on the exact branch. Keep the fetched blob SHA and complete content.
-2. Search official public Onbid and G2B notices. Use their own visible search forms with posted date from 2026-12-18, sale only. No login to Cafe24. No browser/internal API or security bypass.
-3. Onbid: nationwide movables/disposal sale; inspect notices and underlying item details for computers, components, scrap. PCB must be electronic circuit boards, not PCBs-contaminated material.
-4. G2B: inspect sale, disuse, computer components, PCB/circuit/폐전산/전자스크랩 terms. Exclude purchase, construction, ordinary services and news clipping. An unrelated sale is not a computer sale.
-5. Only verified originals: ID, exact posted date, organization, title, items/quantity, closing time and official HTTPS detail URL. Never substitute scrape time or deadline for posted date.
-6. Per-source board, preserve all fields on search failure. On success merge/deduplicate verified notices, update checkedAt in KST, keep cancelled:true for confirmed cancellations or remove confirmed cancellations. Do not invent a cancellation.
-7. Update notices.json only via GitHub update_file using the fetched SHA. If the SHA conflicts, refetch and merge.
-8. Fetch the file again and verify records/counts. Check public read URL and website rendering when browser access is available. Do not change index.html per run.
-9. Never claim a failed publication is a successful update. Keep old data on upstream failure.
+## 현재 구성
 
-## Schema
-schemaVersion = 1. boards contains at most one entry per source (onbid/g2b).
-Each board: source, checkedAt (YYYY-MM-DD HH:mm, KST), notices array.
-Each notice: id, region, publishedAt (YYYY-MM-DD), organization, title, items, deadline (YYYY-MM-DD HH:mm, KST), url, disposition:"sale", cancelled:boolean.
-No HTML in strings. Dates must be original posting/closing dates, not collection dates.
-Official hosts: www.onbid.co.kr and www.g2b.go.kr.
-An omitted board retains that source's existing website data. Never send an empty array merely because search failed.
-The initial feed contains the nine verified Onbid notices, including the December 24 JCIA 85-item sale. G2B is omitted until a fresh, successful search can validate its computer-related records.
+- 매각: yesbid-notices.yml → collector.cjs → notices.json
+- 구매: yesbid-purchases.yml → purchase-collector.cjs → purchases.json
+- 점검: yesbid-audit.yml → cloud-audit.cjs → audit-latest.json / audit-latest.md
+- 정규 예약은 한국시간 매일 08~18시, 매각 정각·구매 15분·점검 35분이다. cron은 UTC 23,0-9시를 사용한다.
+- 실행은 GitHub Actions에서 하므로 카페24 로그인이나 사용자 PC 실행에 의존하지 않는다. 예약 설정 존재·수동 성공·실제 schedule 성공은 구분한다.
+- 공식 API 키는 승인·연결된 Actions Secrets로 제공한다. 키를 출력하거나 공개 파일·화면 코드에 넣지 않는다.
+- 홈페이지는 보이는 동안 60초마다 피드를 읽는다. renderedAt은 화면 시각, checkedAt은 API 수집 시각이다. GitHub raw CDN 지연도 구분한다.
 
-## Cloud collection setup (2026-12-24)
-Official services approved: Onbid notice list (15157216), Onbid notice item list (15157220), G2B notice information (15129394).
-Workflow: main branch, .github/workflows/yesbid-notices.yml.
-Collector and feed: yesbid-notice-feed branch, yesbid/collector.cjs and yesbid/notices.json.
-ONBID_SERVICE_KEY and G2B_SERVICE_KEY are encrypted repository Actions Secrets. Never print them or store them in code, JSON, logs, or cache.
-Cloud collection and publication verified successfully in GitHub run 51499056251 attempt 2 on 2026-12-24. The hourly schedule is enabled on main. The former local heartbeat f3de01a9-e15f-4451-9e6d-963f84221ade is PAUSED to prevent duplicate writers.
-The intended schedule is hourly 08:00–18:00 Asia/Seoul. GitHub may queue/delay jobs, so this is periodic collection, not a guarantee of exact realtime delivery.
-Source errors preserve that source board and checkedAt. Successful other sources can still publish. A failed job remains marked failed even if one source succeeded.
-Onbid starts from notice publication date 2026-12-18 and opening dates today through 90 days ahead. Generic disuse/equipment notices are inspected through item names, not assumed to contain computers. Items without verifiable computer-related names are not published. Computer-positive item lists refresh hourly. Negative item lists cache for up to seven days, then refresh in bounded background batches; changed notice metadata invalidates cache immediately. New uncached notices are processed first. API quota is bounded per run and incomplete bootstrap resumes from cache.
-G2B scans the last seven calendar days using sale-name queries on goods and other notice search operations. It does not guarantee coverage of private procurement portals, unrelated categories, or computer contents buried only in attachments. Missing closing dates are excluded, never inferred from opening times.
-Collector tests: node yesbid/collector.test.cjs. Client validation: require('./client.cjs').validate(feed).
-The previous local heartbeat is paused; do not re-enable a second data writer without coordinating the cutover.
+## 실패 및 게시 충돌
 
-Legacy HTML modal sync is disabled when ym-independent-notice-feed exists, so stale index.html rows cannot overwrite the JSON feed.
+- 매각·구매·점검은 서로 다른 concurrency 그룹을 사용한다. 다른 종류의 대기 작업이 서로 교체되지 않도록 한다.
+- 게시 시 fetch/rebase 후 push를 최대 3회 시도한다. 실패를 성공으로 기록하지 않는다.
+- API 요청 재시도 외에 구매 전체 수집을 최대 3회 재시도한다. 실패하면 기존 구매 파일을 덮어쓰지 않는다.
+- 매각은 소스별 성공만 반영하고 실패 소스는 기존 자료를 유지한다. 부분 성공은 게시하더라도 실행 실패로 보고한다.
+- API 오류와 정상 조회 결과 0건을 구분한다. 실패를 빈 목록으로 게시하거나 원문 게시일·마감일을 만들어 넣지 않는다.
+
+## 예약 검증 절차
+
+1. Actions event=schedule인지 확인한다. workflow_dispatch는 수동 복구·검증이다.
+2. 수집과 게시 단계가 모두 성공했는지 확인한다. 점검 보고서 passed만으로 수집 성공을 추정하지 않는다.
+3. notices.json 소스별 checkedAt, purchases.json checkedAt과 최신 커밋을 확인한다.
+4. 익명 홈페이지와 피드의 시각·공고·원문 주소를 대조하고 마감·취소 제외를 확인한다.
+5. 수집 시각 정체·연속 실패는 운영 문제로 기록한다. 화면에 과거 자료가 표시된다는 이유로 정상이라고 하지 않는다.
+
+2026-12-24 조사 당시 기존 기록에 schedule 이벤트가 없었다. 정규 예약을 다시 저장하고 동시 실행·재시도·게시 충돌 처리를 보강했다. 같은 날 20:12 KST 임시 예약으로 실제 이벤트를 확인한 후 임시 cron을 제거한다. 결과는 outputs/홈페이지-5가지-수정기록-2026-12-24.md에 기록한다. 확인되지 않은 원인이나 예약 성공을 단정하지 않는다.
+
+## 화면 유지 규칙
+
+- 제목과 중복되는 작은 기관명·설명문을 넣지 않는다. 날짜·문의처·버튼을 유지한다.
+- 검색·기관별·품목별·신규/마감 임박 공고는 10개씩 이전·다음으로 표시한다. 갱신 시 필터와 유효한 현재 페이지를 유지한다.
+- PC 5열·모바일 2열, 기존 카드 크기와 기관 선택 배치를 유지한다. 국방 하위 선택 PC 6열 등 기존 예외도 유지한다.
+- 공통 카드 CSS는 index.html의 ym-institution-component로 관리한다. 통합 전 이름 ym-all-box-components, ym-education-compact-layout으로 덮어쓰기 블록을 추가하지 않는다.
+- 원문 HTTPS 주소·공개 문의처를 임의 변경하지 않는다. 기관 게시판 링크는 현재 공고가 없어도 유지한다.
+- 본문 바로가기: /index.html#ymab-category-boards(매각 입찰), #contents.
+- 운영 화면 수정은 카페24 /index.html, /layout/basic/header.html, /layout/basic/layout.html에서 저장·검증한다. 수집 때마다 화면 전체를 덮어쓰지 않는다.
+- outputs의 index-*·전체소스·교체코드 파일은 복구용 과거 스냅샷이다. 최신 원본으로 재배포하거나 임의 삭제하지 않는다.
+
+## 이용권 보류
+
+1,000원·168시간 이용권은 준비 상태로 보관한다. 서버 신청·로그인/결제 연동·판매 활성화는 개발 완료 후 사용자의 진행 요청까지 보류한다. work/access-service/README.md를 따른다. 공개 상세 비공개 전환도 아직 적용하지 않은 별도 보류 작업이다.
+
+## 공개 피드
+
+- https://raw.githubusercontent.com/NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/notices.json
+- https://raw.githubusercontent.com/NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/purchases.json
+- https://raw.githubusercontent.com/NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/audit-latest.json
+
+매각 schemaVersion=1, boards는 소스별 checkedAt·notices를 가진다. 구매 schemaVersion=1, 최상위 checkedAt·notices·recheckCursor를 가진다. 날짜는 KST다.
