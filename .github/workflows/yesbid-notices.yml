@@ -30,6 +30,7 @@ jobs:
         id: collect
         continue-on-error: true
         env:
+          COLLECTOR_MAX_CALLS: ${{ github.event_name == 'workflow_dispatch' && '200' || '80' }}
           ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
           G2B_SERVICE_KEY: ${{ secrets.G2B_SERVICE_KEY }}
         run: node yesbid/collector.cjs
