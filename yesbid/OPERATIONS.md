@@ -40,12 +40,12 @@ Official services approved: Onbid notice list (15157216), Onbid notice item list
 Workflow: main branch, .github/workflows/yesbid-notices.yml.
 Collector and feed: yesbid-notice-feed branch, yesbid/collector.cjs and yesbid/notices.json.
 ONBID_SERVICE_KEY and G2B_SERVICE_KEY are encrypted repository Actions Secrets. Never print them or store them in code, JSON, logs, or cache.
-The initial rollout is manual until a full successful collection/publication/readback is verified. Do not claim the scheduler is active without checking the workflow's schedule field and run results.
+Cloud collection and publication verified successfully in GitHub run 51499056251 attempt 2 on 2026-12-24. The hourly schedule is enabled on main. The former local heartbeat f3de01a9-e15f-4451-9e6d-963f84221ade is PAUSED to prevent duplicate writers.
 The intended schedule is hourly 08:00–18:00 Asia/Seoul. GitHub may queue/delay jobs, so this is periodic collection, not a guarantee of exact realtime delivery.
 Source errors preserve that source board and checkedAt. Successful other sources can still publish. A failed job remains marked failed even if one source succeeded.
 Onbid starts from notice publication date 2026-12-18 and opening dates today through 90 days ahead. Generic disuse/equipment notices are inspected through item names, not assumed to contain computers. Items without verifiable computer-related names are not published. Item lists are cached 24h; changed notice metadata invalidates cache immediately. API quota is bounded per run and incomplete bootstrap resumes from cache.
 G2B scans the last seven calendar days using sale-name queries on goods and other notice search operations. It does not guarantee coverage of private procurement portals, unrelated categories, or computer contents buried only in attachments. Missing closing dates are excluded, never inferred from opening times.
 Collector tests: node yesbid/collector.test.cjs. Client validation: require('./client.cjs').validate(feed).
-Keep the previous local heartbeat until cloud validation passes; then pause it to avoid two writers.
+The previous local heartbeat is paused; do not re-enable a second data writer without coordinating the cutover.
 
 Legacy HTML modal sync is disabled when ym-independent-notice-feed exists, so stale index.html rows cannot overwrite the JSON feed.
