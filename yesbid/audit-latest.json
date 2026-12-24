@@ -1,0 +1,118 @@
+{
+  "checkedAt": "2026-12-24T09:06:27.603Z",
+  "trigger": "workflow_dispatch",
+  "checks": [
+    {
+      "type": "live",
+      "width": 1280,
+      "purchaseCount": 70,
+      "closingCount": 0,
+      "defaultSale": true,
+      "resetSale": true,
+      "arrows": true,
+      "resultsPosition": true,
+      "filtersPreserved": true,
+      "pagePreserved": true,
+      "layout": [
+        {
+          "height": 65,
+          "top": 473.359375
+        },
+        {
+          "height": 65,
+          "top": 473.359375
+        },
+        {
+          "height": 65,
+          "top": 473.359375
+        },
+        {
+          "height": 65,
+          "top": 473.359375
+        },
+        {
+          "height": 65,
+          "top": 473.359375
+        },
+        {
+          "height": 65,
+          "top": 546.359375
+        },
+        {
+          "height": 65,
+          "top": 546.359375
+        }
+      ]
+    },
+    {
+      "type": "live",
+      "width": 390,
+      "purchaseCount": 70,
+      "closingCount": 0,
+      "defaultSale": true,
+      "resetSale": true,
+      "arrows": true,
+      "resultsPosition": true,
+      "filtersPreserved": true,
+      "pagePreserved": true,
+      "layout": [
+        {
+          "height": 63,
+          "top": 339.171875
+        },
+        {
+          "height": 63,
+          "top": 339.171875
+        },
+        {
+          "height": 63,
+          "top": 410.171875
+        },
+        {
+          "height": 63,
+          "top": 410.171875
+        },
+        {
+          "height": 63,
+          "top": 481.171875
+        },
+        {
+          "height": 63,
+          "top": 481.171875
+        },
+        {
+          "height": 63,
+          "top": 552.171875
+        }
+      ]
+    },
+    {
+      "type": "isolated",
+      "width": 1280,
+      "pageCounts": [
+        10,
+        10,
+        7
+      ],
+      "excludedExpiredCancelledSale": true,
+      "boundary72": true,
+      "refreshPagePreserved": true
+    },
+    {
+      "type": "isolated",
+      "width": 390,
+      "pageCounts": [
+        10,
+        10,
+        7
+      ],
+      "excludedExpiredCancelledSale": true,
+      "boundary72": true,
+      "refreshPagePreserved": true
+    }
+  ],
+  "errors": [],
+  "collectionRun": null,
+  "feedCheckedAt": "2026-12-24 16:14",
+  "status": "passed"
+}
