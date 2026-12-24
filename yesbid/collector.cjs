@@ -3,6 +3,7 @@ const fs=require('node:fs/promises');
 const path=require('node:path');
 require('node:dns').setDefaultResultOrder('ipv4first');
 const {validate,date}=require('./client.cjs');
+const {regionFromAddress}=require('./notice-policy.cjs');
 const related=/컴퓨터|데스크[톱탑]|모니터|노트북|전산장비|정보화기기|컴퓨터\s*부품|전자스크랩|폐회로|회로카드|메인보드|메모리|\b(?:PCB|CPU|HDD|SSD|RAM|PC)\b/i;
 const sale=/매각|매도|불하/;
 const rejected=/구매|구입|임차|임대|용역|유지보수|로봇청소기/;
@@ -111,7 +112,9 @@ async function onbid(key,previous,now,cache={}){
     const deadline=match.map(i=>apiDate(i.cltrBidEndDt)).filter(d=>date(d)>now).sort()[0];
     if(!deadline)continue;
     if(!/^\d+$/.test(String(n.onbidPbancNo))||!/^\d+$/.test(String(n.pbctNo)))throw Error('Missing official link identifiers');
-    result.push({id,region:'',publishedAt,organization:String(n.orgNm??''),title,items:[...new Set(match.map(i=>i.onbidCltrNm))].join(' · ').slice(0,1900),deadline,
+    const addresses=[...new Set(match.map(i=>String(i.cltrAdr||'')).filter(Boolean))];
+    const regions=[...new Set(addresses.map(regionFromAddress).filter(Boolean))];
+    result.push({id,region:regions.join(' '),locationAddress:addresses.join(' · ').slice(0,1900),regionBasis:regions.length?'asset-address':'unknown',publishedAt,organization:String(n.orgNm??''),title,items:[...new Set(match.map(i=>i.onbidCltrNm))].join(' · ').slice(0,1900),deadline,
       url:'https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo='+n.onbidPbancNo+'&pbctNo='+n.pbctNo,disposition:'sale',cancelled:false});
   }
   return mergeBoard(previous,'onbid',result,checkedAt,seen);
@@ -156,3 +159,4 @@ async function run(){
 }
 if(require.main===module)run().catch(()=>{console.error('Collector failed; existing feed retained');process.exitCode=1;});
 module.exports={apiDate,responseItems,client,mergeBoard,onbid,g2b,run,computerItem};
+
