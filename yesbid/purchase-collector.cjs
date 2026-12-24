@@ -8,10 +8,9 @@ const kst=n=>new Date(n+32400000).toISOString().slice(0,16).replace('T',' ');
 const compact=s=>s.replace(/[- :]/g,'');
 const keywords=['컴퓨터','노트북','모니터','전자칠판','전산','정보화','워크스테이션','키보드','마우스','웹캠','헤드셋','프린터','복합기','스캐너','토너','잉크','소프트웨어','라이선스','라이센스','사용권','메모리','SSD','GPU','서버','스토리지','네트워크','스위치','일체형','터치','주변기기'];
 const base='https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/';
-async function pages(call,op,params){let rows=[],total;for(let pageNo=1;pageNo<=100;pageNo++){const result=await call(base+op,{...params,type:'json',numOfRows:100,pageNo});if(total!==undefined&&total!==result.total)throw Error('Changing API result');total=result.total;rows.push(...result.rows);if(rows.length===total)return rows;if(rows.length>total)throw Error('Invalid API count')}throw Error('Pagination limit')}
 function normalize(n,now){
  const title=String(n.bidNtceNm||''),items=[n.purchsObjPrdctList,n.dtilPrdctClsfcNoNm,n.prdctClsfcNoNm].filter(Boolean).join(' · ')||title;
- if(!n.bidNtceNo||/취소/.test(String(n.ntceKindNm))||!n.bidClseDt)return null;
+ if(!n.bidNtceNo||/취소|철회/.test(String(n.ntceKindNm))||!n.bidClseDt)return null;
  const categories=classifyPurchase(title,items);if(!categories.length)return null;
  const url=new URL(n.bidNtceDtlUrl||n.bidNtceUrl);if(url.protocol!=='https:'||url.hostname!=='www.g2b.go.kr')throw Error('Invalid official URL');
  const row={id:n.bidNtceNo+'-'+String(n.bidNtceOrd||'000'),number:String(n.bidNtceNo),order:String(n.bidNtceOrd||'000'),source:'g2b',organization:String(n.dminsttNm||n.ntceInsttNm||''),title,items:items.slice(0,1900),publishedAt:apiDate(n.bidNtceDt,true),deadline:apiDate(n.bidClseDt),url:url.href,disposition:'purchase',cancelled:false,categories};
@@ -26,24 +25,74 @@ function merge(previous,raw,now){
  return [...next.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)||a.deadline.localeCompare(b.deadline));
 }
 async function collect(key,previous,now=Date.now(),options={}){
- const call=options.call||client(key),checkedAt=kst(now),end=checkedAt,begin=kst(now-6*86400000).slice(0,10)+' 00:00';
- const raw=[];
- for(const word of keywords)raw.push(...await pages(call,'getBidPblancListInfoThngPPSSrch02',{inqryDiv:1,inqryBgnDt:compact(begin),inqryEndDt:compact(end),bidNtceNm:word}));
- // Re-read active IDs independently of their title so a renamed cancellation removes the old listing.
- const active=(previous.notices||[]).filter(n=>validPurchase(n,now));const rechecked=new Set();
- for(const n of active){const number=n.number||n.id.replace(/-\d+$/,'');if(rechecked.has(number))continue;rechecked.add(number);raw.push(...await pages(call,'getBidPblancListInfoThng02',{inqryDiv:2,bidNtceNo:number}));}
- const notices=merge(previous,raw,now);
- if(options.regionCache)await enrichRegions(notices,options.regionCall||client(key),options.regionCache,now);
- return {schemaVersion:1,checkedAt,recheckCursor:0,recheckedCount:rechecked.size,notices};
+ const state=options.state||{},request=options.call||client(key);
+ const budget=Math.min(200,Math.max(1,options.maxCalls||Number(process.env.COLLECTOR_MAX_CALLS)||200));let used=0;
+ const remaining=()=>Math.min(budget-used,typeof request.remaining==='function'?request.remaining():Infinity);
+ const call=async(url,params)=>{if(remaining()<=0){const e=Error('API budget exhausted');e.code='API_BUDGET_EXCEEDED';throw e}used++;return request(url,params)};
+ call.remaining=remaining;
+ const number=n=>n.number||n.id.replace(/-\d+$/,'');
+ const known=[...(previous.notices||[]),...(state.quarantined||[])].filter(n=>validPurchase(n,now));
+ const unique=new Map(known.map(n=>[number(n),n]));
+ const baseKey=(previous.checkedAt||'')+'|'+[...(previous.notices||[]),...(state.quarantined||[])].map(number).sort().join(',');
+ if(!state.checkpoint||state.checkpoint.baseKey!==baseKey||now-state.checkpoint.startedAt>86400000){
+  state.checkpoint={version:1,baseKey,startedAt:now,end:kst(now),begin:kst(now-6*86400000).slice(0,10)+' 00:00',searchIndex:0,detailIndex:0,queue:Array.from(unique.keys()),raw:[],unverified:[],task:null};
+ }
+ const cp=state.checkpoint;
+ async function readTask(taskKey,op,params){
+  if(!cp.task)cp.task={key:taskKey,pageNo:1,total:null,rows:[]};
+  const task=cp.task;if(task.key!==taskKey)throw Error('Checkpoint task mismatch');
+  while(task.pageNo<=100){
+   if(remaining()<=0)return null;
+   const result=await call(base+op,{...params,type:'json',numOfRows:100,pageNo:task.pageNo});
+   if(task.total!==null&&task.total!==result.total){cp.task=null;throw Error('Changing API result')}
+   task.total=result.total;task.rows.push(...result.rows);
+   if(task.rows.length===task.total){const rows=task.rows;cp.task=null;return rows}
+   if(task.rows.length>task.total){cp.task=null;throw Error('Invalid API count')}task.pageNo++;
+  }
+  throw Error('Pagination limit');
+ }
+ const progress=status=>({status,startedAt:kst(cp.startedAt),checkedAt:kst(now),searchCompleted:cp.searchIndex,searchTotal:keywords.length,rechecked:cp.detailIndex,recheckTotal:cp.queue.length,unverifiedCount:cp.unverified.length,apiCalls:typeof request.callsUsed==='function'?request.callsUsed():used});
+ try{
+  while(cp.searchIndex<keywords.length){
+   const rows=await readTask('search-'+cp.searchIndex,'getBidPblancListInfoThngPPSSrch02',{inqryDiv:1,inqryBgnDt:compact(cp.begin),inqryEndDt:compact(cp.end),bidNtceNm:keywords[cp.searchIndex]});
+   if(rows===null)return {pending:true,collection:progress('pending')};cp.raw.push(...rows);cp.searchIndex++;
+  }
+  while(cp.detailIndex<cp.queue.length){
+   const id=cp.queue[cp.detailIndex];
+   const rows=await readTask('detail-'+id,'getBidPblancListInfoThng02',{inqryDiv:2,bidNtceNo:id});
+   if(rows===null)return {pending:true,collection:progress('pending')};
+   const exact=rows.filter(n=>String(n.bidNtceNo)===id);
+   if(!exact.length)cp.unverified.push(id);else cp.raw.push(...exact);
+   cp.detailIndex++;
+  }
+ }catch(e){if(e.code==='API_BUDGET_EXCEEDED')return {pending:true,collection:progress('pending')};throw e}
+ const missing=new Set(cp.unverified),completionNow=options.completionNow?options.completionNow():now;
+ const notices=merge({notices:Array.from(unique.values())},cp.raw,completionNow).filter(n=>!missing.has(number(n)));
+ let location={status:'not-checked',checkedAt:null,lastSuccessAt:null,lookups:0,verified:notices.filter(n=>n.region).length,total:notices.length};
+ if(options.regionCache)location=await enrichRegions(notices,options.regionCall||call,options.regionCache,completionNow);
+ state.quarantined=Array.from(unique.values()).filter(n=>missing.has(number(n))&&validPurchase(n,completionNow)).map(n=>({...n,verificationStatus:'unverified',verificationCheckedAt:kst(completionNow)}));
+ const collection={...progress('completed'),checkedAt:kst(completionNow),confirmedCount:notices.length};
+ state.checkpoint=null;
+ return {schemaVersion:1,checkedAt:kst(completionNow),recheckCursor:0,recheckedCount:cp.detailIndex,verification:{confirmedCount:notices.length,unverifiedCount:missing.size},collection,location,notices};
 }
+async function readJSON(file,fallback){try{return JSON.parse(await fs.readFile(file,'utf8'))}catch(e){if(e.code!=='ENOENT')throw e;return fallback}}
+async function writeJSON(file,value){await fs.writeFile(file+'.tmp',JSON.stringify(value,null,2)+'\n');await fs.rename(file+'.tmp',file)}
 async function run(){
  if(!process.env.G2B_SERVICE_KEY)throw Error('Missing G2B secret');
- const file=path.join(__dirname,'purchases.json');let previous={notices:[]};try{previous=JSON.parse(await fs.readFile(file,'utf8'))}catch(e){if(e.code!=='ENOENT')throw e}
- const cacheFile=path.join(__dirname,'institution-cache.json');let regionCache={};try{regionCache=JSON.parse(await fs.readFile(cacheFile,'utf8'))}catch(e){if(e.code!=='ENOENT')throw e}
- const feed=await collect(process.env.G2B_SERVICE_KEY,previous,Date.now(),{regionCache});
- await fs.writeFile(file+'.tmp',JSON.stringify(feed,null,2)+'\n');await fs.rename(file+'.tmp',file);
- await fs.writeFile(cacheFile,JSON.stringify(regionCache));
- console.log('Verified active purchase notices: '+feed.notices.length+'; rechecked active IDs: '+feed.recheckedCount+'; verified locations: '+feed.notices.filter(n=>n.region).length);
+ const file=path.join(__dirname,'purchases.json'),stateFile=path.join(__dirname,'purchase-state.json'),cacheFile=path.join(__dirname,'institution-cache.json'),statusFile=path.join(__dirname,'purchase-status.json');
+ const previous=await readJSON(file,{notices:[]}),state=await readJSON(stateFile,{}),regionCache=await readJSON(cacheFile,{});
+ let publish=false;
+ try{
+  const feed=await collect(process.env.G2B_SERVICE_KEY,previous,Date.now(),{regionCache,state,completionNow:Date.now});
+  await writeJSON(stateFile,state);await writeJSON(cacheFile,regionCache);
+  const status={schemaVersion:1,checkedAt:kst(Date.now()),collection:{...feed.collection,lastSuccessAt:feed.pending?(previous.checkedAt||null):feed.checkedAt},location:feed.pending?(previous.location||{status:'not-checked',checkedAt:null}):feed.location};
+  await writeJSON(statusFile,status);
+  if(feed.pending)console.log('Purchase collection pending; checkpoint saved; previous feed retained. Rechecked '+feed.collection.rechecked+'/'+feed.collection.recheckTotal);
+  else{await writeJSON(file,feed);publish=true;console.log('Verified active purchase notices: '+feed.notices.length+'; rechecked active IDs: '+feed.recheckedCount+'; unverified withheld: '+feed.verification.unverifiedCount+'; location status: '+feed.location.status+'; verified locations: '+feed.location.verified)}
+ }catch(e){
+  await writeJSON(stateFile,state);await writeJSON(cacheFile,regionCache);
+  await writeJSON(statusFile,{schemaVersion:1,checkedAt:kst(Date.now()),collection:{status:'failed',lastSuccessAt:previous.checkedAt||null,error:e.message},location:previous.location||{status:'not-checked',checkedAt:null}});throw e;
+ }finally{if(process.env.GITHUB_OUTPUT)await fs.appendFile(process.env.GITHUB_OUTPUT,'publish='+String(publish)+'\n')}
 }
 if(require.main===module)run().catch(e=>{console.error('Purchase collection failed; previous feed retained: '+e.message);process.exitCode=1});
 module.exports={normalize,merge,collect};
