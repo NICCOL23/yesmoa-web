@@ -82,7 +82,8 @@ async function onbid(key,previous,now,cache={}){
     resultType:'json',cltrTypeCd:'0003',prptDivCd:'0007,0010,0005,0004,0002,0003,0006,0008,0011,0013',dspsMthodCd:'0001',
     opbdDtStart:compact(today),opbdDtEnd:compact(kst(now+90*86400000).slice(0,10)),pbancYmdStart:compact(floor),pbancYmdEnd:compact(today)
   });
-  const result=[],seen=new Set();
+  const result=[],seen=new Set();let negativeRefreshes=0;
+  notices.sort((a,b)=>Number(Boolean(cache[String(a.pbancMngNo)]))-Number(Boolean(cache[String(b.pbancMngNo)])));
   console.log('onbid: '+notices.length+' notice records; '+Object.keys(cache).length+' cached item lists');
   for(const n of notices){
     const id=String(n.pbancMngNo??'');if(!id)throw Error('Missing Onbid ID');
@@ -95,8 +96,13 @@ async function onbid(key,previous,now,cache={}){
     if(!related.test(title)&&!/불용|물품|장비|전자|폐기|고철|잡품/.test(title))continue;
     const fingerprint=JSON.stringify(n),old=cache[id];
     let items;
-    if(old?.fingerprint===fingerprint&&now-old.checked<24*3600000)items=old.items;
+    const same=old?.fingerprint===fingerprint;
+    const positive=same&&old.items.some(i=>computerItem(i.onbidCltrNm));
+    const age=same?now-old.checked:Infinity;
+    const deferNegative=same&&!positive&&age>=7*86400000&&negativeRefreshes>=20;
+    if(same&&(age<(positive?3600000:7*86400000)||deferNegative))items=old.items;
     else {
+      if(same&&!positive)negativeRefreshes++;
       items=await pages(call,'https://apis.data.go.kr/B010003/OnbidPbancCltrDtlSrvc2/getPbancCltrInf2',{resultType:'json',pbancMngNo:id});
       cache[id]={fingerprint,checked:now,items};
     }
