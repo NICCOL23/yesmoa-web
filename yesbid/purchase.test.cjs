@@ -13,3 +13,5 @@ test('latest cancellation, expiry and sale revisions remove earlier purchase; de
  for(const patch of [{ntceKindNm:'취소공고'},{bidClseDt:'2026-12-24 14:00'},{bidNtceNm:'컴퓨터 매각'}])assert.equal(merge({notices:first},[{...base,...patch,bidNtceOrd:'001'}],now).length,0);
  const revised=merge({notices:first},[{...base,bidNtceOrd:'001',bidNtceNm:'노트북 구매'}],now);assert.equal(revised.length,1);assert.equal(revised[0].order,'001');assert.equal(revised[0].disposition,'purchase');
 });
+
+test('homonyms and equipment categories stay separate',()=>{for(const title of ['실험용 마우스 연간 구매','CrlOri:CD1(ICR) 마우스','모니터링 시스템 구매','전류량 모니터링 분전반','네트워크분석기 구매','3D프린터 구매','구조해석 소프트웨어 유지 및 지원서비스'])assert.deepEqual(classifyPurchase(title),[]);assert.ok(!classifyPurchase('AI 딥러닝 서버 구매','컴퓨터서버').includes('pc'));assert.ok(classifyPurchase('AI 딥러닝 서버 구매','컴퓨터서버').includes('network'))});
