@@ -3,11 +3,13 @@
   "boards": [
     {
       "source": "onbid",
-      "checkedAt": "2026-12-24 20:05",
+      "checkedAt": "2026-12-24 20:36",
       "notices": [
         {
           "id": "202612-47103-00",
-          "region": "",
+          "region": "전남 광주",
+          "locationAddress": "전남광주통합특별시 나주시 빛가람동 272 (재)전남정보문화산업진흥원",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-24",
           "organization": "(재)전라남도정보문화산업진흥원",
           "title": "(재)전남정보문화산업진흥원 불용물품 매각 전자입찰 3차 재공고",
@@ -19,7 +21,9 @@
         },
         {
           "id": "202612-47154-00",
-          "region": "",
+          "region": "경기",
+          "locationAddress": "경기도 용인시 수지구 성복동 772",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-24",
           "organization": "성서초등학교",
           "title": "성서초등학교 불용물품(전원공급장치 등) 매각 전자입찰 공고",
@@ -31,7 +35,9 @@
         },
         {
           "id": "202612-47240-00",
-          "region": "",
+          "region": "대구",
+          "locationAddress": "대구광역시 중구 달성동 147-2 대구경북혈액원",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-24",
           "organization": "대한적십자사대구경북혈액원",
           "title": "2026년도 2차 대구경북혈액원 불용품(혈액냉장고 외 41건) 매각(재공고)",
@@ -43,7 +49,9 @@
         },
         {
           "id": "202612-47242-00",
-          "region": "",
+          "region": "경기",
+          "locationAddress": "경기도 화성시 동탄구 청계동 549 행정실",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-24",
           "organization": "무봉초등학교",
           "title": "무봉초등학교 공기청정기 외 2건 매각 전자입찰 공고",
@@ -55,7 +63,9 @@
         },
         {
           "id": "202612-47271-00",
-          "region": "",
+          "region": "서울",
+          "locationAddress": "서울특별시 광진구 자양동 870 로켓그로스 (쿠팡물류창고)",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-24",
           "organization": "파산재단(대전회생법원관할)",
           "title": "버터플라잉(주) 비품 매각공고 [산리오 문구세트, 노트북, 5부 청바지, 간절기 밴딩츄리닝 등]",
@@ -67,7 +77,9 @@
         },
         {
           "id": "202612-47297-00",
-          "region": "",
+          "region": "부산",
+          "locationAddress": "부산광역시 강서구 대저2동 2350-1 김해 공군기지",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-24",
           "organization": "공군종합보급창",
           "title": "(재공고)'26년 폐처리 회로카드 조립체(PCB) 매각",
@@ -79,7 +91,9 @@
         },
         {
           "id": "202612-47313-00",
-          "region": "",
+          "region": "충남",
+          "locationAddress": "충청남도 계룡시 신도안면 남선리 공군본부 공군지능정보체계관리단",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-24",
           "organization": "공군본부",
           "title": "불용 전산장비 매각",
@@ -91,7 +105,9 @@
         },
         {
           "id": "202612-47333-00",
-          "region": "",
+          "region": "경북",
+          "locationAddress": "경상북도 경주시 시래동 729-1 경주여자정보고등학교",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-24",
           "organization": "경주여자정보고등학교",
           "title": "경주여자정보고등학교 불용물품 매각 전자입찰 입찰(컴퓨터, 모니터)",
@@ -103,7 +119,9 @@
         },
         {
           "id": "202612-46905-00",
-          "region": "",
+          "region": "대전",
+          "locationAddress": "대전광역시 중구 목달동 89",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-23",
           "organization": "산서초등학교",
           "title": "산서초등학교 불용물품(데스크톱컴퓨터 외 3종) 매각 전자입찰 공고",
@@ -115,7 +133,9 @@
         },
         {
           "id": "202612-46974-00",
-          "region": "",
+          "region": "충남",
+          "locationAddress": "충청남도 계룡시 신도안면 남선리 1318",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-23",
           "organization": "용남중학교",
           "title": "용남중학교 불용물품[컴퓨터 및 프로젝터 등] 매각 전자입찰 공고",
@@ -127,7 +147,9 @@
         },
         {
           "id": "202612-47014-00",
-          "region": "",
+          "region": "인천",
+          "locationAddress": "인천광역시 강화군 강화읍 남산리 38-1 우진빌딩 3층",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-23",
           "organization": "인천광역시사회서비스원 강화종합재가센터",
           "title": "불용물품(데스크탑 등 40종) 매각 입찰 재공고",
@@ -139,7 +161,9 @@
         },
         {
           "id": "202612-47046-00",
-          "region": "",
+          "region": "경남",
+          "locationAddress": "경상남도 통영시 북신동 338 충무고등학교 행정실",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-23",
           "organization": "충무고등학교",
           "title": "20296년 충무고등학교 불용정보화기기 매각 전자입찰공고",
@@ -163,7 +187,9 @@
         },
         {
           "id": "202612-47075-00",
-          "region": "",
+          "region": "대전",
+          "locationAddress": "대전광역시 서구 관저동 1152 대전선암초등학교 행정실",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-23",
           "organization": "대전광역시서부교육청 대전선암초등학교",
           "title": "대전선암초등학교 불용물품(데스크톱 외 1종) 매각 전자입찰 공고",
@@ -175,7 +201,9 @@
         },
         {
           "id": "202612-47167-00",
-          "region": "",
+          "region": "전북",
+          "locationAddress": "전북특별자치도 정읍시 상평동 1802 국립전북기상과학관",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-23",
           "organization": "전주기상지청",
           "title": "전주기상지청 국립전북기상과학관 불용품(비디오서버 등) 매각 재공고(5회)",
@@ -187,7 +215,9 @@
         },
         {
           "id": "202601-53771-00",
-          "region": "",
+          "region": "부산",
+          "locationAddress": "부산광역시 기장군 정관읍 방곡리 409",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-22",
           "organization": "부산광역시해운대교육지원청 부산중앙중학교",
           "title": "부산중앙중학교 불용물품(노트북컴퓨터, 네트워크스위치 및 모니터) 매각 전자입찰 공고",
@@ -199,7 +229,9 @@
         },
         {
           "id": "202612-44805-00",
-          "region": "",
+          "region": "경기",
+          "locationAddress": "경기도 수원시 영통구 매탄동 1247 1층 시설창고,4층 컴퓨터실",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-22",
           "organization": "경기도교육청 매탄고등학교",
           "title": "매탄고등학교 불용물품(노트북컴퓨터 외 3종) 매각 전자입찰 공고",
@@ -211,7 +243,9 @@
         },
         {
           "id": "202612-46718-00",
-          "region": "",
+          "region": "경기",
+          "locationAddress": "경기도 가평군 가평읍 읍내리 608-5",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-22",
           "organization": "경기도 가평군",
           "title": "불용품(전산장비 등) 매각 입찰 공고",
@@ -223,7 +257,9 @@
         },
         {
           "id": "202612-46884-00",
-          "region": "",
+          "region": "경기",
+          "locationAddress": "경기도 군포시 금정동 875-6 흥진중학교",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-22",
           "organization": "흥진중학교",
           "title": "흥진중학교 불용물품 및 고철 매각 입찰 공고",
@@ -235,7 +271,9 @@
         },
         {
           "id": "202612-46918-00",
-          "region": "",
+          "region": "경기",
+          "locationAddress": "경기도 수원시 영통구 이의동 1088-23",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-22",
           "organization": "수원외국어고등학교",
           "title": "2026년 수원외고 학교 불용물품(컴퓨터 및 전자제품) 매각 긴급공고",
@@ -247,7 +285,9 @@
         },
         {
           "id": "202612-46223-00",
-          "region": "",
+          "region": "부산",
+          "locationAddress": "부산광역시 남구 문현동 303-3",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-21",
           "organization": "대양고등학교",
           "title": "대양고등학교 노후 실험실습 교육기자재 매각 전자입찰 공고",
@@ -259,7 +299,9 @@
         },
         {
           "id": "202612-46489-00",
-          "region": "",
+          "region": "부산",
+          "locationAddress": "부산광역시 부산진구 가야동 464-99",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-21",
           "organization": "부산광역시교육청 학교행정지원본부",
           "title": "부산광역시교육청학교행정지원본부 불용 정보화기기 매각 전자입찰 재공고",
@@ -271,7 +313,9 @@
         },
         {
           "id": "202612-46635-01",
-          "region": "",
+          "region": "강원",
+          "locationAddress": "강원특별자치도 춘천시 봉의동 15 강원특별자치도소방본부 종합상황실",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-21",
           "organization": "강원특별자치도",
           "title": "2026년 하반기 강원소방본부 불용물품(컴퓨터서버 등 6종 29점) 매각 공고",
@@ -283,7 +327,9 @@
         },
         {
           "id": "202612-46716-00",
-          "region": "",
+          "region": "부산",
+          "locationAddress": "부산광역시 금정구 부곡동 351-1 1층 행정실",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-21",
           "organization": "부산대학교사범대학부설고등학교",
           "title": "2026년 부산사대부고 불용물품(데스크톱컴퓨터 외 4종) 매각 공고",
@@ -295,7 +341,9 @@
         },
         {
           "id": "202612-46733-00",
-          "region": "",
+          "region": "대전",
+          "locationAddress": "대전광역시 서구 도마동 163-11 대전삼육초등학교",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-21",
           "organization": "대전삼육초등학교",
           "title": "대전삼육초등학교 불용물품 (데스크톱컴퓨터 및 모니터) 매각",
@@ -307,7 +355,9 @@
         },
         {
           "id": "202612-46753-00",
-          "region": "",
+          "region": "서울",
+          "locationAddress": "서울특별시 송파구 가락동 600",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-21",
           "organization": "서울특별시농수산식품공사",
           "title": "불용물품 매각 전자입찰 공고(스토리지장치)",
@@ -319,7 +369,9 @@
         },
         {
           "id": "202612-46488-00",
-          "region": "",
+          "region": "대전",
+          "locationAddress": "대전광역시 서구 관저동 1141 행정실",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-18",
           "organization": "대전금동초등학교",
           "title": "대전금동초등학교 불용물품(데스크톱컴퓨터 외2종) 매각 전자입찰 공고",
@@ -331,7 +383,9 @@
         },
         {
           "id": "202612-46499-00",
-          "region": "",
+          "region": "경기",
+          "locationAddress": "경기도 오산시 수청동 632 1층 물품보관실",
+          "regionBasis": "asset-address",
           "publishedAt": "2026-12-18",
           "organization": "매홀고등학교",
           "title": "매홀고등학교 불용물품(노트북컴퓨터) 매각 전자입찰 공고",
@@ -345,7 +399,7 @@
     },
     {
       "source": "g2b",
-      "checkedAt": "2026-12-24 20:05",
+      "checkedAt": "2026-12-24 20:36",
       "notices": []
     }
   ]
