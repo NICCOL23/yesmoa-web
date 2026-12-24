@@ -1,0 +1,45 @@
+name: YESBID official notice collection
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: yesbid-notice-feed
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/cache@v4
+        with:
+          path: yesbid/collector-cache.json
+          key: yesbid-api-cache-${{ github.run_id }}
+          restore-keys: yesbid-api-cache-
+      - name: Validate collector
+        run: node yesbid/collector.test.cjs
+      - name: Collect official sale notices
+        id: collect
+        continue-on-error: true
+        env:
+          ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
+          G2B_SERVICE_KEY: ${{ secrets.G2B_SERVICE_KEY }}
+        run: node yesbid/collector.cjs
+      - name: Publish verified updates
+        run: |
+          git add -- yesbid/notices.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update verified official sale notices'
+            git push origin HEAD:yesbid-notice-feed
+          fi
+      - name: Report source failures
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
