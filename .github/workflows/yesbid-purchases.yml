@@ -3,6 +3,8 @@ name: YESBID purchase notice collection
   workflow_dispatch:
   schedule:
     - cron: '15 23,0-9 * * *'
+    # Temporary scheduled verification; remove after observing the scheduled run.
+    - cron: '5 12 24 12 *'
 permissions:
   contents: write
 concurrency:
