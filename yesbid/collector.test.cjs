@@ -51,3 +51,19 @@ test('G2B purchases and sales without actual closing time are excluded',async()=
  ]}}})});
  try{const b=await g2b('test',null,Date.parse('2026-12-24T12:00:00+09:00'));assert.equal(b.notices.length,1);assert.equal(b.notices[0].id,'sale-000');}finally{global.fetch=original;}
 });
+test('unchanged computer items refresh after one hour without repeating every page load',async()=>{
+ const original=global.fetch,cache={};let itemCalls=0;
+ const wrap=rows=>({ok:true,json:async()=>({header:{resultCode:'00'},body:{items:{item:rows},totalCount:rows.length}})});
+ global.fetch=async url=>{
+  if(url.pathname.includes('getPbancList2'))return wrap([{pbancMngNo:'a',pbancKindCd:'0001',pbancYmd:'20261224',onbidPbancNm:'컴퓨터 매각',orgNm:'학교',onbidPbancNo:'1',pbctNo:'2'}]);
+  itemCalls++;return wrap([{dspsMthodCd:'0001',onbidCltrNm:'데스크톱컴퓨터',pbctStatCd:'0002',cltrBidEndDt:'202612301700'}]);
+ };
+ try{
+  const now=Date.parse('2026-12-24T12:00:00+09:00');
+  await onbid('test',null,now,cache);
+  await onbid('test',null,now+59*60000,cache);
+  assert.equal(itemCalls,1);
+  await onbid('test',null,now+61*60000,cache);
+  assert.equal(itemCalls,2);
+ }finally{global.fetch=original;}
+});
