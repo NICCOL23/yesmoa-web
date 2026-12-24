@@ -1,5 +1,5 @@
 name: YESBID cloud verification
-on:
+'on':
   workflow_dispatch:
   schedule:
     - cron: '35 23,0-9 * * *'
@@ -7,7 +7,7 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: yesbid-notice-feed
+  group: yesbid-website-audit
   cancel-in-progress: false
 jobs:
   verify:
@@ -37,7 +37,13 @@ jobs:
               git config user.name 'github-actions[bot]'
               git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
               git commit -m 'Save cloud website verification report'
-              git push origin HEAD:yesbid-notice-feed
+              for attempt in 1 2 3; do
+              git fetch origin yesbid-notice-feed
+              git rebase origin/yesbid-notice-feed
+              if git push origin HEAD:yesbid-notice-feed; then break; fi
+              if [ "$attempt" -eq 3 ]; then exit 1; fi
+              sleep $((attempt * 2))
+            done
             fi
           fi
       - uses: actions/upload-artifact@v4
