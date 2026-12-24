@@ -22,6 +22,8 @@ jobs:
           node-version: '24'
       - name: Install browser test tools
         run: npm install --no-save --package-lock=false playwright@1.57.0
+      - name: Verify independent audit stages
+        run: node --test yesbid/audit-stages.test.cjs
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Verify live website and isolated fixtures
@@ -53,3 +55,4 @@ jobs:
           path: yesbid/audit-output
           if-no-files-found: ignore
           retention-days: 7
+
