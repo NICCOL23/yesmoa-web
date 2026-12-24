@@ -3,7 +3,7 @@
   "boards": [
     {
       "source": "onbid",
-      "checkedAt": "2026-12-24 12:20",
+      "checkedAt": "2026-12-24 12:24",
       "notices": [
         {
           "id": "202612-47103-00",
@@ -23,7 +23,7 @@
           "publishedAt": "2026-12-24",
           "organization": "성서초등학교",
           "title": "성서초등학교 불용물품(전원공급장치 등) 매각 전자입찰 공고",
-          "items": "인터엠 카세트덱 PC-9335AD · 모티브씨앤씨 액정모니터 MT-191T",
+          "items": "모티브씨앤씨 액정모니터 MT-191T",
           "deadline": "2027-01-04 17:00",
           "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920771&pbctNo=10134317",
           "disposition": "sale",
@@ -126,6 +126,18 @@
           "cancelled": false
         },
         {
+          "id": "202612-47167-00",
+          "region": "",
+          "publishedAt": "2026-12-23",
+          "organization": "전주기상지청",
+          "title": "전주기상지청 국립전북기상과학관 불용품(비디오서버 등) 매각 재공고(5회)",
+          "items": "비디오서버, 통합관리서버, 파워앰프 등",
+          "deadline": "2026-12-29 10:00",
+          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920804&pbctNo=10134386",
+          "disposition": "sale",
+          "cancelled": false
+        },
+        {
           "id": "202601-53771-00",
           "region": "",
           "publishedAt": "2026-12-22",
@@ -150,30 +162,6 @@
           "cancelled": false
         },
         {
-          "id": "202612-46670-00",
-          "region": "",
-          "publishedAt": "2026-12-22",
-          "organization": "반송초등학교",
-          "title": "반송초등학교 불용물품(텔레비전, 태블릿 등 12건) 매각 전자입찰 공고",
-          "items": "삼성전자 태블릿컴퓨터 VN/SM-T580, OctaCore(1.6GHz) · 삼성전자 태블릿컴퓨터 VN/SM-P615N, QuadCore(2.3GHz)+QuadCore(1.7GHz) · 삼성전자 태블릿컴퓨터 CN/SM-T505N, QuadCore(2.0GHz+1.8GHz · Lenovo 태블릿컴퓨터 (CN)ZA7R0169KR, Qualcomm Snapdragon 662/OctaCore(2.0GHz+1.8GHz) · 포유디지탈 태블릿컴퓨터 (CN)EGS104P, OctaCore(2.0GHz+2.0GHz)",
-          "deadline": "2026-12-28 16:00",
-          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920278&pbctNo=10133321",
-          "disposition": "sale",
-          "cancelled": false
-        },
-        {
-          "id": "202612-46678-00",
-          "region": "",
-          "publishedAt": "2026-12-22",
-          "organization": "매안초등학교",
-          "title": "매안초등학교 불용물품(태블릿컴퓨터) 매각 전자입찰 재공고(4차)",
-          "items": "삼성전자 VN/SM-T720NZSAKOO, OctaCore(2.0GHz,1.7GHz) 태블릿컴퓨터 · APPLE CN/MR7K2KH/A, Apple A10 태블릿컴퓨터 · LG CN/LG-V755, Snapdragon 617(1.5GHz) 태블릿컴퓨터",
-          "deadline": "2026-12-31 15:00",
-          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920295&pbctNo=10133290",
-          "disposition": "sale",
-          "cancelled": false
-        },
-        {
           "id": "202612-46718-00",
           "region": "",
           "publishedAt": "2026-12-22",
@@ -182,30 +170,6 @@
           "items": "불용물품(전산장비)",
           "deadline": "2026-12-29 18:00",
           "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920326&pbctNo=10133356",
-          "disposition": "sale",
-          "cancelled": false
-        },
-        {
-          "id": "202612-46871-00",
-          "region": "",
-          "publishedAt": "2026-12-22",
-          "organization": "경기도교육청 덕계고등학교",
-          "title": "덕계고등학교 불용물품(태블릿PC 외 3종) 매각 공고",
-          "items": "태블릿pc, 태블릿충전함, TV, 잉크젯프린터",
-          "deadline": "2026-12-28 17:00",
-          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920479&pbctNo=10133724",
-          "disposition": "sale",
-          "cancelled": false
-        },
-        {
-          "id": "202612-46877-00",
-          "region": "",
-          "publishedAt": "2026-12-22",
-          "organization": "덕산고등학교",
-          "title": "덕산고등학교 불용물품 [전자칠판] 매각 전자입찰 공고",
-          "items": "한성컴퓨터 인터랙티브화이트보드 인터랙티브화이트보드, 한성컴퓨터, Smarter 86, 218cm,  IR센서/손터치/LED",
-          "deadline": "2026-12-28 16:00",
-          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920494&pbctNo=10133704",
           "disposition": "sale",
           "cancelled": false
         },
@@ -294,6 +258,18 @@
           "cancelled": false
         },
         {
+          "id": "202612-46753-00",
+          "region": "",
+          "publishedAt": "2026-12-21",
+          "organization": "서울특별시농수산식품공사",
+          "title": "불용물품 매각 전자입찰 공고(스토리지장치)",
+          "items": "스토리지 장치",
+          "deadline": "2026-12-28 23:59",
+          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920381&pbctNo=10133509",
+          "disposition": "sale",
+          "cancelled": false
+        },
+        {
           "id": "202612-46076-00",
           "region": "",
           "publishedAt": "2026-12-18",
@@ -340,24 +316,12 @@
           "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920135&pbctNo=10132877",
           "disposition": "sale",
           "cancelled": false
-        },
-        {
-          "id": "onbid-2026-1100-065265",
-          "region": "서울",
-          "publishedAt": "2026-12-18",
-          "organization": "강동구 자원순환센터",
-          "title": "2027년 폐휴대폰·폐노트북·폐태블릿 매각 재공고",
-          "items": "폐휴대폰·폐노트북·폐태블릿 200kg 단가계약",
-          "deadline": "2026-12-24 18:00",
-          "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?onbidCltrno=2084223&onbidPbancNo=920135&pbctCdtnNo=6328894&pbctNo=10132877",
-          "disposition": "sale",
-          "cancelled": false
         }
       ]
     },
     {
       "source": "g2b",
-      "checkedAt": "2026-12-24 12:20",
+      "checkedAt": "2026-12-24 12:24",
       "notices": []
     }
   ]
