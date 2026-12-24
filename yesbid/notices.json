@@ -3,7 +3,7 @@
   "boards": [
     {
       "source": "onbid",
-      "checkedAt": "2026-12-24 12:24",
+      "checkedAt": "2026-12-24 20:01",
       "notices": [
         {
           "id": "202612-47103-00",
@@ -30,6 +30,18 @@
           "cancelled": false
         },
         {
+          "id": "202612-47240-00",
+          "region": "",
+          "publishedAt": "2026-12-24",
+          "organization": "대한적십자사대구경북혈액원",
+          "title": "2026년도 2차 대구경북혈액원 불용품(혈액냉장고 외 41건) 매각(재공고)",
+          "items": "센트론메디칼, 프레지우니우스카비, 대우루컴즈 등 채혈혼합기, 채혈침대, 컴퓨터 등 CM760, CompoCouch, G3FF8 등",
+          "deadline": "2026-12-29 18:00",
+          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920837&pbctNo=10134516",
+          "disposition": "sale",
+          "cancelled": false
+        },
+        {
           "id": "202612-47242-00",
           "region": "",
           "publishedAt": "2026-12-24",
@@ -50,6 +62,42 @@
           "items": "버터플라잉(주) 비품 매각공고 [산리오 문구세트, 노트북, 5부 청바지, 간절기 밴딩츄리닝   등]",
           "deadline": "2027-01-08 18:00",
           "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920899&pbctNo=10134578",
+          "disposition": "sale",
+          "cancelled": false
+        },
+        {
+          "id": "202612-47297-00",
+          "region": "",
+          "publishedAt": "2026-12-24",
+          "organization": "공군종합보급창",
+          "title": "(재공고)'26년 폐처리 회로카드 조립체(PCB) 매각",
+          "items": "폐처리 회로카드 조립체(PCB)",
+          "deadline": "2026-12-30 16:00",
+          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920905&pbctNo=10134602",
+          "disposition": "sale",
+          "cancelled": false
+        },
+        {
+          "id": "202612-47313-00",
+          "region": "",
+          "publishedAt": "2026-12-24",
+          "organization": "공군본부",
+          "title": "불용 전산장비 매각",
+          "items": "불용 전산장비 매각",
+          "deadline": "2027-01-04 10:00",
+          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920921&pbctNo=10134713",
+          "disposition": "sale",
+          "cancelled": false
+        },
+        {
+          "id": "202612-47333-00",
+          "region": "",
+          "publishedAt": "2026-12-24",
+          "organization": "경주여자정보고등학교",
+          "title": "경주여자정보고등학교 불용물품 매각 전자입찰 입찰(컴퓨터, 모니터)",
+          "items": " 컴퓨터 및 모니터 ",
+          "deadline": "2027-01-04 10:00",
+          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920970&pbctNo=10134799",
           "disposition": "sale",
           "cancelled": false
         },
@@ -270,18 +318,6 @@
           "cancelled": false
         },
         {
-          "id": "202612-46076-00",
-          "region": "",
-          "publishedAt": "2026-12-18",
-          "organization": "한솔고등학교",
-          "title": "한솔고등학교 정보화기기 매각 전자입찰 공고",
-          "items": "엘지전자,한성컴퓨터,에이텍,포유디지탈 외 데스크톱컴퓨터,모니터,노트북,테블릿,프린터 한성컴퓨터/HGDF-IS25F02TV0 외",
-          "deadline": "2026-12-24 16:00",
-          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=919685&pbctNo=10131969",
-          "disposition": "sale",
-          "cancelled": false
-        },
-        {
           "id": "202612-46488-00",
           "region": "",
           "publishedAt": "2026-12-18",
@@ -304,24 +340,12 @@
           "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920145&pbctNo=10132852",
           "disposition": "sale",
           "cancelled": false
-        },
-        {
-          "id": "202612-46518-00",
-          "region": "",
-          "publishedAt": "2026-12-18",
-          "organization": "환경에너지솔루션(주)",
-          "title": "[강동구 자원순환센터] 2027년 재활용품(폐휴대폰,폐노트북,폐태블릿) 매각 입찰공고",
-          "items": "강동구 자원순환센터 폐휴대폰, 폐노트북, 폐태블릿",
-          "deadline": "2026-12-24 18:00",
-          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920135&pbctNo=10132877",
-          "disposition": "sale",
-          "cancelled": false
         }
       ]
     },
     {
       "source": "g2b",
-      "checkedAt": "2026-12-24 12:24",
+      "checkedAt": "2026-12-24 20:01",
       "notices": []
     }
   ]
