@@ -27,7 +27,7 @@ function client(key,fetchImpl=fetch){
   let calls=0;
   const decoded=key.includes('%')?decodeURIComponent(key):key;
   return async(base,params)=>{
-    if(++calls>80)throw Error('Per-run API budget exceeded');
+    if(++calls>80)throw Error('Per-run API budget exceeded; cached items resume next run');
     const url=new URL(base);Object.entries({...params,serviceKey:decoded}).forEach(([k,v])=>url.searchParams.set(k,String(v)));
     let resp;try{resp=await fetchImpl(url,{signal:AbortSignal.timeout(25000)});}catch{throw Error('API network failure');}
     if(!resp.ok)throw Error('API HTTP '+resp.status);
@@ -65,10 +65,11 @@ async function onbid(key,previous,now,cache={}){
     const publishedAt=apiDate(n.pbancYmd,true);if(publishedAt<floor)continue;
     // Inspect generic disuse/equipment notices too, even when the title omits computers.
     const title=String(n.onbidPbancNm??'');
+    if(n.cltrBidEndDt&&date(apiDate(n.cltrBidEndDt))<=now)continue;
     if(!related.test(title)&&!/불용|물품|장비|전자|폐기|고철|잡품/.test(title))continue;
     const fingerprint=JSON.stringify(n),old=cache[id];
     let items;
-    if(old?.fingerprint===fingerprint&&now-old.checked<6*3600000)items=old.items;
+    if(old?.fingerprint===fingerprint&&now-old.checked<24*3600000)items=old.items;
     else {
       items=await pages(call,'https://apis.data.go.kr/B010003/OnbidPbancCltrDtlSrvc2/getPbancCltrInf2',{resultType:'json',pbancMngNo:id});
       cache[id]={fingerprint,checked:now,items};
