@@ -34,7 +34,7 @@ async function collect(key,previous,now=Date.now(),options={}){
  const known=[...(previous.notices||[]),...(state.quarantined||[])].filter(n=>validPurchase(n,now));
  const unique=new Map(known.map(n=>[number(n),n]));
  const baseKey=(previous.checkedAt||'')+'|'+[...(previous.notices||[]),...(state.quarantined||[])].map(number).sort().join(',');
- if(!state.checkpoint||state.checkpoint.baseKey!==baseKey||now-state.checkpoint.startedAt>86400000){
+ if(!state.checkpoint||state.checkpoint.version!==1||state.checkpoint.baseKey!==baseKey||now-state.checkpoint.startedAt>86400000){
   state.checkpoint={version:1,baseKey,startedAt:now,end:kst(now),begin:kst(now-6*86400000).slice(0,10)+' 00:00',searchIndex:0,detailIndex:0,queue:Array.from(unique.keys()),raw:[],unverified:[],task:null};
  }
  const cp=state.checkpoint;
