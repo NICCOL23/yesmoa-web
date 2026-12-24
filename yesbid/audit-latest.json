@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-24T13:50:30.481Z",
-  "trigger": "workflow_dispatch",
+  "checkedAt": "2026-12-24T16:44:19.751Z",
+  "trigger": "schedule",
   "checks": [
     {
       "type": "sale-popup",
@@ -27,43 +27,39 @@
       "layout": [
         {
           "height": 65,
-          "top": 473.359375
+          "top": 347.359375
         },
         {
           "height": 65,
-          "top": 473.359375
+          "top": 347.359375
         },
         {
           "height": 65,
-          "top": 473.359375
+          "top": 347.359375
         },
         {
           "height": 65,
-          "top": 473.359375
+          "top": 347.359375
         },
         {
           "height": 65,
-          "top": 473.359375
+          "top": 347.359375
         },
         {
           "height": 65,
-          "top": 546.359375
+          "top": 420.359375
         },
         {
           "height": 65,
-          "top": 546.359375
+          "top": 420.359375
         },
         {
           "height": 65,
-          "top": 546.359375
+          "top": 420.359375
         },
         {
           "height": 65,
-          "top": 546.359375
-        },
-        {
-          "height": 65,
-          "top": 546.359375
+          "top": 420.359375
         }
       ]
     },
@@ -137,65 +133,53 @@
       "checkedAtUnchanged": true
     },
     {
-      "type": "isolated",
-      "width": 1280,
-      "pageCounts": [
-        10,
-        10,
-        7
-      ],
-      "excludedExpiredCancelledSale": true,
-      "boundary72": true,
-      "refreshPagePreserved": true
-    },
-    {
       "type": "offline-expiry",
       "width": 390,
       "initialFetchFailed": true,
       "expiredRemoved": true,
       "validKept": true,
       "checkedAtUnchanged": true
-    },
-    {
-      "type": "isolated",
-      "width": 390,
-      "pageCounts": [
-        10,
-        10,
-        7
-      ],
-      "excludedExpiredCancelledSale": true,
-      "boundary72": true,
-      "refreshPagePreserved": true
     }
   ],
   "errors": [
-    "schedule: No scheduled collection run found",
-    "collection: failed",
-    "location: not-checked"
+    "location: blocked",
+    "website: isolated 1280: page.waitForFunction: Timeout 75000ms exceeded.; isolated 390: page.waitForFunction: Timeout 75000ms exceeded."
   ],
-  "collectionRun": null,
-  "feedCheckedAt": "2026-12-24 21:06",
+  "collectionRun": {
+    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51608429060",
+    "status": "completed",
+    "conclusion": "success",
+    "createdAt": "2026-12-24T14:50:20Z"
+  },
+  "feedCheckedAt": "2026-12-25 00:45",
   "sections": {
     "schedule": {
-      "status": "failed",
-      "error": "No scheduled collection run found"
+      "status": "completed",
+      "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51608429060",
+      "conclusion": "success",
+      "createdAt": "2026-12-24T14:50:20Z"
     },
     "collection": {
-      "status": "failed",
-      "checkedAt": "2026-12-24 22:49",
-      "lastSuccessAt": "2026-12-24 21:06",
-      "feedCheckedAt": "2026-12-24 21:06",
+      "status": "completed",
+      "checkedAt": "2026-12-25 00:45",
+      "lastSuccessAt": "2026-12-25 00:45",
+      "feedCheckedAt": "2026-12-25 00:45",
       "count": 74,
       "unverifiedCount": 0
     },
     "location": {
-      "status": "not-checked",
-      "reason": "Location metadata missing"
+      "status": "blocked",
+      "checkedAt": "2026-12-25 00:45",
+      "lastSuccessAt": null,
+      "lookups": 1,
+      "unavailable": true,
+      "errorCode": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+      "verified": 0,
+      "total": 74
     },
     "website": {
-      "status": "passed",
-      "checks": 8
+      "status": "failed",
+      "error": "isolated 1280: page.waitForFunction: Timeout 75000ms exceeded.; isolated 390: page.waitForFunction: Timeout 75000ms exceeded."
     }
   },
   "status": "partial"
