@@ -1,6 +1,16 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict');
-const {apiDate,responseItems,client,mergeBoard,onbid,g2b}=require('./collector.cjs');
+const {apiDate,responseItems,client,mergeBoard,onbid,g2b,computerItem}=require('./collector.cjs');
+test('manufacturer names, audio model numbers, tablets and chemical PCB are not computer goods',()=>{
+ for(const name of ['한성컴퓨터 인터랙티브화이트보드','인터엠 카세트덱 PC-9335AD','태블릿컴퓨터','태블릿PC','PCBs 함유 폐변압기','로봇청소기'])assert.equal(computerItem(name),false,name);
+ for(const name of ['데스크톱컴퓨터','컴퓨터19대','삼보컴퓨터 액정모니터','폐노트북','폐회로기판 PCB','컴퓨터 부품 CPU'])assert.equal(computerItem(name),true,name);
+});
+test('legacy item URL and API notice URL resolve to one sale notice',()=>{
+ const fields={publishedAt:'2026-12-24',deadline:'2026-12-30 17:00'};
+ const old={...fields,id:'legacy',url:'https://www.onbid.co.kr/item?onbidCltrno=3&onbidPbancNo=1&pbctNo=2'};
+ const fresh={...fields,id:'official',url:'https://www.onbid.co.kr/notice?onbidPbancNo=1&pbctNo=2'};
+ assert.deepEqual(mergeBoard({notices:[old]},'onbid',[fresh],'2026-12-24 12:00').notices,[fresh]);
+});
 test('official date conversion rejects invalid dates and missing deadlines',()=>{
  assert.equal(apiDate('202612301700'),'2026-12-30 17:00');
  assert.equal(apiDate('2026-12-24 10:00:00',true),'2026-12-24');
