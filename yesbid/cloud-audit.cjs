@@ -2,6 +2,7 @@
 const fs=require('node:fs/promises'),path=require('node:path'),assert=require('node:assert/strict');
 const {chromium}=require('playwright');
 const {validPurchase}=require('./purchase-rules.cjs');
+const {runStages}=require('./audit-stages.cjs');
 const site='https://yesmoabid.cafe24.com/index.html';
 const base='https://raw.githubusercontent.com/NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/';
 const report={checkedAt:new Date().toISOString(),trigger:process.env.GITHUB_EVENT_NAME||'manual',checks:[],errors:[]};
@@ -25,8 +26,8 @@ async function live(browser,width,purchases){const context=await browser.newCont
  for(const kind of ['purchase','sale']){await page.locator('#ym-custom-form [name=kind]').selectOption(kind);assert.equal((await state(page)).position,kind==='sale'?'ymab-category-boards':'ym-purchase-bids');const rows=await allRows(page,'#ym-custom-results article','#ym-custom-pagination');assert.equal(rows.length,new Set(rows.map(n=>n.id)).size);assert(rows.every(n=>end(n)>Date.now()));assert(rows.every((n,i)=>!i||rows[i-1].publishedAt>=n.publishedAt));if(kind==='purchase')assert(rows.every(n=>!/매각|불용|취소|철회/.test(n.title)))}
  await page.locator('#ym-custom-form button[type=reset]').click();await page.waitForTimeout(50);assert.equal(await page.locator('#ym-custom-form [name=kind]').inputValue(),'sale');
  for(const selector of ['#ymab-category-boards>.ym-clean-cards>a','#ym-purchase-bids [data-purchase-category]']){const cards=page.locator(selector),count=await cards.count();for(let i=0;i<count;i++){const card=cards.nth(i),href=await card.getAttribute('href');assert.equal(await card.evaluate(e=>getComputedStyle(e.querySelector('.ym-card-toggle')||e,'::after').content),'"▼"');await card.click();assert.equal(await card.getAttribute('aria-expanded'),'true');assert.equal(await card.evaluate(e=>getComputedStyle(e.querySelector('.ym-card-toggle')||e,'::after').content),'"▲"');await card.click();assert.equal(await card.getAttribute('aria-expanded'),'false');assert.equal(await card.getAttribute('href'),href)}}
- await page.locator('[data-yb-purchase-list]').click();const all=await allRows(page,'#yb-purchase-notices-dialog article','#yb-purchase-notices-dialog nav');const expected=purchases.notices.filter(usable).map(n=>n.id).sort();assert.deepEqual(all.map(n=>n.id).sort(),expected);await page.locator('[data-purchase-close]').click();
- await page.locator('[data-yb-purchase-closing]').click();const closing=await allRows(page,'#yb-purchase-notices-dialog article','#yb-purchase-notices-dialog nav');assert(closing.every(n=>end(n)>Date.now()&&end(n)<=Date.now()+72*3600000));assert(closing.every((n,i)=>!i||closing[i-1].deadline<=n.deadline));assert.deepEqual(closing.map(n=>n.id).sort(),purchases.notices.filter(n=>usable(n)&&end(n)<=Date.now()+72*3600000).map(n=>n.id).sort());await page.locator('[data-purchase-close]').click();
+ await page.locator('[data-yb-purchase-list]').click();const all=await allRows(page,'#yb-purchase-notices-dialog article','#yb-purchase-notices-dialog nav');if(purchases){const expected=purchases.notices.filter(usable).map(n=>n.id).sort();assert.deepEqual(all.map(n=>n.id).sort(),expected)}await page.locator('[data-purchase-close]').click();
+ await page.locator('[data-yb-purchase-closing]').click();const closing=await allRows(page,'#yb-purchase-notices-dialog article','#yb-purchase-notices-dialog nav');assert(closing.every(n=>end(n)>Date.now()&&end(n)<=Date.now()+72*3600000));assert(closing.every((n,i)=>!i||closing[i-1].deadline<=n.deadline));if(purchases)assert.deepEqual(closing.map(n=>n.id).sort(),purchases.notices.filter(n=>usable(n)&&end(n)<=Date.now()+72*3600000).map(n=>n.id).sort());await page.locator('[data-purchase-close]').click();
  await page.locator('#ym-custom-form [name=kind]').selectOption('purchase');await page.locator('#ym-custom-form [name=query]').fill('구매');await page.locator('#ym-custom-form [name=category]').selectOption('network');await page.locator('#ym-custom-form [name=period]').selectOption('week');await page.locator('#ym-custom-form [name=sort]').selectOption('closing');if(await page.locator('#ym-custom-pagination').isVisible()&&await page.locator('#ym-custom-pagination').getByRole('button',{name:'다음',exact:true}).isEnabled())await page.locator('#ym-custom-pagination').getByRole('button',{name:'다음',exact:true}).click();const before=await state(page);await refreshed(page,'#ym-custom-search',before.stamp);const after=await state(page);assert.deepEqual(after.values,before.values);assert.equal(after.page,before.page);assert.equal(after.position,'ym-purchase-bids');
  await noDuplicateLabels(page);const layout=await page.locator('#ym-custom-results article').evaluateAll(es=>es.map(e=>({height:e.getBoundingClientRect().height,top:e.getBoundingClientRect().top})));if(layout.length){assert(Math.abs(layout[0].height-(width>800?65:63))<=1);const inRow=layout.filter(e=>e.top===layout[0].top).length;assert.equal(inRow,Math.min(width>800?5:2,layout.length))}
  report.checks.push({type:'live',width,purchaseCount:all.length,closingCount:closing.length,defaultSale:true,resetSale:true,arrows:true,resultsPosition:true,filtersPreserved:true,pagePreserved:true,layout});
@@ -47,7 +48,39 @@ async function offlineExpiry(browser,width,source){
  report.checks.push({type:'offline-expiry',width,initialFetchFailed:true,expiredRemoved:true,validKept:true,checkedAtUnchanged:true});
  }finally{await context.close()}
 }
-async function schedule(){if(!process.env.GITHUB_TOKEN)return;const r=await json('https://api.github.com/repos/NICCOL23/yesmoa-web/actions/workflows/yesbid-purchases.yml/runs?event=schedule&per_page=5',{Authorization:'Bearer '+process.env.GITHUB_TOKEN,'X-GitHub-Api-Version':'2022-11-28'});const latest=r.workflow_runs?.[0];report.collectionRun=latest?{url:latest.html_url,status:latest.status,conclusion:latest.conclusion,createdAt:latest.created_at}:null;if(process.env.GITHUB_EVENT_NAME==='schedule'){assert(latest,'No scheduled collection run found');assert.equal(latest.conclusion,'success');assert(Date.now()-Date.parse(latest.created_at)<120*60000,'Scheduled collection is stale')}}
-async function run(){await fs.mkdir(path.join(__dirname,'audit-output'),{recursive:true});let browser;try{await schedule();const purchases=await json(base+'purchases.json?v='+Date.now());report.feedCheckedAt=purchases.checkedAt;browser=await chromium.launch();let source;for(const width of [1280,390])source=await live(browser,width,purchases);for(const width of [1280,390]){await offlineExpiry(browser,width,source);await isolated(browser,width,source)}}catch(e){report.errors.push(e.message);process.exitCode=1}finally{await browser?.close();report.status=report.errors.length?'failed':'passed';await fs.writeFile(path.join(__dirname,'audit-latest.json'),JSON.stringify(report,null,2)+'\n');const markdown='# 예스비드 서버 점검\n\n- 확인 시각: '+report.checkedAt+'\n- 결과: '+report.status+'\n- 수집 확인: '+(report.feedCheckedAt||'미확인')+'\n- 통과 항목: '+report.checks.length+'\n'+report.errors.map(e=>'- 실패: '+e).join('\n')+'\n';await fs.writeFile(path.join(__dirname,'audit-latest.md'),markdown);if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,markdown);console.log(markdown)}}run();
-
+async function schedule(){
+ if(!process.env.GITHUB_TOKEN)return {status:'not-checked',reason:'Missing Actions read token'};
+ const r=await json('https://api.github.com/repos/NICCOL23/yesmoa-web/actions/workflows/yesbid-purchases.yml/runs?event=schedule&per_page=5',{Authorization:'Bearer '+process.env.GITHUB_TOKEN,'X-GitHub-Api-Version':'2022-11-28'});
+ const latest=r.workflow_runs?.[0];report.collectionRun=latest?{url:latest.html_url,status:latest.status,conclusion:latest.conclusion,createdAt:latest.created_at}:null;
+ assert(latest,'No scheduled collection run found');assert.equal(latest.conclusion,'success');assert(Date.now()-Date.parse(latest.created_at)<120*60000,'Scheduled collection is stale');
+ return {status:'passed',...report.collectionRun};
+}
+async function run(){
+ await fs.mkdir(path.join(__dirname,'audit-output'),{recursive:true});let browser,purchases,source;
+ try{
+  const result=await runStages({
+   schedule,
+   collection:async()=>{
+    purchases=await json(base+'purchases.json?v='+Date.now());report.feedCheckedAt=purchases.checkedAt;
+    const status=await json(base+'purchase-status.json?v='+Date.now());
+    return {status:status.collection.status,checkedAt:status.collection.checkedAt||status.checkedAt,lastSuccessAt:status.collection.lastSuccessAt,feedCheckedAt:purchases.checkedAt,count:purchases.notices.length,unverifiedCount:purchases.verification?.unverifiedCount||0};
+   },
+   location:async()=>purchases?.location||{status:'not-checked',reason:'Location metadata missing'},
+   website:async()=>{
+    browser=await chromium.launch();const failures=[];
+    for(const width of [1280,390])try{source=await live(browser,width,purchases)}catch(e){failures.push('live '+width+': '+e.message)}
+    if(source)for(const width of [1280,390]){try{await offlineExpiry(browser,width,source)}catch(e){failures.push('offline '+width+': '+e.message)}try{await isolated(browser,width,source)}catch(e){failures.push('isolated '+width+': '+e.message)}}
+    if(failures.length)throw Error(failures.join('; '));return {status:'passed',checks:report.checks.length};
+   }
+  });
+  Object.assign(report,result);if(result.status!=='passed')process.exitCode=1;
+ }catch(e){report.errors.push(e.message);report.status='failed';process.exitCode=1}
+ finally{
+  await browser?.close();await fs.writeFile(path.join(__dirname,'audit-latest.json'),JSON.stringify(report,null,2)+'\n');
+  const names={schedule:'예약',collection:'구매 수집',location:'소재지 조회',website:'PC·모바일 화면'};
+  const markdown='# 예스비드 서버 점검\n\n- 확인 시각: '+report.checkedAt+'\n- 전체 결과: '+report.status+'\n'+Object.entries(report.sections||{}).map(([name,s])=>'- '+names[name]+': '+s.status+(s.error?' ('+s.error+')':'')+(s.errorCode?' ('+s.errorCode+')':'')).join('\n')+'\n- 화면 통과 항목: '+report.checks.length+'\n'+report.errors.map(e=>'- 확인 필요: '+e).join('\n')+'\n';
+  await fs.writeFile(path.join(__dirname,'audit-latest.md'),markdown);if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,markdown);console.log(markdown);
+ }
+}
+run();
 
