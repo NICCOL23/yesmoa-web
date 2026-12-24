@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-24T14:17:17.979Z",
+  "checks": [
+    {
+      "type": "scroll-stability",
+      "width": 1280,
+      "before": {
+        "reads": 60,
+        "writes": 0,
+        "monotonic": true,
+        "heightChange": 0,
+        "pinned": true,
+        "menuTop": 109,
+        "headerBottom": 101
+      },
+      "after": {
+        "reads": 0,
+        "writes": 0,
+        "monotonic": true,
+        "heightChange": 0,
+        "pinned": true,
+        "menuTop": 109,
+        "headerBottom": 101
+      }
+    },
+    {
+      "type": "scroll-stability",
+      "width": 390,
+      "before": {
+        "reads": 60,
+        "writes": 0,
+        "monotonic": true,
+        "heightChange": 0,
+        "pinned": true,
+        "menuTop": 78,
+        "headerBottom": 70
+      },
+      "after": {
+        "reads": 0,
+        "writes": 0,
+        "monotonic": true,
+        "heightChange": 0,
+        "pinned": true,
+        "menuTop": 78,
+        "headerBottom": 70
+      }
+    }
+  ],
+  "errors": [],
+  "status": "passed"
+}
