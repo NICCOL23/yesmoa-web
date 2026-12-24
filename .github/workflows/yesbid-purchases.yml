@@ -11,7 +11,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,12 +24,13 @@ jobs:
           path: |
             yesbid/institution-cache.json
             yesbid/purchase-state.json
+            yesbid/disability-scan-state.json
           key: yesbid-purchase-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             yesbid-purchase-state-v2-
             yesbid-institution-locations-
       - name: Verify purchase rules
-        run: node --test --test-isolation=none yesbid/purchase.test.cjs yesbid/notice-policy.test.cjs yesbid/recheck-region.test.cjs yesbid/purchase-cycle.test.cjs yesbid/audit-stages.test.cjs
+        run: node --test --test-isolation=none yesbid/purchase.test.cjs yesbid/notice-policy.test.cjs yesbid/recheck-region.test.cjs yesbid/purchase-cycle.test.cjs yesbid/audit-stages.test.cjs yesbid/disability-evidence.test.cjs yesbid/disability-scanner.test.mjs
       - name: Collect active IT purchase notices
         id: collect
         env:
@@ -42,18 +43,33 @@ jobs:
             echo "::warning::Purchase API temporarily unavailable; retrying collection"
             sleep $((attempt * 10))
           done
+      - name: Install official document readers
+        id: document_tools
+        if: always()
+        timeout-minutes: 4
+        run: |
+          npm ci --prefix yesbid --ignore-scripts --no-audit --no-fund
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-kor
+      - name: Verify disability enterprise clauses in official attachments
+        id: disability_scan
+        if: always() && steps.document_tools.outcome == 'success'
+        timeout-minutes: 7
+        run: node yesbid/disability-scanner.mjs
       - uses: actions/cache/save@v4
         if: always()
         with:
           path: |
             yesbid/institution-cache.json
             yesbid/purchase-state.json
+            yesbid/disability-scan-state.json
           key: yesbid-purchase-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Publish collection status and completed purchase snapshot
         if: always()
         run: |
           if [ -f yesbid/purchase-status.json ]; then git add -- yesbid/purchase-status.json; fi
           if [ "${{ steps.collect.outputs.publish }}" = "true" ]; then git add -- yesbid/purchases.json; fi
+          if [ "${{ steps.disability_scan.outcome }}" = "success" ]; then git add -- yesbid/disability-evidence.json yesbid/disability-scan-status.json; fi
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
