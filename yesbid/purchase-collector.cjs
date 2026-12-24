@@ -17,7 +17,7 @@ function normalize(n,now){
 }
 function merge(previous,raw,now){
  const latest=new Map();for(const n of raw){if(!n.bidNtceNo)continue;const old=latest.get(n.bidNtceNo);if(!old||Number(n.bidNtceOrd)>=Number(old.bidNtceOrd))latest.set(n.bidNtceNo,n)}
- const next=new Map((previous.notices||[]).filter(n=>!latest.has(n.number||n.id.replace(/-\d+$/,''))&&validPurchase(n,now)).map(n=>[n.number||n.id,n]));
+ const next=new Map((previous.notices||[]).filter(n=>!latest.has(n.number||n.id.replace(/-\d+$/,''))&&validPurchase(n,now)).map(n=>[n.number||n.id,{...n,categories:classifyPurchase(n.title,n.items)}]));
  for(const [number,n] of latest){const row=normalize(n,now);if(row)next.set(number,row)}
  return [...next.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)||a.deadline.localeCompare(b.deadline));
 }
