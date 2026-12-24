@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24 20:07",
-  "recheckCursor": 20,
+  "checkedAt": "2026-12-24 20:52",
+  "recheckCursor": 0,
+  "recheckedCount": 74,
   "notices": [
     {
       "id": "R26BK01921708-000",
@@ -18,7 +19,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "7004910",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01923702-000",
@@ -36,7 +41,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "B350021",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01924568-000",
@@ -54,7 +63,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "7008263",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01923348-000",
@@ -71,7 +84,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "B550589",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01923848-000",
@@ -89,7 +106,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "B090021",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01924488-000",
@@ -106,7 +127,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "Z010258",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922773-000",
@@ -123,7 +148,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "4641000",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01924134-000",
@@ -140,7 +169,11 @@
       "cancelled": false,
       "categories": [
         "pc"
-      ]
+      ],
+      "institutionCode": "7000903",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01923927-000",
@@ -157,7 +190,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "Z010652",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01923253-000",
@@ -174,7 +211,11 @@
       "cancelled": false,
       "categories": [
         "laptop"
-      ]
+      ],
+      "institutionCode": "C661000",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01924022-000",
@@ -191,7 +232,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "7000974",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01923639-000",
@@ -208,7 +253,11 @@
       "cancelled": false,
       "categories": [
         "laptop"
-      ]
+      ],
+      "institutionCode": "Z037954",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01924495-000",
@@ -225,7 +274,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "7007844",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922092-000",
@@ -243,7 +296,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "C100208",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919930-001",
@@ -260,7 +317,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "7008200",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01921703-000",
@@ -277,7 +338,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "7002053",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01921725-000",
@@ -294,7 +359,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "7002053",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01921826-000",
@@ -311,7 +380,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "C738500",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922340-000",
@@ -328,7 +401,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "1613436",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919274-000",
@@ -345,7 +422,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "C100208",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01921684-000",
@@ -362,7 +443,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "7002262",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922690-000",
@@ -380,7 +465,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "7006575",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922857-000",
@@ -397,7 +486,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "Z004651",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01920009-001",
@@ -415,7 +508,11 @@
       "categories": [
         "pc",
         "monitor"
-      ]
+      ],
+      "institutionCode": "Z015444",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922888-000",
@@ -432,7 +529,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "7003452",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922386-000",
@@ -449,7 +550,11 @@
       "cancelled": false,
       "categories": [
         "pc"
-      ]
+      ],
+      "institutionCode": "7002246",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922911-000",
@@ -466,7 +571,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "Z015416",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922287-000",
@@ -484,7 +593,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "4291000",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922266-000",
@@ -502,7 +615,11 @@
       "categories": [
         "pc",
         "network"
-      ]
+      ],
+      "institutionCode": "7000830",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01917889-002",
@@ -520,7 +637,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "Z063706",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01921698-000",
@@ -539,7 +660,11 @@
         "pc",
         "monitor",
         "network"
-      ]
+      ],
+      "institutionCode": "7007739",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922627-000",
@@ -556,7 +681,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "6410000",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01923049-000",
@@ -573,7 +702,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "6410000",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922115-000",
@@ -591,7 +724,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "Z004843",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01920138-000",
@@ -609,7 +746,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "Z009998",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919393-000",
@@ -626,7 +767,11 @@
       "cancelled": false,
       "categories": [
         "pc"
-      ]
+      ],
+      "institutionCode": "Z010622",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01917189-000",
@@ -643,7 +788,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "C015350",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01922704-000",
@@ -660,7 +809,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "B550234",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01920360-000",
@@ -677,7 +830,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "7002262",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01920548-000",
@@ -694,7 +851,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "B553023",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919422-000",
@@ -711,7 +872,11 @@
       "cancelled": false,
       "categories": [
         "laptop"
-      ]
+      ],
+      "institutionCode": "B553455",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01920175-000",
@@ -728,7 +893,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "7004123",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01920796-000",
@@ -746,7 +915,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "7007778",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919120-000",
@@ -764,7 +937,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "6111558",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919010-000",
@@ -781,7 +958,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "Z056977",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01906357-000",
@@ -798,7 +979,11 @@
       "cancelled": false,
       "categories": [
         "pc"
-      ]
+      ],
+      "institutionCode": "7801240",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919605-001",
@@ -816,7 +1001,11 @@
       "categories": [
         "pc",
         "monitor"
-      ]
+      ],
+      "institutionCode": "7002248",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01918722-000",
@@ -834,7 +1023,11 @@
       "categories": [
         "pc",
         "parts"
-      ]
+      ],
+      "institutionCode": "B553008",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01918674-000",
@@ -852,7 +1045,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "Z063939",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919336-000",
@@ -869,7 +1066,11 @@
       "cancelled": false,
       "categories": [
         "pc"
-      ]
+      ],
+      "institutionCode": "Z028674",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01918880-000",
@@ -886,7 +1087,11 @@
       "cancelled": false,
       "categories": [
         "pc"
-      ]
+      ],
+      "institutionCode": "7002329",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919218-000",
@@ -904,7 +1109,11 @@
       "categories": [
         "printer",
         "supplies"
-      ]
+      ],
+      "institutionCode": "B554762",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01919003-000",
@@ -921,7 +1130,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "B550935",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01920113-000",
@@ -938,7 +1151,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "7007346",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01916004-000",
@@ -955,7 +1172,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "B350021",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01917545-000",
@@ -972,7 +1193,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "C150590",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01916934-000",
@@ -989,7 +1214,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "C150590",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01916864-000",
@@ -1006,7 +1235,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "B553562",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01916459-000",
@@ -1023,7 +1256,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "Z009998",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01916432-000",
@@ -1041,7 +1278,11 @@
       "categories": [
         "pc",
         "parts"
-      ]
+      ],
+      "institutionCode": "B553455",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01918142-000",
@@ -1059,7 +1300,11 @@
       "categories": [
         "pc",
         "network"
-      ]
+      ],
+      "institutionCode": "7007822",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01917627-000",
@@ -1077,7 +1322,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "C697000",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01916059-000",
@@ -1095,7 +1344,11 @@
       "categories": [
         "parts",
         "network"
-      ]
+      ],
+      "institutionCode": "B551176",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01916414-000",
@@ -1112,7 +1365,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "7008161",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01916663-000",
@@ -1129,7 +1386,11 @@
       "cancelled": false,
       "categories": [
         "parts"
-      ]
+      ],
+      "institutionCode": "C045506",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01917049-000",
@@ -1146,7 +1407,11 @@
       "cancelled": false,
       "categories": [
         "laptop"
-      ]
+      ],
+      "institutionCode": "7006033",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01915540-000",
@@ -1163,7 +1428,11 @@
       "cancelled": false,
       "categories": [
         "laptop"
-      ]
+      ],
+      "institutionCode": "C135546",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01915546-000",
@@ -1180,7 +1449,11 @@
       "cancelled": false,
       "categories": [
         "pc"
-      ]
+      ],
+      "institutionCode": "C135546",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01915536-000",
@@ -1197,7 +1470,11 @@
       "cancelled": false,
       "categories": [
         "parts"
-      ]
+      ],
+      "institutionCode": "C135546",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01913204-000",
@@ -1214,7 +1491,11 @@
       "cancelled": false,
       "categories": [
         "software"
-      ]
+      ],
+      "institutionCode": "7002413",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01913977-000",
@@ -1231,7 +1512,11 @@
       "cancelled": false,
       "categories": [
         "touch"
-      ]
+      ],
+      "institutionCode": "7007844",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01913444-000",
@@ -1248,7 +1533,11 @@
       "cancelled": false,
       "categories": [
         "laptop"
-      ]
+      ],
+      "institutionCode": "7008143",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01914172-000",
@@ -1265,7 +1554,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "Z001337",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     },
     {
       "id": "R26BK01912045-000",
@@ -1282,7 +1575,11 @@
       "cancelled": false,
       "categories": [
         "network"
-      ]
+      ],
+      "institutionCode": "7000463",
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
     }
   ]
 }
