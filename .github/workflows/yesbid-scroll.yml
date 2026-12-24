@@ -1,0 +1,44 @@
+name: YESBID scroll stability
+'on':
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: yesbid-scroll-audit
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install browser test tools
+        run: npm install --no-save --package-lock=false playwright@1.57.0
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Compare desktop and mobile scroll behavior
+        run: node yesbid/scroll-audit.cjs
+      - name: Save scroll report
+        if: always()
+        run: |
+          if [ -f yesbid/scroll-latest.json ]; then
+            git add -- yesbid/scroll-latest.json
+            if ! git diff --cached --quiet; then
+              git config user.name 'github-actions[bot]'
+              git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+              git commit -m 'Save scroll stability verification'
+              for attempt in 1 2 3; do
+                git fetch origin yesbid-notice-feed
+                git rebase origin/yesbid-notice-feed
+                if git push origin HEAD:yesbid-notice-feed; then break; fi
+                if [ "$attempt" -eq 3 ]; then exit 1; fi
+                sleep $((attempt * 2))
+              done
+            fi
+          fi
+
