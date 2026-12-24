@@ -1,12 +1,13 @@
 name: YESBID purchase notice collection
-on:
+'on':
   workflow_dispatch:
   schedule:
     - cron: '15 23,0-9 * * *'
+    - cron: '12 11 24 12 *' # One-time recovery verification; remove after validation
 permissions:
   contents: write
 concurrency:
-  group: yesbid-notice-feed
+  group: yesbid-purchase-collection
   cancel-in-progress: false
 jobs:
   collect:
@@ -25,7 +26,13 @@ jobs:
         env:
           COLLECTOR_MAX_CALLS: '200'
           G2B_SERVICE_KEY: ${{ secrets.G2B_SERVICE_KEY }}
-        run: node yesbid/purchase-collector.cjs
+        run: |
+          for attempt in 1 2 3; do
+            if node yesbid/purchase-collector.cjs; then exit 0; fi
+            if [ "$attempt" -eq 3 ]; then exit 1; fi
+            echo "::warning::Purchase API temporarily unavailable; retrying collection"
+            sleep $((attempt * 10))
+          done
       - name: Publish verified purchase notices
         run: |
           git add -- yesbid/purchases.json
@@ -33,5 +40,11 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m 'Update verified IT purchase notices'
-            git push origin HEAD:yesbid-notice-feed
+            for attempt in 1 2 3; do
+              git fetch origin yesbid-notice-feed
+              git rebase origin/yesbid-notice-feed
+              if git push origin HEAD:yesbid-notice-feed; then break; fi
+              if [ "$attempt" -eq 3 ]; then exit 1; fi
+              sleep $((attempt * 2))
+            done
           fi
