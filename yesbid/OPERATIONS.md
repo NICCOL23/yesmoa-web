@@ -14,6 +14,10 @@
 - 실행은 GitHub Actions에서 하므로 카페24 로그인이나 사용자 PC 실행에 의존하지 않는다. 예약 설정 존재·수동 성공·실제 schedule 성공은 구분한다.
 - 공식 API 키는 승인·연결된 Actions Secrets로 제공한다. 키를 출력하거나 공개 파일·화면 코드에 넣지 않는다.
 - 홈페이지는 보이는 동안 60초마다 피드를 읽는다. renderedAt은 화면 시각, checkedAt은 API 수집 시각이다. GitHub raw CDN 지연도 구분한다.
+- 매각 검색·신규/마감 팝업·기관별 피드 표시는 동일한 ym-notice-rules 판정을 사용한다. 서버·스토리지도 포함하며 마감·취소는 제외한다.
+- 매각 피드는 마지막 유효 자료와 최초 삽입된 표를 보관하고, 통신 성공 여부와 별개로 15초마다 마감시간을 확인한다. 통신 실패 중 만료 자료를 제거해도 checkedAt은 바꾸지 않는다.
+- 구매 취소는 매회 기존 유효 공고의 모든 공고번호를 제목과 무관하게 다시 조회한다. 일부 번호만 순환하는 방식은 사용하지 않는다. API 한도·조회 실패 시 불완전한 구매 결과를 게시하지 않는다.
+- 지역은 온비드 물건 주소, 구매는 확인된 수요기관 코드의 공식 기관 주소를 사용한다. 참가 제한 지역을 소재지로 대신 사용하지 않는다. 주소 미확인은 지역 미확인으로 남기며 기관명 보조 검색보다 확인된 소재지를 우선한다. 기관정보 API 권한과 실제 응답은 별도 검증한다.
 
 ## 실패 및 게시 충돌
 
@@ -55,3 +59,5 @@
 - https://raw.githubusercontent.com/NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/audit-latest.json
 
 매각 schemaVersion=1, boards는 소스별 checkedAt·notices를 가진다. 구매 schemaVersion=1, 최상위 checkedAt·notices·recheckCursor를 가진다. 날짜는 KST다.
+
+
