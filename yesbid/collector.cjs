@@ -7,6 +7,11 @@ const related=/컴퓨터|데스크[톱탑]|모니터|노트북|전산장비|정�
 const sale=/매각|매도|불하/;
 const rejected=/구매|구입|임차|임대|용역|유지보수|로봇청소기/;
 const floor='2026-12-18';
+function computerItem(value){
+  const s=String(value??'').replace(/(?:태블릿|테블릿)\s*(?:컴퓨터|PC)?/gi,'');
+  if(/폴리염화|PCBs|PCB\s*함유/i.test(s))return false;
+  return /(?<![가-힣])컴퓨터(?![가-힣])|데스크[톱탑]|모니터|노트북|서버|전산장비|전자스크랩|폐회로|회로카드|메인보드|메모리|스토리지|\b(?:PCB|CPU|HDD|SSD|RAM)\b|(?<![A-Za-z0-9가-힣])PC(?![-_A-Za-z0-9])/i.test(s);
+}
 const kst=(now)=>new Date(now+32400000).toISOString().slice(0,16).replace('T',' ');
 const compact=(s)=>s.replace(/[- :]/g,'');
 function apiDate(v,dayOnly=false){
@@ -63,7 +68,13 @@ function official(value,host){const u=new URL(value);if(u.protocol!=='https:'||u
 function mergeBoard(previous,source,rows,checkedAt,seen=new Set()){
   const next=new Map((previous?.notices??[]).filter(n=>!seen.has(n.id)).map(n=>[n.id,n]));
   for(const n of rows)next.set(n.id,n);
-  return {source,checkedAt,notices:[...next.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)||a.id.localeCompare(b.id))};
+  const unique=new Map();
+  for(const n of next.values()){
+    let key=n.id;
+    if(source==='onbid'&&n.url){const u=new URL(n.url);if(u.searchParams.get('onbidPbancNo')&&u.searchParams.get('pbctNo'))key=u.searchParams.get('onbidPbancNo')+':'+u.searchParams.get('pbctNo');}
+    unique.set(key,n);
+  }
+  return {source,checkedAt,notices:[...unique.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)||a.id.localeCompare(b.id))};
 }
 async function onbid(key,previous,now,cache={}){
   const call=client(key),checkedAt=kst(now),today=checkedAt.slice(0,10);
@@ -89,7 +100,7 @@ async function onbid(key,previous,now,cache={}){
       items=await pages(call,'https://apis.data.go.kr/B010003/OnbidPbancCltrDtlSrvc2/getPbancCltrInf2',{resultType:'json',pbancMngNo:id});
       cache[id]={fingerprint,checked:now,items};
     }
-    const match=items.filter(i=>String(i.dspsMthodCd)==='0001'&&related.test(String(i.onbidCltrNm??''))&&['0001','0002','0009'].includes(String(i.pbctStatCd)));
+    const match=items.filter(i=>String(i.dspsMthodCd)==='0001'&&computerItem(i.onbidCltrNm)&&i.cltrBidEndDt&&['0001','0002','0009'].includes(String(i.pbctStatCd)));
     if(!match.length)continue;
     const deadline=match.map(i=>apiDate(i.cltrBidEndDt)).filter(d=>date(d)>now).sort()[0];
     if(!deadline)continue;
@@ -108,7 +119,7 @@ async function g2b(key,previous,now){
     const data=await pages(call,'https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/'+op,{type:'json',inqryDiv:1,inqryBgnDt:compact(kst(start).slice(0,10))+'0000',inqryEndDt:compact(checkedAt),bidNtceNm:keyword});
     for(const n of data){
       const id=String(n.bidNtceNo??'')+'-'+String(n.bidNtceOrd??'');if(!n.bidNtceNo)throw Error('Missing G2B ID');seen.add(id);
-      const title=String(n.bidNtceNm??'');if(!related.test(title)||!sale.test(title)||rejected.test(title)||/취소/.test(String(n.ntceKindNm)))continue;
+      const title=String(n.bidNtceNm??'');if(!computerItem(title)||!sale.test(title)||rejected.test(title)||/취소/.test(String(n.ntceKindNm)))continue;
       if(!n.bidClseDt)continue; // Never invent a closing time from opening time.
       const publishedAt=apiDate(n.bidNtceDt,true),deadline=apiDate(n.bidClseDt);
       if(publishedAt<floor||date(deadline)<=now)continue;
@@ -138,4 +149,4 @@ async function run(){
   if(failures.length){console.error(failures.join('\n'));process.exitCode=1;}
 }
 if(require.main===module)run().catch(()=>{console.error('Collector failed; existing feed retained');process.exitCode=1;});
-module.exports={apiDate,responseItems,client,mergeBoard,onbid,g2b,run};
+module.exports={apiDate,responseItems,client,mergeBoard,onbid,g2b,run,computerItem};
