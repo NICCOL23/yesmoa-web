@@ -17,7 +17,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "network"
       ]
     },
@@ -35,7 +34,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "parts",
         "network"
       ]
@@ -123,7 +121,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "network"
       ]
     },
@@ -312,7 +309,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "network"
       ]
     },
@@ -330,7 +326,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "parts",
         "network"
       ]
@@ -471,7 +466,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "parts",
         "network"
       ]
@@ -583,23 +577,6 @@
       ]
     },
     {
-      "id": "R26BK01922839-000",
-      "number": "R26BK01922839",
-      "order": "000",
-      "source": "g2b",
-      "organization": "한국가스공사",
-      "title": "(재공고)고위험 작업현장 모니터링용 AI CCTV 시스템 구매",
-      "items": "[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치] · 영상감시장치",
-      "publishedAt": "2026-12-23",
-      "deadline": "2027-01-04 15:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922839&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
-        "monitor"
-      ]
-    },
-    {
       "id": "R26BK01917189-000",
       "number": "R26BK01917189",
       "order": "000",
@@ -664,7 +641,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "network"
       ]
     },
@@ -751,25 +727,7 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "parts",
-        "network"
-      ]
-    },
-    {
-      "id": "R26BK01920264-000",
-      "number": "R26BK01920264",
-      "order": "000",
-      "source": "g2b",
-      "organization": "서울과학기술대학교",
-      "title": "2026년도 Step-Up 신임교수 연구기자재(네트워크분석기) 구매",
-      "items": "[1^4111371101^네트웍분석기] · 네트웍분석기",
-      "publishedAt": "2026-12-22",
-      "deadline": "2026-12-29 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920264&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
         "network"
       ]
     },
@@ -857,7 +815,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "parts",
         "network"
       ]
@@ -928,7 +885,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "network"
       ]
     },
@@ -946,76 +902,7 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "network"
-      ]
-    },
-    {
-      "id": "R26BK01920722-000",
-      "number": "R26BK01920722",
-      "order": "000",
-      "source": "g2b",
-      "organization": "국방부 국군재정관리단",
-      "title": "(266060-G)이동식 현장 부품제조 3D프린터 제작소 제조",
-      "items": "[1^2326150701^3차원프린터] · 3차원프린터",
-      "publishedAt": "2026-12-22",
-      "deadline": "2027-01-05 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920722&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
-        "printer"
-      ]
-    },
-    {
-      "id": "R26BK01916550-000",
-      "number": "R26BK01916550",
-      "order": "000",
-      "source": "g2b",
-      "organization": "인천대학교",
-      "title": "[인천대학교] 연구실험실 분전반 전기사용량 모니터링 시스템 구축 공사 관급자재(전류량 모니터링 분전반)",
-      "items": "[1^3912110101^분전반] · 분전반",
-      "publishedAt": "2026-12-21",
-      "deadline": "2026-12-28 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916550&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
-        "monitor"
-      ]
-    },
-    {
-      "id": "R26BK01918157-000",
-      "number": "R26BK01918157",
-      "order": "000",
-      "source": "g2b",
-      "organization": "해양수산부 국립수산과학원",
-      "title": "2027년 실험용 마우스 연간 구매 단가계약",
-      "items": "[1^1010151001^쥐] · 쥐",
-      "publishedAt": "2026-12-21",
-      "deadline": "2026-12-28 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918157&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
-        "peripheral"
-      ]
-    },
-    {
-      "id": "R26BK01917915-000",
-      "number": "R26BK01917915",
-      "order": "000",
-      "source": "g2b",
-      "organization": "전남대학교",
-      "title": "2026학년도 실험실습기자재 구매(인센티브_3차원프린터)",
-      "items": "[1^2326150701^3차원프린터] · 3차원프린터",
-      "publishedAt": "2026-12-21",
-      "deadline": "2026-12-28 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917915&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
-        "printer"
       ]
     },
     {
@@ -1083,7 +970,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "network"
       ]
     },
@@ -1154,7 +1040,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "parts",
         "network"
       ]
@@ -1280,23 +1165,6 @@
       ]
     },
     {
-      "id": "R26BK01914396-000",
-      "number": "R26BK01914396",
-      "order": "000",
-      "source": "g2b",
-      "organization": "한국원자력연구원",
-      "title": "한국원자력연구원 정읍 분원 실험용 마우스 CrlOri:CD1(ICR) 10SE 외 28종 단가계약",
-      "items": "[1^1010151001^쥐] · 쥐",
-      "publishedAt": "2026-12-18",
-      "deadline": "2026-12-28 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914396&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
-        "peripheral"
-      ]
-    },
-    {
       "id": "R26BK01913204-000",
       "number": "R26BK01913204",
       "order": "000",
@@ -1307,23 +1175,6 @@
       "publishedAt": "2026-12-18",
       "deadline": "2026-12-28 14:00",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913204&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
-        "software"
-      ]
-    },
-    {
-      "id": "R26BK01914299-000",
-      "number": "R26BK01914299",
-      "order": "000",
-      "source": "g2b",
-      "organization": "한국산업기술시험원",
-      "title": "구조해석 소프트웨어 유지 및 지원서비스",
-      "items": "[1^4323260501^분석및과학용소프트웨어] · 분석및과학용소프트웨어",
-      "publishedAt": "2026-12-18",
-      "deadline": "2026-12-29 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914299&bidPbancOrd=000",
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
@@ -1378,7 +1229,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "network"
       ]
     },
@@ -1396,7 +1246,6 @@
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
-        "pc",
         "network"
       ]
     }
