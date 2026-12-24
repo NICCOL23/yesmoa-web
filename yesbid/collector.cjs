@@ -1,6 +1,7 @@
 'use strict';
 const fs=require('node:fs/promises');
 const path=require('node:path');
+require('node:dns').setDefaultResultOrder('ipv4first');
 const {validate,date}=require('./client.cjs');
 const related=/컴퓨터|데스크[톱탑]|모니터|노트북|전산장비|정보화기기|컴퓨터\s*부품|전자스크랩|폐회로|회로카드|메인보드|메모리|\b(?:PCB|CPU|HDD|SSD|RAM|PC)\b/i;
 const sale=/매각|매도|불하/;
@@ -27,9 +28,22 @@ function client(key,fetchImpl=fetch){
   let calls=0;
   const decoded=key.includes('%')?decodeURIComponent(key):key;
   return async(base,params)=>{
-    if(++calls>Math.min(200,Math.max(1,Number(process.env.COLLECTOR_MAX_CALLS)||80)))throw Error('Per-run API budget exceeded; cached items resume next run');
     const url=new URL(base);Object.entries({...params,serviceKey:decoded}).forEach(([k,v])=>url.searchParams.set(k,String(v)));
-    let resp;try{resp=await fetchImpl(url,{signal:AbortSignal.timeout(25000)});}catch{throw Error('API network failure');}
+    let resp;
+    for(let attempt=0;attempt<3;attempt++){
+      if(++calls>Math.min(200,Math.max(1,Number(process.env.COLLECTOR_MAX_CALLS)||80)))throw Error('Per-run API budget exceeded; cached items resume next run');
+      try{
+        resp=await fetchImpl(url,{signal:AbortSignal.timeout(25000)});
+        if(![429,500,502,503,504].includes(resp.status)||attempt===2)break;
+        await resp.body?.cancel();
+      }catch(e){
+        if(attempt===2){
+          const code=e?.cause?.code;
+          throw Error('API network failure'+(typeof code==='string'&&/^[A-Z_0-9]+$/.test(code)?' ('+code+')':''));
+        }
+      }
+      await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));
+    }
     if(!resp.ok)throw Error('API HTTP '+resp.status);
     let json;try{json=await resp.json();}catch{throw Error('API returned non-JSON');}
     return responseItems(json);
