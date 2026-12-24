@@ -1,0 +1,34 @@
+name: YESBID Cafe24 access tests
+on:
+  push:
+    branches: [yesbid-paid-access]
+    paths: ['yesbid-access/**', '.github/workflows/yesbid-access-tests.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: yesbid-access
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - name: Verify authentication library interfaces
+        run: |
+          node --input-type=module -e "
+          import assert from 'node:assert/strict';
+          import * as oidc from 'openid-client';
+          import * as jose from 'jose';
+          for (const k of ['Configuration','ClientSecretBasic','randomState','randomNonce','randomPKCECodeVerifier','calculatePKCECodeChallenge','buildAuthorizationUrl','authorizationCodeGrant','refreshTokenGrant']) assert.equal(typeof oidc[k], 'function', k);
+          for (const k of ['CompactEncrypt','compactDecrypt','createRemoteJWKSet','jwtVerify']) assert.equal(typeof jose[k], 'function', k);
+          await import('./cafe24.mjs');
+          await import('./store.mjs');
+          console.log('Cafe24 authentication modules load successfully');
+          "
