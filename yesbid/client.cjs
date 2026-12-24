@@ -1,8 +1,8 @@
 (function(root,factory){
-  const api=factory();
+  const api=factory(typeof module==='object'&&module.exports?require('./notice-policy.cjs'):root.YBNoticeRules);
   if(typeof module==='object'&&module.exports) module.exports=api;
   else api.start(root.document);
-})(typeof window==='object'?window:globalThis,function(){
+})(typeof window==='object'?window:globalThis,function(rules){
   'use strict';
   const sources={onbid:'www.onbid.co.kr',g2b:'www.g2b.go.kr'};
   const related=/컴퓨터|데스크[톱탑]|모니터|노트북|서버|전산장비|전자스크랩|폐회로|회로카드|메인보드|메모리|스토리지|\b(?:PCB|CPU|HDD|SSD|RAM|PC)\b/i;
@@ -32,7 +32,7 @@
         const url=new URL(n.url);
         if(url.protocol!=='https:'||url.hostname!==sources[board.source]||url.username||url.password)throw Error('Invalid official URL');
         row.url=url.href;row.region=typeof n.region==='string'?n.region:'';
-        row.eligible=!n.cancelled&&n.disposition==='sale'&&related.test(n.title+' '+n.items)&&deadline>now;
+        row.eligible=rules.activeSale(row,now);
         return row;
       }).filter(n=>n.eligible).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)||a.deadline.localeCompare(b.deadline));
       return {...board,notices};
@@ -43,16 +43,8 @@
     if(!script||!script.dataset.feedUrl)return;
     const endpoint=new URL(script.dataset.feedUrl);
     if(endpoint.protocol!=='https:'||endpoint.hostname!=='raw.githubusercontent.com')return;
-    let busy=false,last='';
-    async function refresh(){
-      if(busy||doc.hidden)return;busy=true;
-      try{
-        endpoint.searchParams.set('v',String(Math.floor(Date.now()/300000)));
-        const response=await fetch(endpoint.href,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(20000)});
-        if(!response.ok)throw Error('Feed unavailable');
-        const body=await response.text();
-        const boards=validate(JSON.parse(body));
-        const changes=boards.map(board=>{
+    let busy=false,last='',cachedBoards=null;
+function applyBoards(boards){        const changes=boards.map(board=>{
           const section=doc.getElementById('ymab-'+board.source+'-live-board');
           if(!section)return null;
           const current=section.querySelector('.ymab-checked-at')?.textContent.match(/\d{4}-\d{2}-\d{2} \d{2}:\d{2}/)?.[0];
@@ -72,10 +64,24 @@
           if(checked)checked.textContent='마지막 확인: '+board.checkedAt+' (한국시간)';
           if(status)status.textContent='매각 공고 '+board.notices.length+'건';
         });
+}
+function expireCached(){if(!cachedBoards)return;try{const now=Date.now();if(!cachedBoards.some(b=>b.notices.some(n=>date(n.deadline)<=now)))return;cachedBoards=validate({schemaVersion:1,boards:cachedBoards},now);applyBoards(cachedBoards)}catch(error){console.warn('마감 공고 갱신 실패',error.message)}}
+function initialBoards(){const boards=['onbid','g2b'].map(source=>{const section=doc.getElementById('ymab-'+source+'-live-board');if(!section)return null;const checkedAt=section.querySelector('.ymab-checked-at')?.textContent.match(/\d{4}-\d{2}-\d{2} \d{2}:\d{2}/)?.[0];if(!checkedAt)return null;const notices=Array.from(section.querySelectorAll('tbody tr')).flatMap(tr=>{const c=tr.cells,a=tr.querySelector('a');if(c.length<6||!a)return [];const publishedAt=c[0].textContent.match(/\d{4}-\d{2}-\d{2}/)?.[0],deadline=c[4].textContent.match(/\d{4}-\d{2}-\d{2} \d{2}:\d{2}/)?.[0];if(!publishedAt||!deadline)return [];return [{id:tr.dataset.noticeId||a.href,organization:c[1].textContent,title:c[2].textContent,items:c[3].textContent,deadline,publishedAt,url:a.href,disposition:'sale',region:tr.dataset.region||'',cancelled:/취소|철회/.test(c[4].textContent)}]});return {source,checkedAt,notices}}).filter(Boolean);try{cachedBoards=validate({schemaVersion:1,boards});applyBoards(cachedBoards)}catch{cachedBoards=null}}
+
+    async function refresh(){
+      if(busy||doc.hidden)return;busy=true;
+      try{
+        endpoint.searchParams.set('v',String(Math.floor(Date.now()/300000)));
+        const response=await fetch(endpoint.href,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(20000)});
+        if(!response.ok)throw Error('Feed unavailable');
+        const body=await response.text();
+        const boards=validate(JSON.parse(body));
+        cachedBoards=boards;applyBoards(boards);
         last=body;
-      }catch(error){console.warn('예스비드 데이터 갱신 실패: 기존 공고 유지',error.message)}finally{busy=false}
+      }catch(error){expireCached();console.warn('예스비드 데이터 갱신 실패: 기존 공고 유지',error.message)}finally{busy=false}
     }
     refresh();setInterval(refresh,60000);doc.addEventListener('visibilitychange',refresh);
   }
   return {validate,date,start};
 });
+
