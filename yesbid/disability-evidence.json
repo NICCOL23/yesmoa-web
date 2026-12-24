@@ -1,5 +1,11 @@
 {
   "schemaVersion": 1,
-  "records": []
+  "records": [],
+  "review": {
+    "checkedAt": "2026-12-24T14:57:25.808Z",
+    "feedCheckedAt": "2026-12-24 23:51",
+    "noticeCount": 74,
+    "directlyConfirmed": 0,
+    "report": "disability-review-latest.json"
+  }
 }
-
