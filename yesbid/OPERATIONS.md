@@ -35,10 +35,17 @@ Official hosts: www.onbid.co.kr and www.g2b.go.kr.
 An omitted board retains that source's existing website data. Never send an empty array merely because search failed.
 The initial feed contains the nine verified Onbid notices, including the December 24 JCIA 85-item sale. G2B is omitted until a fresh, successful search can validate its computer-related records.
 
-## Execution limits
-Existing schedule is local Codex, daily 08:00–18:00 KST hourly. It requires the local runner/connected tools to be available.
-This removes Cafe24 session dependence, not all source/runner outages.
-Official API keys have not yet been requested. Do not claim a server API collector or laptop-off cloud collection exists.
-Future API migration must verify source access, especially G2B other/private sale coverage, before replacing public-page collection.
+## Cloud collection setup (2026-12-24)
+Official services approved: Onbid notice list (15157216), Onbid notice item list (15157220), G2B notice information (15129394).
+Workflow: main branch, .github/workflows/yesbid-notices.yml.
+Collector and feed: yesbid-notice-feed branch, yesbid/collector.cjs and yesbid/notices.json.
+ONBID_SERVICE_KEY and G2B_SERVICE_KEY are encrypted repository Actions Secrets. Never print them or store them in code, JSON, logs, or cache.
+The initial rollout is manual until a full successful collection/publication/readback is verified. Do not claim the scheduler is active without checking the workflow's schedule field and run results.
+The intended schedule is hourly 08:00–18:00 Asia/Seoul. GitHub may queue/delay jobs, so this is periodic collection, not a guarantee of exact realtime delivery.
+Source errors preserve that source board and checkedAt. Successful other sources can still publish. A failed job remains marked failed even if one source succeeded.
+Onbid starts from notice publication date 2026-12-18 and opening dates today through 90 days ahead. Generic disuse/equipment notices are inspected through item names, not assumed to contain computers. Items without verifiable computer-related names are not published. Item lists are cached 24h; changed notice metadata invalidates cache immediately. API quota is bounded per run and incomplete bootstrap resumes from cache.
+G2B scans the last seven calendar days using sale-name queries on goods and other notice search operations. It does not guarantee coverage of private procurement portals, unrelated categories, or computer contents buried only in attachments. Missing closing dates are excluded, never inferred from opening times.
+Collector tests: node yesbid/collector.test.cjs. Client validation: require('./client.cjs').validate(feed).
+Keep the previous local heartbeat until cloud validation passes; then pause it to avoid two writers.
 
 Legacy HTML modal sync is disabled when ym-independent-notice-feed exists, so stale index.html rows cannot overwrite the JSON feed.
