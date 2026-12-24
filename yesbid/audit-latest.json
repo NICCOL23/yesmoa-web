@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T11:37:09.549Z",
+  "checkedAt": "2026-12-24T13:50:30.481Z",
   "trigger": "workflow_dispatch",
   "checks": [
     {
@@ -92,43 +92,39 @@
       "layout": [
         {
           "height": 63,
-          "top": 156.171875
+          "top": 339.171875
         },
         {
           "height": 63,
-          "top": 156.171875
+          "top": 339.171875
         },
         {
           "height": 63,
-          "top": 227.171875
+          "top": 410.171875
         },
         {
           "height": 63,
-          "top": 227.171875
+          "top": 410.171875
         },
         {
           "height": 63,
-          "top": 298.171875
+          "top": 481.171875
         },
         {
           "height": 63,
-          "top": 298.171875
+          "top": 481.171875
         },
         {
           "height": 63,
-          "top": 369.171875
+          "top": 552.171875
         },
         {
           "height": 63,
-          "top": 369.171875
+          "top": 552.171875
         },
         {
           "height": 63,
-          "top": 440.171875
-        },
-        {
-          "height": 63,
-          "top": 440.171875
+          "top": 623.171875
         }
       ]
     },
@@ -173,8 +169,34 @@
       "refreshPagePreserved": true
     }
   ],
-  "errors": [],
+  "errors": [
+    "schedule: No scheduled collection run found",
+    "collection: failed",
+    "location: not-checked"
+  ],
   "collectionRun": null,
-  "feedCheckedAt": "2026-12-24 20:07",
-  "status": "passed"
+  "feedCheckedAt": "2026-12-24 21:06",
+  "sections": {
+    "schedule": {
+      "status": "failed",
+      "error": "No scheduled collection run found"
+    },
+    "collection": {
+      "status": "failed",
+      "checkedAt": "2026-12-24 22:49",
+      "lastSuccessAt": "2026-12-24 21:06",
+      "feedCheckedAt": "2026-12-24 21:06",
+      "count": 74,
+      "unverifiedCount": 0
+    },
+    "location": {
+      "status": "not-checked",
+      "reason": "Location metadata missing"
+    },
+    "website": {
+      "status": "passed",
+      "checks": 8
+    }
+  },
+  "status": "partial"
 }
