@@ -36,10 +36,10 @@ test('Onbid generic notice inspects item names, excludes unrelated goods and can
   {pbancMngNo:'a',pbancKindCd:'0001',pbancYmd:'20261224',onbidPbancNm:'불용물품 매각',orgNm:'학교',onbidPbancNo:'1',pbctNo:'2'},
   {pbancMngNo:'cancelled',pbancKindCd:'0005'}
  ]):wrap([
-  {dspsMthodCd:'0001',onbidCltrNm:'데스크톱컴퓨터 10대',pbctStatCd:'0002',cltrBidEndDt:'202612301700'},
+  {dspsMthodCd:'0001',onbidCltrNm:'데스크톱컴퓨터 10대',pbctStatCd:'0002',cltrBidEndDt:'202612301700',cltrAdr:'부산광역시 영도구 청학동'},
   {dspsMthodCd:'0001',onbidCltrNm:'로봇청소기',pbctStatCd:'0002',cltrBidEndDt:'202612301700'}
  ]);
- try{const b=await onbid('test',null,Date.parse('2026-12-24T12:00:00+09:00'));assert.equal(b.notices.length,1);assert.equal(b.notices[0].items,'데스크톱컴퓨터 10대');}finally{global.fetch=original;}
+ try{const b=await onbid('test',null,Date.parse('2026-12-24T12:00:00+09:00'));assert.equal(b.notices.length,1);assert.equal(b.notices[0].items,'데스크톱컴퓨터 10대');assert.equal(b.notices[0].region,'부산');assert.equal(b.notices[0].regionBasis,'asset-address');}finally{global.fetch=original;}
 });
 test('G2B purchases and sales without actual closing time are excluded',async()=>{
  const original=global.fetch;
@@ -67,3 +67,4 @@ test('unchanged computer items refresh after one hour without repeating every pa
   assert.equal(itemCalls,2);
  }finally{global.fetch=original;}
 });
+
