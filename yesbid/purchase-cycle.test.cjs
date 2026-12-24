@@ -28,4 +28,16 @@ test('region denial stays separate from a completed purchase collection',async()
  const result=await collect('test',previous,now,{regionCache:{},call:async(url)=>url.endsWith('/getBidPblancListInfoThng02')?{rows:[n],total:1}:{rows:[],total:0},regionCall:async()=>{throw Error('API HTTP 403 (SERVICE_KEY_IS_NOT_REGISTERED_ERROR)')}});
  assert.equal(result.collection.status,'completed');assert.equal(result.location.status,'blocked');assert.equal(result.location.errorCode,'SERVICE_KEY_IS_NOT_REGISTERED_ERROR');assert.equal(result.location.total,1);assert.equal(result.location.verified,0);assert.equal(result.notices.length,1);
 });
+test('a deadline passing between batches does not restart completed queries',async()=>{
+ const rows=[{...raw(1),bidClseDt:'2026-12-24 12:30'},raw(2)],previous={checkedAt:'2026-12-24 11:00',notices:merge({notices:[]},rows,now)},state={};let calls=0;
+ const call=async(url,p)=>{calls++;return url.endsWith('/getBidPblancListInfoThng02')?{rows:[rows.find(r=>r.bidNtceNo===p.bidNtceNo)],total:1}:{rows:[],total:0}};
+ assert((await collect('test',previous,now,{state,call,maxCalls:31})).pending);calls=0;
+ const done=await collect('test',previous,now+3600000,{state,call,maxCalls:200});assert.equal(calls,1);assert.deepEqual(done.notices.map(n=>n.number),['CYCLE2']);
+});
+test('temporary network failure retains completed detail checks for retry',async()=>{
+ const rows=[raw(1),raw(2)],previous={notices:merge({notices:[]},rows,now)},state={};
+ const first=async(url,p)=>{if(!url.endsWith('/getBidPblancListInfoThng02'))return {rows:[],total:0};if(p.bidNtceNo==='CYCLE2')throw Error('API network failure');return {rows:[rows[0]],total:1}};
+ await assert.rejects(collect('test',previous,now,{state,call:first}),/network failure/);assert.equal(state.checkpoint.detailIndex,1);
+ let calls=0;const done=await collect('test',previous,now+60000,{state,call:async()=>{calls++;return {rows:[rows[1]],total:1}}});assert.equal(calls,1);assert.equal(done.notices.length,2);
+});
 
