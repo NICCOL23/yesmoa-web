@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-24T14:57:25.808Z",
+  "feedCheckedAt": "2026-12-24 23:51",
+  "noticeCount": 74,
+  "scope": "공고서 원본/공고 묶음과 별도 참가·평가 첨부. 모든 규격·내역 첨부의 전수검토를 의미하지 않음.",
+  "directlyConfirmed": 0,
+  "status": "completed-no-direct-evidence",
+  "scanVisualReview": {
+    "documents": 3,
+    "pages": 10
+  },
+  "excludedMentions": [
+    {
+      "noticeId": "R26BK01924488-000",
+      "reason": "중소기업·소상공인 및 장애인기업 확인요령은 확인서 발급 근거의 명칭. 장애인기업을 별도로 참가자격에 인정하거나 우대하는 조항으로 확인되지 않아 제외."
+    }
+  ],
+  "restricted": [
+    {
+      "noticeId": "R26BK01922690-000",
+      "reason": "공식 수의시담 안내: 계약대상자가 아닌 업체 참가 불가"
+    },
+    {
+      "noticeId": "R26BK01921708-000",
+      "reason": "공식 수의시담 안내: 계약대상자가 아닌 업체 참가 불가"
+    }
+  ],
+  "notices": [
+    {
+      "id": "R26BK01921708-000",
+      "title": "AI 딥러닝 서버 구매 ",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921708&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-28 14:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01923702-000",
+      "title": "(재공고) 고성능 GPU 서버 구매_263825",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923702&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01924568-000",
+      "title": "(재공고)한국에너지공과대학교 GPU-TEE 서버 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924568&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01923348-000",
+      "title": "충남대학교병원 노후 네트워크 장비 교체 사업",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923348&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01923848-000",
+      "title": "서버 구축용 그래픽카드 부품",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923848&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 12:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01924488-000",
+      "title": "AI 연산용 고성능 서버 구매(재공고)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924488&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 12:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922773-000",
+      "title": "비대면 자동차 저당등록 시스템 구축을 위한 전산물품 구입",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922773&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01924134-000",
+      "title": "2026년 국립대육성 ICE Flex 산학연 공동교육 연구용 기자재(워크스테이션) 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924134&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-31 14:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01923927-000",
+      "title": "[ANCHOR] 중앙도서관 평생교육원 시민평생교육 관련 서버 구매 입찰",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923927&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-04 11:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01923253-000",
+      "title": "[신산업분야특화선도대학] 2026년 신산업분야 특화 선도전문대학 지원사업 2.0 비품(노트북/언어모델구축용장비) 구입",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923253&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-04 14:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01924022-000",
+      "title": "제주대학교 CLL 연계 글로벌 온라인 학습 플랫폼(Coursera) 라이선스 구매 계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924022&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-05 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01923639-000",
+      "title": "노트북 외",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923639&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-05 11:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01924495-000",
+      "title": "\t[건국대학교 산학협력단] 기계/로봇/자동차공학부(김창완 교수) 전동화차량 소음·진동 계측 및 분석 소프트웨어",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924495&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-05 14:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922092-000",
+      "title": "서울대학교 시흥캠퍼스 GPU 센터 서버설비 구매 사업(코로케이션 설비)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922092&bidPbancOrd=000",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-13 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919930-001",
+      "title": "대경대학교 마이크로소프트 OVS-ES 연간 라이선스",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919930&bidPbancOrd=001",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-28 18:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01921703-000",
+      "title": "(재공고) 의과대학 통계소프트웨어 SAS 계약 건",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921703&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01921725-000",
+      "title": "(재공고)통계소프트웨어 KoreaPlus Statistics for General Science 계약 건",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921725&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01921826-000",
+      "title": "[재공고]Academic TCAD Bundle(소프트웨어)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921826&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922340-000",
+      "title": "측위보정정보 서비스를 위한 GNSMART2 SW 라이선스 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922340&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919274-000",
+      "title": "서울대학교 학생용 구글 메일 서비스 제공을 위한 연간 사용권 구매 사업(재공고입찰)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919274&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01921684-000",
+      "title": "한림대학교 한림AI-바이오헬스 R&BD센터 구축을 위한 스토리지 서버 납품 업체 선정",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921684&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922690-000",
+      "title": "대규모 언어모델(LLM) 데이터 학습 및 고성능 연산을 위한 GPU 연산 서버 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922690&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 11:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922857-000",
+      "title": "[재공고] 양수발전소 네트워크 안정성 강화 설비 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922857&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 11:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01920009-001",
+      "title": "조립형 데스크탑 및 모니터 구입[긴급]",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920009&bidPbancOrd=001",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 12:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922888-000",
+      "title": "교육용 소프트웨어(모바일 포렌식 솔루션) 라이센스 구입[긴급] ",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922888&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 12:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922386-000",
+      "title": "고성능 컴퓨터 및 디스플레이 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922386&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922911-000",
+      "title": "i-세종학당 등 화상회의 서비스(ZOOM) 이용 라이선스 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922911&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922287-000",
+      "title": "온나라2.0 스토리지 디스크 증설 구매 설치",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922287&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922266-000",
+      "title": "2026년도 패키지 지원대학 사업 공동연구장비 구매(에너지12_워크스테이션 2종)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922266&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 11:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01917889-002",
+      "title": "연구개발용 고성능 컴퓨터서버  (CPU 64코어 이상, GPU VRAM 96GB 이상) ",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917889&bidPbancOrd=002",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 17:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01921698-000",
+      "title": "[울산대학교 앵커사업단] AI 실습공간 워크스테이션 및 부대장비 구매 ",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921698&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922627-000",
+      "title": "2027년 디지털 포렌식 소프트웨어 라이선스 구입(지명경쟁)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922627&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01923049-000",
+      "title": "2027년 교통정보센터 라이선스(VMware) 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923049&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922115-000",
+      "title": "해양경찰 위성활용시스템 병렬처리 스토리지 용량 증설",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922115&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01920138-000",
+      "title": "GPU서버 및 카드부품 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920138&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-04 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919393-000",
+      "title": "[앵커] In-JOY Onepot 주문식 교육과정 실습기자재(데스크톱컴퓨터) 구입",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919393&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-04 14:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01917189-000",
+      "title": "대학 공용 소프트웨어(MS OVS-ES, UCM Lite, Adobe CCE) 라이선스 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917189&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-05 12:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01922704-000",
+      "title": "네트워크 공격 대응을 위한 침입감내 기술",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922704&bidPbancOrd=000",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-19 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01920360-000",
+      "title": "한림대학교 Station C 통합플랫폼 서버 납품 및 구축 업체 선정",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920360&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-28 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01920548-000",
+      "title": "2026년도 백업솔루션 라이선스 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920548&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-28 12:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919422-000",
+      "title": "AI 과학자 및 과학 특화 에이전트 개발 노트북 컴퓨터 (MacBook Pro)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919422&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01920175-000",
+      "title": "2027년도 디자인 소프트웨어 라이센스 갱신",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920175&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01920796-000",
+      "title": "[순천향대학교 산학협력단] 연구용 스토리지 증설용 SSD 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920796&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919120-000",
+      "title": "고성능 GPU 클러스터 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919120&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919010-000",
+      "title": "통계분석 소프트웨어(SAS) 사용권 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919010&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 12:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01906357-000",
+      "title": "2026학년도 한국국방과학고등학교 국방 AI·SW교육 기자재 구입(조립식 컴퓨터 2종)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906357&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919605-001",
+      "title": "[한남대학교] 교육·연구용 PC 및 모니터 구매 제한경쟁입찰",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919605&bidPbancOrd=001",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01918722-000",
+      "title": "고성능 GPU 워크스테이션",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918722&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01918674-000",
+      "title": "인공지능 학습용 고성능 GPU 서버 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918674&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919336-000",
+      "title": "전북과학대학교 치위생과 실험실습기자재 다용도 디지털 실습용 워크스테이션 외 3종 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919336&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 15:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01918880-000",
+      "title": "[대학혁신]2026학년도 특성화 학과 실험실습기자재 구축 공모 사업 전산 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918880&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919218-000",
+      "title": "2027년 국립소방병원 복합기, 프린터 토너류 단가계약 업체 선정",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919218&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01919003-000",
+      "title": "고성능 컴퓨팅 클러스터 관리 및 데이터 서버",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919003&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01920113-000",
+      "title": "앵커행정팀 [초광역로봇반도체] 피지컬 AI 학습용 고성능 서버 구입",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920113&bidPbancOrd=000",
+      "publishedAt": "2026-12-22",
+      "deadline": "2027-01-04 11:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01916004-000",
+      "title": "딥러닝 기반 영상검사 소프트웨어 라이선스 구매_263938",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916004&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01917545-000",
+      "title": "제주대학교 상용소프트웨어(백신) 연간 라이선스 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917545&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01916934-000",
+      "title": "제주대학교 상용소프트웨어(MS OVS-ES) 연간 라이선스 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916934&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01916864-000",
+      "title": "울산과학기술원 그래픽처리장치서버 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916864&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01916459-000",
+      "title": "[앵커사업단] AI 서버 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916459&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 11:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01916432-000",
+      "title": "GPU 워크스테이션",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916432&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 18:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01918142-000",
+      "title": "AI/딥러닝 워크스테이션 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918142&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01917627-000",
+      "title": "[성균관대(6-20261201-2)]AI 클러스터 확장용 GPU 서버 구축(서울시 지역혁신중심 대학지원체계(RISE)사업)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917627&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01916059-000",
+      "title": "대용량 자료 스토리지 시스템용 HDD 외 1종 구입",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916059&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01916414-000",
+      "title": "조선간호대학교 학습성과관리시스템(FINEST) 네트워크 장비 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916414&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01916663-000",
+      "title": "고성능 그래픽카드(GPU) 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916663&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 17:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01917049-000",
+      "title": "교육실습용 노트북",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917049&bidPbancOrd=000",
+      "publishedAt": "2026-12-21",
+      "deadline": "2027-01-05 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01915540-000",
+      "title": "피지컬AI 연구용 노트북컴퓨터",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915540&bidPbancOrd=000",
+      "publishedAt": "2026-12-19",
+      "deadline": "2026-12-28 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01915546-000",
+      "title": "피지컬AI 연구용 데스크톱 컴퓨터",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915546&bidPbancOrd=000",
+      "publishedAt": "2026-12-19",
+      "deadline": "2026-12-28 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01915536-000",
+      "title": "피지컬AI 연구용 고성능 GPU 그래픽카드",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915536&bidPbancOrd=000",
+      "publishedAt": "2026-12-19",
+      "deadline": "2026-12-28 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01913204-000",
+      "title": "디지털 교육환경 구축 소프트웨어 라이선스 연간 사용권 구매(MS OVS-ES) 재공고",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913204&bidPbancOrd=000",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-28 14:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01913977-000",
+      "title": "[ANCHOR사업] 건국대학교 KU 원헬스 ECO-SEOUL 산학협력 거점 구축 세미나실 기자재 (전자칠판 외 1종) 구매",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913977&bidPbancOrd=000",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-29 12:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01913444-000",
+      "title": "국제어학원팀 기자재(노트북) 구입",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913444&bidPbancOrd=000",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01914172-000",
+      "title": "첨단제조 플랫폼 데이터 서버(1단계)",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914172&bidPbancOrd=000",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-31 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    },
+    {
+      "id": "R26BK01912045-000",
+      "title": "부산대학교 농생명 데이터 허브(MAD Hub) 연계 Physical AI를 위한 서버 인프라 구축 사업",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01912045&bidPbancOrd=000",
+      "publishedAt": "2026-12-18",
+      "deadline": "2027-01-05 10:00",
+      "result": "not-registered",
+      "reason": "확인한 공고서·참가·평가 첨부에서 장애인기업 자격/우대 직접 명시 근거 미확인. 일반 입찰 부적격 판정이 아님."
+    }
+  ]
+}
