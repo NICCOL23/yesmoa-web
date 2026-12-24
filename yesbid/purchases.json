@@ -1,0 +1,1404 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-24 16:14",
+  "recheckCursor": 0,
+  "notices": [
+    {
+      "id": "R26BK01921708-000",
+      "number": "R26BK01921708",
+      "order": "000",
+      "source": "g2b",
+      "organization": "경북대학교 산학협력단",
+      "title": "AI 딥러닝 서버 구매 ",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-28 14:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921708&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01923702-000",
+      "number": "R26BK01923702",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국과학기술원",
+      "title": "(재공고) 고성능 GPU 서버 구매_263825",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923702&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01923348-000",
+      "number": "R26BK01923348",
+      "order": "000",
+      "source": "g2b",
+      "organization": "충남대학교병원",
+      "title": "충남대학교병원 노후 네트워크 장비 교체 사업",
+      "items": "[1^4322261201^네트워크스위치] · 네트워크스위치",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923348&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01923848-000",
+      "number": "R26BK01923848",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국생산기술연구원",
+      "title": "서버 구축용 그래픽카드 부품",
+      "items": "[1^4320140101^그래픽용어댑터] · 그래픽용어댑터",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 12:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923848&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01922773-000",
+      "number": "R26BK01922773",
+      "order": "000",
+      "source": "g2b",
+      "organization": "전북특별자치도 전주시",
+      "title": "비대면 자동차 저당등록 시스템 구축을 위한 전산물품 구입",
+      "items": "[1^4322250101^방화벽장치] · 방화벽장치",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922773&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01924134-000",
+      "number": "R26BK01924134",
+      "order": "000",
+      "source": "g2b",
+      "organization": "전북대학교",
+      "title": "2026년 국립대육성 ICE Flex 산학연 공동교육 연구용 기자재(워크스테이션) 구매",
+      "items": "[1^4321151501^워크스테이션] · 워크스테이션",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-31 14:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924134&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc"
+      ]
+    },
+    {
+      "id": "R26BK01923927-000",
+      "number": "R26BK01923927",
+      "order": "000",
+      "source": "g2b",
+      "organization": "대전과학기술대학교 산학협력단",
+      "title": "[ANCHOR] 중앙도서관 평생교육원 시민평생교육 관련 서버 구매 입찰",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-04 11:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923927&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01923253-000",
+      "number": "R26BK01923253",
+      "order": "000",
+      "source": "g2b",
+      "organization": "서일대학교 산학협력단",
+      "title": "[신산업분야특화선도대학] 2026년 신산업분야 특화 선도전문대학 지원사업 2.0 비품(노트북/언어모델구축용장비) 구입",
+      "items": "[1^4321150301^노트북컴퓨터] · 노트북컴퓨터",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-04 14:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923253&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "R26BK01923639-000",
+      "number": "R26BK01923639",
+      "order": "000",
+      "source": "g2b",
+      "organization": "서강대학교산학협력단",
+      "title": "노트북 외",
+      "items": "[1^4321150301^노트북컴퓨터] · 노트북컴퓨터",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-05 11:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923639&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "R26BK01922092-000",
+      "number": "R26BK01922092",
+      "order": "000",
+      "source": "g2b",
+      "organization": "서울대학교 정보화본부",
+      "title": "서울대학교 시흥캠퍼스 GPU 센터 서버설비 구매 사업(코로케이션 설비)",
+      "items": "[1^4010171501^항온항습기] · 항온항습기",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-13 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922092&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01921545-000",
+      "number": "R26BK01921545",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국생산기술연구원",
+      "title": "Micro-CT 소프트웨어 업그레이드",
+      "items": "[1^4323260501^분석및과학용소프트웨어] · 분석및과학용소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-24 18:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921545&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01919930-001",
+      "number": "R26BK01919930",
+      "order": "001",
+      "source": "g2b",
+      "organization": "대경대학교",
+      "title": "대경대학교 마이크로소프트 OVS-ES 연간 라이선스",
+      "items": "[1^4323151301^사무용소프트웨어] · 사무용소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-28 18:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919930&bidPbancOrd=001",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01921703-000",
+      "number": "R26BK01921703",
+      "order": "000",
+      "source": "g2b",
+      "organization": "울산대학교",
+      "title": "(재공고) 의과대학 통계소프트웨어 SAS 계약 건",
+      "items": "[1^4323260501^분석및과학용소프트웨어] · 분석및과학용소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921703&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01921725-000",
+      "number": "R26BK01921725",
+      "order": "000",
+      "source": "g2b",
+      "organization": "울산대학교",
+      "title": "(재공고)통계소프트웨어 KoreaPlus Statistics for General Science 계약 건",
+      "items": "[1^4323260501^분석및과학용소프트웨어] · 분석및과학용소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921725&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01921826-000",
+      "number": "R26BK01921826",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국공학대학교 산학협력단",
+      "title": "[재공고]Academic TCAD Bundle(소프트웨어)",
+      "items": "[1^4323210201^그래픽소프트웨어] · 그래픽소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921826&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01922340-000",
+      "number": "R26BK01922340",
+      "order": "000",
+      "source": "g2b",
+      "organization": "국토교통부 국토지리정보원",
+      "title": "측위보정정보 서비스를 위한 GNSMART2 SW 라이선스 구매",
+      "items": "[1^4323260501^분석및과학용소프트웨어] · 분석및과학용소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922340&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01919274-000",
+      "number": "R26BK01919274",
+      "order": "000",
+      "source": "g2b",
+      "organization": "서울대학교 정보화본부",
+      "title": "서울대학교 학생용 구글 메일 서비스 제공을 위한 연간 사용권 구매 사업(재공고입찰)",
+      "items": "[1^4323299901^클라우드소프트웨어] · 클라우드소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919274&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01921684-000",
+      "number": "R26BK01921684",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한림대학교",
+      "title": "한림대학교 한림AI-바이오헬스 R&BD센터 구축을 위한 스토리지 서버 납품 업체 선정",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921684&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01922690-000",
+      "number": "R26BK01922690",
+      "order": "000",
+      "source": "g2b",
+      "organization": "제주대학교 산학협력단",
+      "title": "대규모 언어모델(LLM) 데이터 학습 및 고성능 연산을 위한 GPU 연산 서버 구매",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 11:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922690&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01922857-000",
+      "number": "R26BK01922857",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한전KDN(주)",
+      "title": "[재공고] 양수발전소 네트워크 안정성 강화 설비 구매",
+      "items": "[1^4322172101^무선통신장치] · 무선통신장치",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 11:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922857&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01920009-001",
+      "number": "R26BK01920009",
+      "order": "001",
+      "source": "g2b",
+      "organization": "경일대학교 산학협력단",
+      "title": "조립형 데스크탑 및 모니터 구입[긴급]",
+      "items": "[1^4321150701^데스크톱컴퓨터] · 데스크톱컴퓨터",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 12:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920009&bidPbancOrd=001",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "monitor"
+      ]
+    },
+    {
+      "id": "R26BK01922888-000",
+      "number": "R26BK01922888",
+      "order": "000",
+      "source": "g2b",
+      "organization": "경일대학교",
+      "title": "교육용 소프트웨어(모바일 포렌식 솔루션) 라이센스 구입[긴급] ",
+      "items": "[1^4323250501^교육용소프트웨어] · 교육용소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-29 12:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922888&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01922386-000",
+      "number": "R26BK01922386",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국항공대학교",
+      "title": "고성능 컴퓨터 및 디스플레이 구매",
+      "items": "[1^4321150701^데스크톱컴퓨터] · 데스크톱컴퓨터",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922386&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc"
+      ]
+    },
+    {
+      "id": "R26BK01922911-000",
+      "number": "R26BK01922911",
+      "order": "000",
+      "source": "g2b",
+      "organization": "세종학당재단",
+      "title": "i-세종학당 등 화상회의 서비스(ZOOM) 이용 라이선스 구매",
+      "items": "[1^4323350201^화상회의소프트웨어] · 화상회의소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922911&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01922287-000",
+      "number": "R26BK01922287",
+      "order": "000",
+      "source": "g2b",
+      "organization": "강원특별자치도 정선군",
+      "title": "온나라2.0 스토리지 디스크 증설 구매 설치",
+      "items": "[1^4320180301^하드디스크드라이브] · 하드디스크드라이브",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922287&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01922266-000",
+      "number": "R26BK01922266",
+      "order": "000",
+      "source": "g2b",
+      "organization": "전남대학교",
+      "title": "2026년도 패키지 지원대학 사업 공동연구장비 구매(에너지12_워크스테이션 2종)",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 11:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922266&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01917889-002",
+      "number": "R26BK01917889",
+      "order": "002",
+      "source": "g2b",
+      "organization": "주식회사 마이헨지",
+      "title": "연구개발용 고성능 컴퓨터서버  (CPU 64코어 이상, GPU VRAM 96GB 이상) ",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-30 17:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917889&bidPbancOrd=002",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01921698-000",
+      "number": "R26BK01921698",
+      "order": "000",
+      "source": "g2b",
+      "organization": "울산대학교 산학협력단",
+      "title": "[울산대학교 앵커사업단] AI 실습공간 워크스테이션 및 부대장비 구매 ",
+      "items": "[1^4321151501^워크스테이션],[1^4511181101^영상모니터],[1^4321150102^컴퓨터서버],[1^4322330801^네트워크시스템장비용랙],[1^3912101101^무정전전원장치],[1^4322261201^네트워크스위치] · 워크스테이션",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921698&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "monitor",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01922627-000",
+      "number": "R26BK01922627",
+      "order": "000",
+      "source": "g2b",
+      "organization": "경기도",
+      "title": "2027년 디지털 포렌식 소프트웨어 라이선스 구입(지명경쟁)",
+      "items": "[1^4323349901^유틸리티소프트웨어] · 유틸리티소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922627&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01923049-000",
+      "number": "R26BK01923049",
+      "order": "000",
+      "source": "g2b",
+      "organization": "경기도",
+      "title": "2027년 교통정보센터 라이선스(VMware) 구매",
+      "items": "[1^4323300101^시스템관리소프트웨어] · 시스템관리소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923049&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01922115-000",
+      "number": "R26BK01922115",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국항공우주연구원",
+      "title": "해양경찰 위성활용시스템 병렬처리 스토리지 용량 증설",
+      "items": "[1^4320180301^하드디스크드라이브] · 하드디스크드라이브",
+      "publishedAt": "2026-12-23",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922115&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01920138-000",
+      "number": "R26BK01920138",
+      "order": "000",
+      "source": "g2b",
+      "organization": "충북대학교산학협력단",
+      "title": "GPU서버 및 카드부품 구매",
+      "items": "[1^4321150101^터미널서버] · 터미널서버",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-04 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920138&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01919393-000",
+      "number": "R26BK01919393",
+      "order": "000",
+      "source": "g2b",
+      "organization": "조선이공대학교 산학협력단",
+      "title": "[앵커] In-JOY Onepot 주문식 교육과정 실습기자재(데스크톱컴퓨터) 구입",
+      "items": "[1^4321150701^데스크톱컴퓨터] · 데스크톱컴퓨터",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-04 14:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919393&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc"
+      ]
+    },
+    {
+      "id": "R26BK01922839-000",
+      "number": "R26BK01922839",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국가스공사",
+      "title": "(재공고)고위험 작업현장 모니터링용 AI CCTV 시스템 구매",
+      "items": "[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치],[1^46171622^영상감시장치] · 영상감시장치",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-04 15:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922839&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "monitor"
+      ]
+    },
+    {
+      "id": "R26BK01917189-000",
+      "number": "R26BK01917189",
+      "order": "000",
+      "source": "g2b",
+      "organization": "경북대학교 정보화본부",
+      "title": "대학 공용 소프트웨어(MS OVS-ES, UCM Lite, Adobe CCE) 라이선스 구매",
+      "items": "[1^4323151301^사무용소프트웨어] · 사무용소프트웨어",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-05 12:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917189&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01922704-000",
+      "number": "R26BK01922704",
+      "order": "000",
+      "source": "g2b",
+      "organization": "국방과학연구소",
+      "title": "네트워크 공격 대응을 위한 침입감내 기술",
+      "items": "[1^7215409001^기타물품설치서비스] · 기타물품설치서비스",
+      "publishedAt": "2026-12-23",
+      "deadline": "2027-01-19 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922704&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01919824-000",
+      "number": "R26BK01919824",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한양대학교 에리카산학협력단",
+      "title": "한양대ERICA 데이터보안‧활용 혁신융합대학 사업단 NAS 8베이 스토리지 구매",
+      "items": "[1^4320180201^디스크어레이] · 디스크어레이",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-24 18:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919824&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01920360-000",
+      "number": "R26BK01920360",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한림대학교",
+      "title": "한림대학교 Station C 통합플랫폼 서버 납품 및 구축 업체 선정",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920360&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01920548-000",
+      "number": "R26BK01920548",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국원자력환경공단",
+      "title": "2026년도 백업솔루션 라이선스 구매",
+      "items": "[1^4323349901^유틸리티소프트웨어] · 유틸리티소프트웨어",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-28 12:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920548&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01919422-000",
+      "number": "R26BK01919422",
+      "order": "000",
+      "source": "g2b",
+      "organization": "국가과학기술연구회",
+      "title": "AI 과학자 및 과학 특화 에이전트 개발 노트북 컴퓨터 (MacBook Pro)",
+      "items": "[1^9943211503^융복합노트북컴퓨터] · 융복합노트북컴퓨터",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919422&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "R26BK01920175-000",
+      "number": "R26BK01920175",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국기술교육대학교",
+      "title": "2027년도 디자인 소프트웨어 라이센스 갱신",
+      "items": "[1^4323210201^그래픽소프트웨어] · 그래픽소프트웨어",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920175&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01920796-000",
+      "number": "R26BK01920796",
+      "order": "000",
+      "source": "g2b",
+      "organization": "순천향대학교 산학협력단",
+      "title": "[순천향대학교 산학협력단] 연구용 스토리지 증설용 SSD 구매",
+      "items": "[1^4320183001^SSD저장장치] · SSD저장장치",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920796&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01919120-000",
+      "number": "R26BK01919120",
+      "order": "000",
+      "source": "g2b",
+      "organization": "서울특별시 서울시립대학교 산학협력단",
+      "title": "고성능 GPU 클러스터 구매",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919120&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01920264-000",
+      "number": "R26BK01920264",
+      "order": "000",
+      "source": "g2b",
+      "organization": "서울과학기술대학교",
+      "title": "2026년도 Step-Up 신임교수 연구기자재(네트워크분석기) 구매",
+      "items": "[1^4111371101^네트웍분석기] · 네트웍분석기",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920264&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01919010-000",
+      "number": "R26BK01919010",
+      "order": "000",
+      "source": "g2b",
+      "organization": "경상북도 공공보건의료지원단",
+      "title": "통계분석 소프트웨어(SAS) 사용권 구매",
+      "items": "[1^4323260501^분석및과학용소프트웨어] · 분석및과학용소프트웨어",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-29 12:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919010&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01906357-000",
+      "number": "R26BK01906357",
+      "order": "000",
+      "source": "g2b",
+      "organization": "강원특별자치도교육청 한국국방과학고등학교",
+      "title": "2026학년도 한국국방과학고등학교 국방 AI·SW교육 기자재 구입(조립식 컴퓨터 2종)",
+      "items": "[1^4321150701^데스크톱컴퓨터],[1^4321150701^데스크톱컴퓨터] · 데스크톱컴퓨터",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906357&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc"
+      ]
+    },
+    {
+      "id": "R26BK01919605-001",
+      "number": "R26BK01919605",
+      "order": "001",
+      "source": "g2b",
+      "organization": "한남대학교",
+      "title": "[한남대학교] 교육·연구용 PC 및 모니터 구매 제한경쟁입찰",
+      "items": "[1^4321150701^데스크톱컴퓨터],[1^4321190201^액정모니터] · 데스크톱컴퓨터",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919605&bidPbancOrd=001",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "monitor"
+      ]
+    },
+    {
+      "id": "R26BK01918722-000",
+      "number": "R26BK01918722",
+      "order": "000",
+      "source": "g2b",
+      "organization": "DYETEC연구원",
+      "title": "고성능 GPU 워크스테이션",
+      "items": "[1^4321151501^워크스테이션] · 워크스테이션",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918722&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "parts"
+      ]
+    },
+    {
+      "id": "R26BK01918674-000",
+      "number": "R26BK01918674",
+      "order": "000",
+      "source": "g2b",
+      "organization": "주식회사 인이지(Ineeji)",
+      "title": "인공지능 학습용 고성능 GPU 서버 구매",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918674&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01919336-000",
+      "number": "R26BK01919336",
+      "order": "000",
+      "source": "g2b",
+      "organization": "전북과학대학교 산학협력단",
+      "title": "전북과학대학교 치위생과 실험실습기자재 다용도 디지털 실습용 워크스테이션 외 3종 구매",
+      "items": "[1^4230150201^의학교육용마네킹],[1^4321151501^워크스테이션],[1^5611210601^스툴의자],[1^4321151501^워크스테이션] · 의학교육용마네킹",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-30 15:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919336&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc"
+      ]
+    },
+    {
+      "id": "R26BK01918880-000",
+      "number": "R26BK01918880",
+      "order": "000",
+      "source": "g2b",
+      "organization": "호서대학교",
+      "title": "[대학혁신]2026학년도 특성화 학과 실험실습기자재 구축 공모 사업 전산 구매",
+      "items": "[1^4321150901^태블릿컴퓨터] · 태블릿컴퓨터",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918880&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc"
+      ]
+    },
+    {
+      "id": "R26BK01919218-000",
+      "number": "R26BK01919218",
+      "order": "000",
+      "source": "g2b",
+      "organization": "국립소방병원",
+      "title": "2027년 국립소방병원 복합기, 프린터 토너류 단가계약 업체 선정",
+      "items": "[1^4410310302^정품토너] · 정품토너",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919218&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "printer",
+        "supplies"
+      ]
+    },
+    {
+      "id": "R26BK01919003-000",
+      "number": "R26BK01919003",
+      "order": "000",
+      "source": "g2b",
+      "organization": "광주과학기술원",
+      "title": "고성능 컴퓨팅 클러스터 관리 및 데이터 서버",
+      "items": "[1^4321159401^특수목적컴퓨터] · 특수목적컴퓨터",
+      "publishedAt": "2026-12-22",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919003&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01920113-000",
+      "number": "R26BK01920113",
+      "order": "000",
+      "source": "g2b",
+      "organization": "계명대학교 산학협력단",
+      "title": "앵커행정팀 [초광역로봇반도체] 피지컬 AI 학습용 고성능 서버 구입",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-22",
+      "deadline": "2027-01-04 11:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920113&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01920722-000",
+      "number": "R26BK01920722",
+      "order": "000",
+      "source": "g2b",
+      "organization": "국방부 국군재정관리단",
+      "title": "(266060-G)이동식 현장 부품제조 3D프린터 제작소 제조",
+      "items": "[1^2326150701^3차원프린터] · 3차원프린터",
+      "publishedAt": "2026-12-22",
+      "deadline": "2027-01-05 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920722&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "printer"
+      ]
+    },
+    {
+      "id": "R26BK01916550-000",
+      "number": "R26BK01916550",
+      "order": "000",
+      "source": "g2b",
+      "organization": "인천대학교",
+      "title": "[인천대학교] 연구실험실 분전반 전기사용량 모니터링 시스템 구축 공사 관급자재(전류량 모니터링 분전반)",
+      "items": "[1^3912110101^분전반] · 분전반",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916550&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "monitor"
+      ]
+    },
+    {
+      "id": "R26BK01918157-000",
+      "number": "R26BK01918157",
+      "order": "000",
+      "source": "g2b",
+      "organization": "해양수산부 국립수산과학원",
+      "title": "2027년 실험용 마우스 연간 구매 단가계약",
+      "items": "[1^1010151001^쥐] · 쥐",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918157&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "peripheral"
+      ]
+    },
+    {
+      "id": "R26BK01917915-000",
+      "number": "R26BK01917915",
+      "order": "000",
+      "source": "g2b",
+      "organization": "전남대학교",
+      "title": "2026학년도 실험실습기자재 구매(인센티브_3차원프린터)",
+      "items": "[1^2326150701^3차원프린터] · 3차원프린터",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917915&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "printer"
+      ]
+    },
+    {
+      "id": "R26BK01916004-000",
+      "number": "R26BK01916004",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국과학기술원",
+      "title": "딥러닝 기반 영상검사 소프트웨어 라이선스 구매_263938",
+      "items": "[1^6010640202^정보통신망실습장비] · 정보통신망실습장비",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916004&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01917545-000",
+      "number": "R26BK01917545",
+      "order": "000",
+      "source": "g2b",
+      "organization": "제주대학교 디지털정보처",
+      "title": "제주대학교 상용소프트웨어(백신) 연간 라이선스 구매",
+      "items": "[1^4323320501^보안소프트웨어] · 보안소프트웨어",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917545&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01916934-000",
+      "number": "R26BK01916934",
+      "order": "000",
+      "source": "g2b",
+      "organization": "제주대학교 디지털정보처",
+      "title": "제주대학교 상용소프트웨어(MS OVS-ES) 연간 라이선스 구매",
+      "items": "[1^4323151301^사무용소프트웨어] · 사무용소프트웨어",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916934&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01916864-000",
+      "number": "R26BK01916864",
+      "order": "000",
+      "source": "g2b",
+      "organization": "울산과학기술원",
+      "title": "울산과학기술원 그래픽처리장치서버 구매",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916864&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01916459-000",
+      "number": "R26BK01916459",
+      "order": "000",
+      "source": "g2b",
+      "organization": "충북대학교산학협력단",
+      "title": "[앵커사업단] AI 서버 구매",
+      "items": "[1^4321159201^AI서버] · AI서버",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 11:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916459&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01916432-000",
+      "number": "R26BK01916432",
+      "order": "000",
+      "source": "g2b",
+      "organization": "국가과학기술연구회",
+      "title": "GPU 워크스테이션",
+      "items": "[1^4321151501^워크스테이션] · 워크스테이션",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-28 18:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916432&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "parts"
+      ]
+    },
+    {
+      "id": "R26BK01918142-000",
+      "number": "R26BK01918142",
+      "order": "000",
+      "source": "g2b",
+      "organization": "중앙대학교 산학협력단",
+      "title": "AI/딥러닝 워크스테이션 구매",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918142&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01917627-000",
+      "number": "R26BK01917627",
+      "order": "000",
+      "source": "g2b",
+      "organization": "성균관대학교 (인)산학협력단",
+      "title": "[성균관대(6-20261201-2)]AI 클러스터 확장용 GPU 서버 구축(서울시 지역혁신중심 대학지원체계(RISE)사업)",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917627&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01916059-000",
+      "number": "R26BK01916059",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국지질자원연구원",
+      "title": "대용량 자료 스토리지 시스템용 HDD 외 1종 구입",
+      "items": "[1^4320180301^하드디스크드라이브] · 하드디스크드라이브",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916059&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01916414-000",
+      "number": "R26BK01916414",
+      "order": "000",
+      "source": "g2b",
+      "organization": "조선간호대학교",
+      "title": "조선간호대학교 학습성과관리시스템(FINEST) 네트워크 장비 구매",
+      "items": "[1^4322261201^네트워크스위치] · 네트워크스위치",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916414&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01916663-000",
+      "number": "R26BK01916663",
+      "order": "000",
+      "source": "g2b",
+      "organization": "국립군산대학교 산학협력단",
+      "title": "고성능 그래픽카드(GPU) 구매",
+      "items": "[1^4320140101^그래픽용어댑터] · 그래픽용어댑터",
+      "publishedAt": "2026-12-21",
+      "deadline": "2026-12-29 17:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916663&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts"
+      ]
+    },
+    {
+      "id": "R26BK01917049-000",
+      "number": "R26BK01917049",
+      "order": "000",
+      "source": "g2b",
+      "organization": "창원대학교 산학협력단",
+      "title": "교육실습용 노트북",
+      "items": "[1^4321150301^노트북컴퓨터] · 노트북컴퓨터",
+      "publishedAt": "2026-12-21",
+      "deadline": "2027-01-05 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917049&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "R26BK01915540-000",
+      "number": "R26BK01915540",
+      "order": "000",
+      "source": "g2b",
+      "organization": "전북대학교 산학협력단",
+      "title": "피지컬AI 연구용 노트북컴퓨터",
+      "items": "[1^4321150301^노트북컴퓨터],[1^4321150301^노트북컴퓨터],[1^4321150301^노트북컴퓨터],[1^4321150301^노트북컴퓨터],[1^4321150301^노트북컴퓨터],[1^4321150301^노트북컴퓨터],[1^4321150301^노트북컴퓨터] · 노트북컴퓨터",
+      "publishedAt": "2026-12-19",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915540&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "R26BK01915546-000",
+      "number": "R26BK01915546",
+      "order": "000",
+      "source": "g2b",
+      "organization": "전북대학교 산학협력단",
+      "title": "피지컬AI 연구용 데스크톱 컴퓨터",
+      "items": "[1^4321150701^데스크톱컴퓨터],[1^4321150701^데스크톱컴퓨터],[1^4321150701^데스크톱컴퓨터] · 데스크톱컴퓨터",
+      "publishedAt": "2026-12-19",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915546&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc"
+      ]
+    },
+    {
+      "id": "R26BK01915536-000",
+      "number": "R26BK01915536",
+      "order": "000",
+      "source": "g2b",
+      "organization": "전북대학교 산학협력단",
+      "title": "피지컬AI 연구용 고성능 GPU 그래픽카드",
+      "items": "[1^4320140101^그래픽용어댑터],[1^4320140101^그래픽용어댑터],[1^4320140101^그래픽용어댑터] · 그래픽용어댑터",
+      "publishedAt": "2026-12-19",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915536&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts"
+      ]
+    },
+    {
+      "id": "R26BK01914396-000",
+      "number": "R26BK01914396",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국원자력연구원",
+      "title": "한국원자력연구원 정읍 분원 실험용 마우스 CrlOri:CD1(ICR) 10SE 외 28종 단가계약",
+      "items": "[1^1010151001^쥐] · 쥐",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-28 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914396&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "peripheral"
+      ]
+    },
+    {
+      "id": "R26BK01913204-000",
+      "number": "R26BK01913204",
+      "order": "000",
+      "source": "g2b",
+      "organization": "서울교육대학교",
+      "title": "디지털 교육환경 구축 소프트웨어 라이선스 연간 사용권 구매(MS OVS-ES) 재공고",
+      "items": "[1^4323151301^사무용소프트웨어] · 사무용소프트웨어",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-28 14:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913204&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01914299-000",
+      "number": "R26BK01914299",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국산업기술시험원",
+      "title": "구조해석 소프트웨어 유지 및 지원서비스",
+      "items": "[1^4323260501^분석및과학용소프트웨어] · 분석및과학용소프트웨어",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-29 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914299&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
+      "id": "R26BK01913977-000",
+      "number": "R26BK01913977",
+      "order": "000",
+      "source": "g2b",
+      "organization": "건국대학교 산학협력단",
+      "title": "[ANCHOR사업] 건국대학교 KU 원헬스 ECO-SEOUL 산학협력 거점 구축 세미나실 기자재 (전자칠판 외 1종) 구매",
+      "items": "[1^4411190201^전자칠판] · 전자칠판",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-29 12:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913977&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "touch"
+      ]
+    },
+    {
+      "id": "R26BK01913444-000",
+      "number": "R26BK01913444",
+      "order": "000",
+      "source": "g2b",
+      "organization": "가천대학교",
+      "title": "국제어학원팀 기자재(노트북) 구입",
+      "items": "[1^4321150301^노트북컴퓨터] · 노트북컴퓨터",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913444&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "R26BK01914172-000",
+      "number": "R26BK01914172",
+      "order": "000",
+      "source": "g2b",
+      "organization": "재단법인 대구기계부품연구원",
+      "title": "첨단제조 플랫폼 데이터 서버(1단계)",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-18",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914172&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01912045-000",
+      "number": "R26BK01912045",
+      "order": "000",
+      "source": "g2b",
+      "organization": "부산대학교",
+      "title": "부산대학교 농생명 데이터 허브(MAD Hub) 연계 Physical AI를 위한 서버 인프라 구축 사업",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-18",
+      "deadline": "2027-01-05 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01912045&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "pc",
+        "network"
+      ]
+    }
+  ]
+}
