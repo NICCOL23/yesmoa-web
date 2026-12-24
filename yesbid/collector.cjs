@@ -27,7 +27,7 @@ function client(key,fetchImpl=fetch){
   let calls=0;
   const decoded=key.includes('%')?decodeURIComponent(key):key;
   return async(base,params)=>{
-    if(++calls>80)throw Error('Per-run API budget exceeded; cached items resume next run');
+    if(++calls>Math.min(200,Math.max(1,Number(process.env.COLLECTOR_MAX_CALLS)||80)))throw Error('Per-run API budget exceeded; cached items resume next run');
     const url=new URL(base);Object.entries({...params,serviceKey:decoded}).forEach(([k,v])=>url.searchParams.set(k,String(v)));
     let resp;try{resp=await fetchImpl(url,{signal:AbortSignal.timeout(25000)});}catch{throw Error('API network failure');}
     if(!resp.ok)throw Error('API HTTP '+resp.status);
@@ -58,6 +58,7 @@ async function onbid(key,previous,now,cache={}){
     opbdDtStart:compact(today),opbdDtEnd:compact(kst(now+90*86400000).slice(0,10)),pbancYmdStart:compact(floor),pbancYmdEnd:compact(today)
   });
   const result=[],seen=new Set();
+  console.log('onbid: '+notices.length+' notice records; '+Object.keys(cache).length+' cached item lists');
   for(const n of notices){
     const id=String(n.pbancMngNo??'');if(!id)throw Error('Missing Onbid ID');
     seen.add(id);
