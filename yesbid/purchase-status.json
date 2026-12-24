@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-24 22:49",
+  "collection": {
+    "status": "failed",
+    "lastSuccessAt": "2026-12-24 21:06",
+    "error": "API network failure (UND_ERR_CONNECT_TIMEOUT)"
+  },
+  "location": {
+    "status": "not-checked",
+    "checkedAt": null
+  }
+}
