@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24 16:14",
-  "recheckCursor": 0,
+  "checkedAt": "2026-12-24 20:07",
+  "recheckCursor": 20,
   "notices": [
     {
       "id": "R26BK01921708-000",
@@ -31,6 +31,24 @@
       "publishedAt": "2026-12-24",
       "deadline": "2026-12-30 10:00",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923702&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01924568-000",
+      "number": "R26BK01924568",
+      "order": "000",
+      "source": "g2b",
+      "organization": "한국에너지공과대학교",
+      "title": "(재공고)한국에너지공과대학교 GPU-TEE 서버 구매",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924568&bidPbancOrd=000",
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
@@ -70,6 +88,23 @@
       "cancelled": false,
       "categories": [
         "parts",
+        "network"
+      ]
+    },
+    {
+      "id": "R26BK01924488-000",
+      "number": "R26BK01924488",
+      "order": "000",
+      "source": "g2b",
+      "organization": "대구경북과학기술원",
+      "title": "AI 연산용 고성능 서버 구매(재공고)",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-30 12:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924488&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
         "network"
       ]
     },
@@ -142,6 +177,23 @@
       ]
     },
     {
+      "id": "R26BK01924022-000",
+      "number": "R26BK01924022",
+      "order": "000",
+      "source": "g2b",
+      "organization": "제주대학교",
+      "title": "제주대학교 CLL 연계 글로벌 온라인 학습 플랫폼(Coursera) 라이선스 구매 계약",
+      "items": "[1^4323250501^교육용소프트웨어] · 교육용소프트웨어",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-05 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924022&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
+      ]
+    },
+    {
       "id": "R26BK01923639-000",
       "number": "R26BK01923639",
       "order": "000",
@@ -156,6 +208,23 @@
       "cancelled": false,
       "categories": [
         "laptop"
+      ]
+    },
+    {
+      "id": "R26BK01924495-000",
+      "number": "R26BK01924495",
+      "order": "000",
+      "source": "g2b",
+      "organization": "건국대학교 산학협력단",
+      "title": "\t[건국대학교 산학협력단] 기계/로봇/자동차공학부(김창완 교수) 전동화차량 소음·진동 계측 및 분석 소프트웨어",
+      "items": "[1^4323260501^분석및과학용소프트웨어] · 분석및과학용소프트웨어",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-05 14:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924495&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "software"
       ]
     },
     {
@@ -174,23 +243,6 @@
       "categories": [
         "parts",
         "network"
-      ]
-    },
-    {
-      "id": "R26BK01921545-000",
-      "number": "R26BK01921545",
-      "order": "000",
-      "source": "g2b",
-      "organization": "한국생산기술연구원",
-      "title": "Micro-CT 소프트웨어 업그레이드",
-      "items": "[1^4323260501^분석및과학용소프트웨어] · 분석및과학용소프트웨어",
-      "publishedAt": "2026-12-23",
-      "deadline": "2026-12-24 18:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921545&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
-        "software"
       ]
     },
     {
@@ -604,23 +656,6 @@
       "publishedAt": "2026-12-23",
       "deadline": "2027-01-19 10:00",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922704&bidPbancOrd=000",
-      "disposition": "purchase",
-      "cancelled": false,
-      "categories": [
-        "network"
-      ]
-    },
-    {
-      "id": "R26BK01919824-000",
-      "number": "R26BK01919824",
-      "order": "000",
-      "source": "g2b",
-      "organization": "한양대학교 에리카산학협력단",
-      "title": "한양대ERICA 데이터보안‧활용 혁신융합대학 사업단 NAS 8베이 스토리지 구매",
-      "items": "[1^4320180201^디스크어레이] · 디스크어레이",
-      "publishedAt": "2026-12-22",
-      "deadline": "2026-12-24 18:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919824&bidPbancOrd=000",
       "disposition": "purchase",
       "cancelled": false,
       "categories": [
