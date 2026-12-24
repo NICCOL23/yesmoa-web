@@ -1,8 +1,34 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24 21:06",
+  "checkedAt": "2026-12-24 23:51",
   "recheckCursor": 0,
   "recheckedCount": 74,
+  "verification": {
+    "confirmedCount": 74,
+    "unverifiedCount": 0
+  },
+  "collection": {
+    "status": "completed",
+    "startedAt": "2026-12-24 22:47",
+    "checkedAt": "2026-12-24 23:51",
+    "searchCompleted": 30,
+    "searchTotal": 30,
+    "rechecked": 74,
+    "recheckTotal": 74,
+    "unverifiedCount": 0,
+    "apiCalls": 105,
+    "confirmedCount": 74
+  },
+  "location": {
+    "status": "blocked",
+    "checkedAt": "2026-12-24 23:51",
+    "lastSuccessAt": null,
+    "lookups": 1,
+    "unavailable": true,
+    "errorCode": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+    "verified": 0,
+    "total": 74
+  },
   "notices": [
     {
       "id": "R26BK01921708-000",

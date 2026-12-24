@@ -1,13 +1,27 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24 23:03",
+  "checkedAt": "2026-12-24 23:51",
   "collection": {
-    "status": "failed",
-    "lastSuccessAt": "2026-12-24 21:06",
-    "error": "API network failure (UND_ERR_CONNECT_TIMEOUT)"
+    "status": "completed",
+    "startedAt": "2026-12-24 22:47",
+    "checkedAt": "2026-12-24 23:51",
+    "searchCompleted": 30,
+    "searchTotal": 30,
+    "rechecked": 74,
+    "recheckTotal": 74,
+    "unverifiedCount": 0,
+    "apiCalls": 105,
+    "confirmedCount": 74,
+    "lastSuccessAt": "2026-12-24 23:51"
   },
   "location": {
-    "status": "not-checked",
-    "checkedAt": null
+    "status": "blocked",
+    "checkedAt": "2026-12-24 23:51",
+    "lastSuccessAt": null,
+    "lookups": 1,
+    "unavailable": true,
+    "errorCode": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
+    "verified": 0,
+    "total": 74
   }
 }
