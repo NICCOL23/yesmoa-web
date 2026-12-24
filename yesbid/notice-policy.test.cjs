@@ -1,0 +1,5 @@
+const {test}=require('node:test'),assert=require('node:assert/strict');const {activeSale,regionFromAddress,matchesRegion}=require('./notice-policy.cjs');
+const now=Date.parse('2026-12-24T12:00:00+09:00'),base={title:'불용품 매각',deadline:'2026-12-30 17:00',disposition:'sale'};
+test('sale search and popup share server/storage eligibility and expiry',()=>{for(const items of ['비디오서버','스토리지장치','데스크톱컴퓨터','액정모니터'])assert(activeSale({...base,items},now));for(const patch of [{cancelled:true},{closed:true},{disposition:'purchase'},{deadline:'2026-12-24 11:59'},{title:'취소 공고'}])assert(!activeSale({...base,items:'컴퓨터',...patch},now));assert(!activeSale({...base,items:'냉장고'},now))});
+test('verified location wins over institution name and unknown stays explicit',()=>{assert.equal(regionFromAddress('경기도 광주시 송정동'),'경기');assert.equal(regionFromAddress('부산광역시 해운대구'),'부산');assert.equal(regionFromAddress('서울대학교'),'');assert(matchesRegion({region:'부산',organization:'서울기관 부산지사'},'부산'));assert(!matchesRegion({region:'부산',organization:'서울기관 부산지사'},'서울'));assert(matchesRegion({region:''},'unknown'));assert(!matchesRegion({region:'경기'},'광주'))});
+
