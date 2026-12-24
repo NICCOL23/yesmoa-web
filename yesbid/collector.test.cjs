@@ -25,6 +25,11 @@ test('network errors never expose credential in diagnostic',async()=>{
  const call=client('private-test-value',async url=>{throw Error(String(url));});
  await assert.rejects(call('https://apis.data.go.kr/example',{}),e=>!e.message.includes('private-test-value'));
 });
+test('access denial reports only a known provider reason and never an echoed key',async()=>{
+ const key='private-access-test-key';
+ const call=client(key,async()=>({ok:false,status:403,text:async()=>'<returnAuthMsg>SERVICE_ACCESS_DENIED_ERROR</returnAuthMsg><request>'+key+'</request>'}));
+ await assert.rejects(call('https://apis.data.go.kr/example',{}),e=>e.message==='API HTTP 403 (SERVICE_ACCESS_DENIED_ERROR)'&&!e.message.includes(key));
+});
 test('revised/cancelled IDs remove old rows while unrelated history is kept',()=>{
  const old={notices:[{id:'a'},{id:'b'}]};
  assert.deepEqual(mergeBoard(old,'onbid',[],'2026-12-24 12:00',new Set(['a'])).notices,[{id:'b'}]);
