@@ -1,0 +1,312 @@
+{
+  "checkedAt": "2026-12-24T15:47:19.813Z",
+  "scope": "13 unresolved notices and 4 additional specification workbooks",
+  "pdfDocuments": [
+    {
+      "noticeId": "R26BK01924022-000",
+      "name": "입찰공고서_R26BK01924022.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924022&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "49c341b77b536d50d46ccaeeb6f4cc7b28afa327308ac411ae48804b23b38a50",
+      "pages": 12,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01924022-000",
+      "name": "제주대학교 Coursera 교육 플랫폼 이용권 구매규격서(단일규격사유서포함).pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924022&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+      "sha256": "97849b132fa5669e6769bb8be4dddad2d3f001fef758ff2b3ebb1ae949020838",
+      "pages": 25,
+      "visualPages": [
+        13,
+        15
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01922092-000",
+      "name": "공고서_R26BK01922092-000.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922092&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "a395123a1c50944b8cf2347734300f620eeb241796908cab62714d660c7ed490",
+      "pages": 12,
+      "visualPages": [
+        12
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01921684-000",
+      "name": "1. 입찰공고문.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01921684&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+      "sha256": "ef91e686c7a452e283259db734a151daad3a9c2a70c42de40cb2c8a1694c7549",
+      "pages": 2,
+      "visualPages": [
+        2
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01922287-000",
+      "name": "공고문.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922287&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "27e538d172362fb8664e44bff77b5fdecde045edc96ebaedb853acadabdd6c3f",
+      "pages": 4,
+      "visualPages": [
+        4
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01922287-000",
+      "name": "물품공급 기술지원 협약서.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922287&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+      "sha256": "4e97ce9d0311e38e2fd7d7cf0d6fd5673543e67ac4bf707a4217c0bc1362d7a7",
+      "pages": 1,
+      "visualPages": [
+        1
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01922627-000",
+      "name": "입찰공고문(2027년 디지털 포렌식 소프트웨어 라이선스 구입).pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922627&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "2f53020c62d165f1a45ddc952a455f7aadefaa1431bb92a971be07e8b8646550",
+      "pages": 6,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01922627-000",
+      "name": "261106 계약 일반조건.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922627&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+      "sha256": "47aceb1cb149c7714204f50d5faf5591a0fb0728026ca542b08d7f3d6fa66c8d",
+      "pages": 54,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01922704-000",
+      "name": "붙임 1. 핵심기술과제 시제업체 선정 제안서 공모문 및 제안요청서.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922704&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "10ef3149d7781b46d1864ce9a0684a42392b24c35fc5096c50f8c55f352454be",
+      "pages": 77,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01920360-000",
+      "name": "1. 입찰공고문.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920360&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "89f516583f141b7a7a69bcbe06baa5387719b9fd54d4521eab33705b2843d871",
+      "pages": 2,
+      "visualPages": [
+        2
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01906357-000",
+      "name": "붙임2. 공고문(결재용).pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906357&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+      "sha256": "8c2b43db7df1914dd5240d3b7141677018ebc0a903557fda97ba846044c49640",
+      "pages": 7,
+      "visualPages": [
+        7
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01919218-000",
+      "name": "1. 2027년도 국립소방병원 토너 단가계약 과업지시서.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919218&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+      "sha256": "a26b20a0872504456cf0dce7d1dcede0e66edb9f4a5dae2e55c465f2e8a7e278",
+      "pages": 12,
+      "visualPages": [
+        1
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01919218-000",
+      "name": "3. 2027년도 국립소방병원 토너 단가계약 특수조건.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919218&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+      "sha256": "65acee0a539f25a2aa154106a0ec63d424bb32235a71e4acbe34ee2fdd066e12",
+      "pages": 8,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01919218-000",
+      "name": "0. 입찰공고문(토너 단가계약).pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919218&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+      "sha256": "283c7303380069d3fb55e7483f172848c0915a35cbef58122cfe953147f7cef2",
+      "pages": 4,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01917627-000",
+      "name": "붙임1. [성균관대](6-20261201-2)입찰공고문.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917627&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "34ca497429e2ba4f72a13c32141841217af6b30d2c0c15053eaadc14d97aefa5",
+      "pages": 1,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01917627-000",
+      "name": "붙임2. 규격서 및 시방서.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917627&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+      "sha256": "f881d83fa02b210bdf8f2cbf9ec3a8e54459ffd2a861fc7e7d6fbd557a19181f",
+      "pages": 6,
+      "visualPages": [
+        2
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01917627-000",
+      "name": "붙임3. 물품구매입찰유의서.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917627&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+      "sha256": "9e2e4f018af5c9e312f3b5126e2e43e96840ca2ad3abcc673a72f23aa920780d",
+      "pages": 3,
+      "visualPages": [
+        1,
+        2,
+        3
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01917627-000",
+      "name": "붙임4. 물품구매계약일반조건.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917627&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+      "sha256": "3b0c2ebee2cdd692686c7dbe3860519073952c667cd17e70a0d903dc9cb0fd50",
+      "pages": 4,
+      "visualPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01917627-000",
+      "name": "붙임5. 청렴계약 이행각서 및 입찰특별유의서.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917627&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01",
+      "sha256": "093fe9166f5e02d04583dc2c7197bb63f00dd530b9abf7b0baf9ebc787199422",
+      "pages": 3,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01916414-000",
+      "name": "붙임2. 과업지시서.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916414&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "1370c769759db992f094974a5d01e51635de309592caac32ef0ebe794c5ea82a",
+      "pages": 27,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01916414-000",
+      "name": "붙임1. 입찰공고문.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916414&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+      "sha256": "2395d95e2a77410c142c231ebde5001fcbd5cf2ded145b4b161d7daa006ba5c4",
+      "pages": 10,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01917049-000",
+      "name": "공고서(국가_규가_고시금액 미만_공급).pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917049&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "02fa3ebc988ac01333474db1ac6f71144de85d40ac1d3dcbd174f7504408bedc",
+      "pages": 13,
+      "visualPages": [
+        12
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01917049-000",
+      "name": "규격서.pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917049&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+      "sha256": "824fcb3991e828d8a6fee2d29161f23a72f6753ed0b76b555f71649d5a55b0df",
+      "pages": 2,
+      "visualPages": [],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    },
+    {
+      "noticeId": "R26BK01912045-000",
+      "name": "공고서[R26BK01912045](국가,협상,고시이상).pdf",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912045&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "bc368a33d8f30eab19c89e2127851a3832068e0c68d32af58cac3881d088ee92",
+      "pages": 15,
+      "visualPages": [
+        15
+      ],
+      "result": "no-direct-disability-clause-found",
+      "method": "full-text and visual review of low-text pages"
+    }
+  ],
+  "workbooks": [
+    {
+      "noticeId": "R26BK01922773-000",
+      "name": "내역서.xlsx",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922773&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+      "sha256": "cd69d5678d6956101a945e57ec25302e35352792002047f9f7ab751e9fec1af0",
+      "result": "no-direct-disability-clause-found",
+      "method": "shared strings and worksheet text inspection"
+    },
+    {
+      "noticeId": "R26BK01922266-000",
+      "name": "내역서(워크스테이션 2종)_공고용.xlsx",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922266&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+      "sha256": "65b9d619b81293df0513e70765cf50f413fac62c6599a67d408ff3dda996bf84",
+      "result": "no-direct-disability-clause-found",
+      "method": "shared strings and worksheet text inspection"
+    },
+    {
+      "noticeId": "R26BK01918880-000",
+      "name": "2026-대학혁신 실험실습 전산 기계기구 규격서.xlsx",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918880&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+      "sha256": "31580a69f10fce3b4a72c461c7897ec79d95665925ae798018e458e6dcb6fe9a",
+      "result": "no-direct-disability-clause-found",
+      "method": "shared strings and worksheet text inspection"
+    },
+    {
+      "noticeId": "R26BK01919218-000",
+      "name": "2. 물품내역서(규격서).xlsx",
+      "sourceUrl": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919218&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+      "sha256": "55d95c13bb0902c64f5dfb15bc7114162aa1e823b8245c4848bbf9e7628c847a",
+      "result": "no-direct-disability-clause-found",
+      "method": "shared strings and worksheet text inspection"
+    }
+  ]
+}
