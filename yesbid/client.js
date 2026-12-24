@@ -50,7 +50,7 @@
         endpoint.searchParams.set('v',String(Math.floor(Date.now()/300000)));
         const response=await fetch(endpoint.href,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(20000)});
         if(!response.ok)throw Error('Feed unavailable');
-        const body=await response.text();if(body===last)return;
+        const body=await response.text();
         const boards=validate(JSON.parse(body));
         const changes=boards.map(board=>{
           const section=doc.getElementById('ymab-'+board.source+'-live-board');
