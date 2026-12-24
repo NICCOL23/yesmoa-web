@@ -33,11 +33,11 @@ function responseItems(raw){
 function client(key,fetchImpl=fetch){
   let calls=0;
   const decoded=key.includes('%')?decodeURIComponent(key):key;
-  return async(base,params)=>{
+  const call=async(base,params)=>{
     const url=new URL(base);Object.entries({...params,serviceKey:decoded}).forEach(([k,v])=>url.searchParams.set(k,String(v)));
     let resp;
     for(let attempt=0;attempt<3;attempt++){
-      if(++calls>Math.min(200,Math.max(1,Number(process.env.COLLECTOR_MAX_CALLS)||80)))throw Error('Per-run API budget exceeded; cached items resume next run');
+      if(calls>=Math.min(200,Math.max(1,Number(process.env.COLLECTOR_MAX_CALLS)||80))){const error=Error('Per-run API budget exhausted; checkpoint resumes next run');error.code='API_BUDGET_EXCEEDED';throw error}calls++;
       try{
         resp=await fetchImpl(url,{signal:AbortSignal.timeout(25000)});
         if(![429,500,502,503,504].includes(resp.status)||attempt===2)break;
@@ -58,6 +58,9 @@ function client(key,fetchImpl=fetch){
     let json;try{json=await resp.json();}catch{throw Error('API returned non-JSON');}
     return responseItems(json);
   };
+  call.remaining=()=>Math.max(0,Math.min(200,Math.max(1,Number(process.env.COLLECTOR_MAX_CALLS)||80))-calls);
+  call.callsUsed=()=>calls;
+  return call;
 }
 async function pages(call,url,params){
   let rows=[],total;
