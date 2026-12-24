@@ -15,6 +15,9 @@ function normalize(n,now){
  const url=new URL(n.bidNtceDtlUrl||n.bidNtceUrl);if(url.protocol!=='https:'||url.hostname!=='www.g2b.go.kr')throw Error('Invalid official URL');
  const row={id:n.bidNtceNo+'-'+String(n.bidNtceOrd||'000'),number:String(n.bidNtceNo),order:String(n.bidNtceOrd||'000'),source:'g2b',organization:String(n.dminsttNm||n.ntceInsttNm||''),title,items:items.slice(0,1900),publishedAt:apiDate(n.bidNtceDt,true),deadline:apiDate(n.bidClseDt),url:url.href,disposition:'purchase',cancelled:false,categories};
  row.institutionCode=String(n.dminsttCd||n.ntceInsttCd||'');
+ row.documents=[];for(let i=1;i<=10;i++){const value=n['ntceSpecDocUrl'+i];if(!value)continue;try{const u=new URL(value);if(u.hostname==='www.g2b.go.kr'&&u.protocol==='https:'&&u.searchParams.get('bidPbancNo')===row.number&&u.searchParams.get('bidPbancOrd')===row.order)row.documents.push({url:u.href,name:String(n['ntceSpecFileNm'+i]||'')})}catch{}}
+ row.documentsPossiblyTruncated=Boolean(n.ntceSpecDocUrl10);
+ row.restrictedToNamedSupplier=/수의시담|다자간수의시담|전자시담/.test([n.bidMethdNm,n.sucsfbidMthdNm,n.sucsfbidMthdDtlNm].join(' '));
  row.locationAddress=String(n.dminsttAddr||n.dminsttAdrs||'');row.region=regionFromAddress(row.locationAddress);row.regionBasis=row.region?'institution-address':'unknown';
  return validPurchase(row,now)?row:null;
 }
