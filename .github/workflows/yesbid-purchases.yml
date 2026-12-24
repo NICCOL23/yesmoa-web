@@ -19,8 +19,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - uses: actions/cache/restore@v4
+        with:
+          path: yesbid/institution-cache.json
+          key: yesbid-institution-locations-${{ github.run_id }}
+          restore-keys: yesbid-institution-locations-
       - name: Verify purchase rules
-        run: node yesbid/purchase.test.cjs
+        run: node --test --test-isolation=none yesbid/purchase.test.cjs yesbid/notice-policy.test.cjs yesbid/recheck-region.test.cjs
       - name: Collect active IT purchase notices
         env:
           COLLECTOR_MAX_CALLS: '200'
@@ -32,6 +37,11 @@ jobs:
             echo "::warning::Purchase API temporarily unavailable; retrying collection"
             sleep $((attempt * 10))
           done
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: yesbid/institution-cache.json
+          key: yesbid-institution-locations-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Publish verified purchase notices
         run: |
           git add -- yesbid/purchases.json
