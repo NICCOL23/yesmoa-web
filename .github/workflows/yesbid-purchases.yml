@@ -57,6 +57,7 @@ jobs:
         if: always() && steps.document_tools.outcome == 'success' && steps.purchase_rules.outcome == 'success'
         timeout-minutes: 13
         env:
+          DISABILITY_PENDING_ONLY: ${{ github.event_name == 'workflow_dispatch' && 'true' || 'false' }}
           DISABILITY_MAX_NOTICES: ${{ github.event_name == 'workflow_dispatch' && '100' || '25' }}
           DISABILITY_MAX_MS: ${{ github.event_name == 'workflow_dispatch' && '600000' || '240000' }}
         run: node yesbid/disability-scanner.mjs
