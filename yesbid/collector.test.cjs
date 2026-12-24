@@ -1,0 +1,43 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {apiDate,responseItems,client,mergeBoard,onbid,g2b}=require('./collector.cjs');
+test('official date conversion rejects invalid dates and missing deadlines',()=>{
+ assert.equal(apiDate('202612301700'),'2026-12-30 17:00');
+ assert.equal(apiDate('2026-12-24 10:00:00',true),'2026-12-24');
+ assert.throws(()=>apiDate('202602301700'));assert.throws(()=>apiDate(''));
+});
+test('API error and incomplete pages cannot masquerade as no notices',()=>{
+ assert.throws(()=>responseItems({header:{resultCode:'30'},body:{totalCount:0}}));
+ assert.throws(()=>responseItems({header:{resultCode:'00'},body:{totalCount:2,items:''}}));
+ assert.deepEqual(responseItems({response:{header:{resultCode:'00'},body:{totalCount:0,items:''}}}),{rows:[],total:0});
+});
+test('network errors never expose credential in diagnostic',async()=>{
+ const call=client('private-test-value',async url=>{throw Error(String(url));});
+ await assert.rejects(call('https://apis.data.go.kr/example',{}),e=>!e.message.includes('private-test-value'));
+});
+test('revised/cancelled IDs remove old rows while unrelated history is kept',()=>{
+ const old={notices:[{id:'a'},{id:'b'}]};
+ assert.deepEqual(mergeBoard(old,'onbid',[],'2026-12-24 12:00',new Set(['a'])).notices,[{id:'b'}]);
+});
+test('Onbid generic notice inspects item names, excludes unrelated goods and cancelled notices',async()=>{
+ const original=global.fetch;
+ const wrap=rows=>({ok:true,json:async()=>({header:{resultCode:'00'},body:{items:{item:rows},totalCount:rows.length}})});
+ global.fetch=async url=>url.pathname.includes('getPbancList2')?wrap([
+  {pbancMngNo:'a',pbancKindCd:'0001',pbancYmd:'20261224',onbidPbancNm:'불용물품 매각',orgNm:'학교',onbidPbancNo:'1',pbctNo:'2'},
+  {pbancMngNo:'cancelled',pbancKindCd:'0005'}
+ ]):wrap([
+  {dspsMthodCd:'0001',onbidCltrNm:'데스크톱컴퓨터 10대',pbctStatCd:'0002',cltrBidEndDt:'202612301700'},
+  {dspsMthodCd:'0001',onbidCltrNm:'로봇청소기',pbctStatCd:'0002',cltrBidEndDt:'202612301700'}
+ ]);
+ try{const b=await onbid('test',null,Date.parse('2026-12-24T12:00:00+09:00'));assert.equal(b.notices.length,1);assert.equal(b.notices[0].items,'데스크톱컴퓨터 10대');}finally{global.fetch=original;}
+});
+test('G2B purchases and sales without actual closing time are excluded',async()=>{
+ const original=global.fetch;
+ const base={bidNtceOrd:'000',bidNtceDt:'2026-12-24 09:00',ntceInsttNm:'기관',bidClseDt:'2026-12-30 17:00',bidNtceDtlUrl:'https://www.g2b.go.kr/link/test'};
+ global.fetch=async()=>({ok:true,json:async()=>({response:{header:{resultCode:'00'},body:{totalCount:3,items:[
+  {...base,bidNtceNo:'buy',bidNtceNm:'컴퓨터 구매'},
+  {...base,bidNtceNo:'nodate',bidNtceNm:'컴퓨터 매각',bidClseDt:''},
+  {...base,bidNtceNo:'sale',bidNtceNm:'폐컴퓨터 매각'}
+ ]}}})});
+ try{const b=await g2b('test',null,Date.parse('2026-12-24T12:00:00+09:00'));assert.equal(b.notices.length,1);assert.equal(b.notices[0].id,'sale-000');}finally{global.fetch=original;}
+});
