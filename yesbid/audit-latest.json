@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T11:09:35.397Z",
+  "checkedAt": "2026-12-24T11:37:09.549Z",
   "trigger": "workflow_dispatch",
   "checks": [
     {
@@ -8,7 +8,7 @@
       "pageCounts": [
         10,
         10,
-        6
+        8
       ],
       "duplicates": 0,
       "refreshPagePreserved": true
@@ -73,7 +73,7 @@
       "pageCounts": [
         10,
         10,
-        6
+        8
       ],
       "duplicates": 0,
       "refreshPagePreserved": true
@@ -131,6 +131,14 @@
           "top": 440.171875
         }
       ]
+    },
+    {
+      "type": "offline-expiry",
+      "width": 1280,
+      "initialFetchFailed": true,
+      "expiredRemoved": true,
+      "validKept": true,
+      "checkedAtUnchanged": true
     },
     {
       "type": "isolated",
@@ -143,6 +151,14 @@
       "excludedExpiredCancelledSale": true,
       "boundary72": true,
       "refreshPagePreserved": true
+    },
+    {
+      "type": "offline-expiry",
+      "width": 390,
+      "initialFetchFailed": true,
+      "expiredRemoved": true,
+      "validKept": true,
+      "checkedAtUnchanged": true
     },
     {
       "type": "isolated",
