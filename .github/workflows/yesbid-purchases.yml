@@ -30,6 +30,7 @@ jobs:
             yesbid-purchase-state-v2-
             yesbid-institution-locations-
       - name: Verify purchase rules
+        id: purchase_rules
         run: node --test --test-isolation=none yesbid/purchase.test.cjs yesbid/notice-policy.test.cjs yesbid/recheck-region.test.cjs yesbid/purchase-cycle.test.cjs yesbid/audit-stages.test.cjs yesbid/disability-evidence.test.cjs yesbid/disability-scanner.test.mjs
       - name: Collect active IT purchase notices
         id: collect
@@ -53,8 +54,11 @@ jobs:
           sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-kor
       - name: Verify disability enterprise clauses in official attachments
         id: disability_scan
-        if: always() && steps.document_tools.outcome == 'success'
-        timeout-minutes: 7
+        if: always() && steps.document_tools.outcome == 'success' && steps.purchase_rules.outcome == 'success'
+        timeout-minutes: 13
+        env:
+          DISABILITY_MAX_NOTICES: ${{ github.event_name == 'workflow_dispatch' && '100' || '25' }}
+          DISABILITY_MAX_MS: ${{ github.event_name == 'workflow_dispatch' && '600000' || '240000' }}
         run: node yesbid/disability-scanner.mjs
       - uses: actions/cache/save@v4
         if: always()
