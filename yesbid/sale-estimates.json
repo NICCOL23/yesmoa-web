@@ -75,7 +75,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "노트북 15UG590-GP50KN i5-8265U",
@@ -204,6 +204,13 @@
           "clause": "온비드 원문 참가자격",
           "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=856938&pbctNo=10009605",
           "verifiedAt": "2026-12-25T08:57:00.094Z"
+        },
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=856938&pbctNo=10009605",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
         }
       ]
     },
@@ -261,7 +268,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "노트북 S850-ND500 등",
@@ -427,7 +434,16 @@
         "deadline": "2026-12-28 23:59",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=918422&pbctNo=10129293",
         "verifiedAt": "2026-12-25T08:43:27.670Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=918422&pbctNo=10129293",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "919840": {
       "title": "대양고등학교",
@@ -522,7 +538,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "광력계 AJW-SWP-01",
@@ -644,10 +660,10 @@
         },
         {
           "category": "공동·대리 입찰 제한",
-          "text": "공동수급 및 대리입찰은 허용하지 않습니다.",
-          "clause": "공고문 제3항 라목",
+          "text": "온비드 입찰정보에서 공동입찰은 불가능, 대리입찰은 가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
           "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=919840&pbctNo=10132253",
-          "verifiedAt": "2026-12-25T08:57:00.096Z"
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
         }
       ]
     },
@@ -824,7 +840,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱 DT153-G451-DU01 i5-4590",
@@ -1055,6 +1071,13 @@
           "clause": "온비드 원문 참가자격",
           "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920125&pbctNo=10132839",
           "verifiedAt": "2026-12-25T08:57:00.096Z"
+        },
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920125&pbctNo=10132839",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
         }
       ]
     },
@@ -1138,7 +1161,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱 DT166-G631-OU01 i3-6100",
@@ -1208,7 +1231,16 @@
         "deadline": "2026-12-31 17:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920126&pbctNo=10132840",
         "verifiedAt": "2026-12-25T08:43:39.270Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920126&pbctNo=10132840",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920145": {
       "title": "매홀고등학교",
@@ -1251,7 +1283,7 @@
         ],
         "updatedAt": "2026-12-25T08:49:13.687Z"
       },
-      "updatedAt": "2026-12-25T08:49:13.687Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "노트북 NT550XCJ-K13G i5-10210U",
@@ -1287,7 +1319,16 @@
         "deadline": "2026-12-28 17:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920145&pbctNo=10132852",
         "verifiedAt": "2026-12-25T08:43:42.073Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920145&pbctNo=10132852",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920252": {
       "title": "강원소방본부",
@@ -1315,7 +1356,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:54:15.741Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "네트워크라우터 43222609-22896546",
@@ -1508,7 +1549,16 @@
         "deadline": "2026-12-30 17:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920252&pbctNo=10133259",
         "verifiedAt": "2026-12-25T08:54:15.741Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920252&pbctNo=10133259",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920324": {
       "title": "부산사대부고",
@@ -1559,7 +1609,7 @@
         ],
         "updatedAt": "2026-12-25T08:48:31.863Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱 삼보 i5 (세부 CPU 미확인)",
@@ -1670,7 +1720,16 @@
         "deadline": "2026-12-28 16:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920324&pbctNo=10133339",
         "verifiedAt": "2026-12-25T08:43:40.197Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰은 불가능, 대리입찰은 가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920324&pbctNo=10133339",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920326": {
       "title": "가평군",
@@ -1988,7 +2047,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "액정모니터, 대우루컴즈, (CN)L244WM, 59.94cm",
@@ -2507,7 +2566,16 @@
         "deadline": "2026-12-29 18:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920326&pbctNo=10133356",
         "verifiedAt": "2026-12-25T08:43:37.055Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920326&pbctNo=10133356",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920341": {
       "title": "대전삼육초등학교",
@@ -2638,7 +2706,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 에이텍, A6TBCCH, Intel Core i5 6500(3.2GHz)",
@@ -2779,7 +2847,16 @@
         "deadline": "2026-12-31 11:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920341&pbctNo=10133399",
         "verifiedAt": "2026-12-25T08:43:40.676Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920341&pbctNo=10133399",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920381": {
       "title": "서울농수산식품공사",
@@ -2807,7 +2884,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:54:15.741Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "스토리지 장치 (구성·수량 미확인)",
@@ -2830,7 +2907,16 @@
         "deadline": "2026-12-28 23:59",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920381&pbctNo=10133509",
         "verifiedAt": "2026-12-25T08:54:15.741Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰은 불가능, 대리입찰은 가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920381&pbctNo=10133509",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920501": {
       "title": "흥진중학교",
@@ -2922,7 +3008,7 @@
         ],
         "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:54:15.741Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "모니터 DHS-500 (인치 미확인)",
@@ -3091,7 +3177,16 @@
         "deadline": "2026-12-28 18:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920501&pbctNo=10133752",
         "verifiedAt": "2026-12-25T08:54:15.741Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰은 불가능, 대리입찰은 가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920501&pbctNo=10133752",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920513": {
       "title": "산서초등학교",
@@ -3318,7 +3413,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 대우루컴즈, 솔로탑G-2SG, Intel Core i5 4570(3.2GHz)",
@@ -3639,7 +3734,16 @@
         "deadline": "2027-01-04 16:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920513&pbctNo=10133808",
         "verifiedAt": "2026-12-25T08:43:24.436Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920513&pbctNo=10133808",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920535": {
       "title": "수원외국어고등학교",
@@ -4108,7 +4212,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "노트북 컴퓨터 (사진 목록 1)",
@@ -4926,7 +5030,16 @@
         "deadline": "2026-12-28 16:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920535&pbctNo=10133819",
         "verifiedAt": "2026-12-25T08:43:37.968Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920535&pbctNo=10133819",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920582": {
       "title": "용남중학교",
@@ -5019,7 +5132,7 @@
         ],
         "updatedAt": "2026-12-25T08:48:31.863Z"
       },
-      "updatedAt": "2026-12-25T08:54:15.741Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱 TS-M6200H i5-6600",
@@ -5165,7 +5278,16 @@
         "deadline": "2026-12-29 18:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920582&pbctNo=10133979",
         "verifiedAt": "2026-12-25T08:54:15.741Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920582&pbctNo=10133979",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920622": {
       "title": "강화종합재가센터",
@@ -5617,7 +5739,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱 BRD-CA2600F i5-8500",
@@ -6187,7 +6309,16 @@
         "deadline": "2026-12-28 23:59",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920683&pbctNo=10134152",
         "verifiedAt": "2026-12-25T08:43:25.772Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰은 불가능, 대리입찰은 가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920683&pbctNo=10134152",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920692": {
       "title": "대전선암초등학교",
@@ -6297,7 +6428,7 @@
         ],
         "updatedAt": "2026-12-25T08:48:31.863Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱 솔로탑G-5MF8 i5-8500",
@@ -6494,7 +6625,16 @@
         "deadline": "2026-12-31 16:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920692&pbctNo=10134205",
         "verifiedAt": "2026-12-25T08:43:26.229Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920692&pbctNo=10134205",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920711": {
       "title": "전남정보문화산업진흥원",
@@ -6850,7 +6990,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "보급형 3D프린터",
@@ -7487,18 +7627,18 @@
       },
       "eligibilityConditions": [
         {
-          "category": "공동·대리 입찰 제한",
-          "text": "2인 이상 공동참가와 대리입찰은 불가합니다. 1인 1회 입찰 조건입니다.",
-          "clause": "공고문 제3항 라목",
-          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920711&pbctNo=10134230",
-          "verifiedAt": "2026-12-25T08:57:00.096Z"
-        },
-        {
           "category": "필수 제출서류",
           "text": "개인·개인사업자·법인별 신분/인감/사업자 서류 외에 국세·지방세 납세증명서, 청렴계약이행각서, 물품인수확인서를 공통 제출해야 합니다.",
           "clause": "공고문 제10항 다목",
           "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920711&pbctNo=10134230",
           "verifiedAt": "2026-12-25T08:57:00.096Z"
+        },
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920711&pbctNo=10134230",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
         }
       ]
     },
@@ -7538,7 +7678,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "방송 전원장치 PD-9359A",
@@ -7620,7 +7760,16 @@
         "deadline": "2027-01-04 17:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920771&pbctNo=10134317",
         "verifiedAt": "2026-12-25T08:43:12.428Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920771&pbctNo=10134317",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920804": {
       "title": "전주기상지청",
@@ -7767,7 +7916,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "FOG MACHINE ANTARI",
@@ -8052,7 +8201,16 @@
         "deadline": "2026-12-29 10:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920804&pbctNo=10134386",
         "verifiedAt": "2026-12-25T08:54:15.741Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920804&pbctNo=10134386",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920837": {
       "title": "대구경북혈액원",
@@ -8186,7 +8344,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "혈액냉장고 BBR-500",
@@ -8420,7 +8578,16 @@
         "deadline": "2026-12-29 18:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920837&pbctNo=10134516",
         "verifiedAt": "2026-12-25T08:43:12.851Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰은 불가능, 대리입찰은 가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920837&pbctNo=10134516",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920839": {
       "title": "무봉초등학교",
@@ -8510,7 +8677,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱 i5-9500 TMI-958500",
@@ -8590,7 +8757,16 @@
         "deadline": "2027-01-04 20:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920839&pbctNo=10134520",
         "verifiedAt": "2026-12-25T08:43:13.322Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰은 불가능, 대리입찰은 가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920839&pbctNo=10134520",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920899": {
       "title": "버터플라잉(주) 비품",
@@ -8634,7 +8810,7 @@
         ],
         "updatedAt": "2026-12-25T08:49:13.687Z"
       },
-      "updatedAt": "2026-12-25T08:54:15.741Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "노트북 (모델 미확인)",
@@ -8717,7 +8893,16 @@
         "deadline": "2027-01-08 18:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920899&pbctNo=10134578",
         "verifiedAt": "2026-12-25T08:54:15.741Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920899&pbctNo=10134578",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920905": {
       "title": "공군종합보급창 PCB",
@@ -8747,7 +8932,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:57:00.096Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "폐처리 회로카드 PCB (등급 미확인)",
@@ -8785,6 +8970,13 @@
           "clause": "계약특수조건.hwpx 제4조",
           "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920905&pbctNo=10134602",
           "verifiedAt": "2026-12-25T08:57:00.096Z"
+        },
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920905&pbctNo=10134602",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
         }
       ],
       "workWarnings": [
@@ -9179,7 +9371,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "라우터 시스코 CISCO 7609",
@@ -10040,7 +10232,16 @@
         "deadline": "2027-01-04 10:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920921&pbctNo=10134713",
         "verifiedAt": "2026-12-25T08:43:23.553Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920921&pbctNo=10134713",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     },
     "920970": {
       "title": "경주여자정보고등학교",
@@ -10169,7 +10370,7 @@
         ],
         "updatedAt": "2026-12-25T08:57:34.546Z"
       },
-      "updatedAt": "2026-12-25T08:57:34.546Z",
+      "updatedAt": "2026-12-25T09:04:30.378Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 레드스톤시스템, Elite-M2F-H1S2, Intel Core i3 8100(3.6GHz)",
@@ -10315,8 +10516,17 @@
         "deadline": "2027-01-04 10:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920970&pbctNo=10134799",
         "verifiedAt": "2026-12-25T08:43:23.990Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "온비드 입찰정보에서 공동입찰과 대리입찰이 모두 불가능으로 표시됩니다.",
+          "clause": "온비드 입찰정보 > 입찰방법",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920970&pbctNo=10134799",
+          "verifiedAt": "2026-12-25T09:04:30.378Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-25T08:57:34.546Z"
+  "updatedAt": "2026-12-25T09:04:30.378Z"
 }
