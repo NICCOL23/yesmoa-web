@@ -40,7 +40,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.591Z",
+      "updatedAt": "2026-12-25T08:25:05.627Z",
       "inventory": [
         {
           "name": "노트북 15UG590-GP50KN i5-8265U",
@@ -50,7 +50,20 @@
           "id": "1",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-8265U",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "DDR4 계열 후보·용량/잔존 미확인",
+            "display": "화면 규격 미확인",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "제품 인증의 모델 일치 + 원문 CPU",
+            "sources": [
+              "https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-LGE-15U590"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "노트북 NT550P7C-S01G",
@@ -60,7 +73,20 @@
           "id": "2",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "i5-3320M 후보",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "DDR3 계열 후보·용량/잔존 미확인",
+            "display": "화면 규격 미확인",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "공공기관 동일 세부 모델 장비목록 + 삼성 모델 확인",
+            "sources": [
+              "https://support.kangwon.ac.kr/support/campus02/equipment.do"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "노트북 NT550XCJ-K14G i5-10210U",
@@ -70,7 +96,20 @@
           "id": "3",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-10210U",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "DDR4 계열·실제 용량/잔존 미확인",
+            "display": "15.6인치 FHD 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "삼성 조달 카탈로그 세부 모델",
+            "sources": [
+              "https://images.samsung.com/is/content/samsung/p5/sec/business/insights/catalog-download/2020/GB_catalog_200909.pdf"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "24인치 모니터 LS24B350HSAGKR",
@@ -139,7 +178,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.489Z",
+      "updatedAt": "2026-12-25T08:25:05.628Z",
       "inventory": [
         {
           "name": "노트북 S850-ND500 등",
@@ -149,7 +188,20 @@
           "id": "1",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2012~2019년 취득 (혼합 물품)",
+            "cpu": "세부 CPU 미확인 (모델 표기 재확인 필요)",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "규격·용량·잔존 미확인",
+            "display": "화면 규격 미확인",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "공공기관 동일 모델명 확인·정확한 사양표 미확인",
+            "sources": [
+              "https://gen.jge.go.kr/xboard/board.php?mode=downpost&number=360230&tbnum=359"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DC353-G450-EU02 등 (CPU 미확인)",
@@ -837,7 +889,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:25:05.628Z",
       "inventory": [
         {
           "name": "노트북 NT550XCJ-K13G i5-10210U",
@@ -847,7 +899,20 @@
           "id": "1",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-10210U",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "DDR4 계열·실제 용량/잔존 미확인",
+            "display": "15.6인치 FHD 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "삼성 조달 카탈로그 세부 모델",
+            "sources": [
+              "https://images.samsung.com/is/content/samsung/p5/sec/business/insights/catalog-download/2020/GB_catalog_200909.pdf"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         }
       ]
     },
@@ -1303,7 +1368,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.491Z",
+      "updatedAt": "2026-12-25T08:25:05.628Z",
       "inventory": [
         {
           "name": "액정모니터, 대우루컴즈, (CN)L244WM, 59.94cm",
@@ -1478,7 +1543,20 @@
           "id": "13",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-9300H",
+            "board": "HM370 계열 모델 전용 보드 후보",
+            "memory": "출고 4GB DDR4·실제 용량/잔존 미확인",
+            "display": "15.6인치 FHD 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "삼성 공식 세부 모델 스펙",
+            "sources": [
+              "https://www.samsung.com/sec/support/model/NT750BBC-K01G/"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "액정모니터, 레드스톤시스템, RDS-230K, 58.4cm",
@@ -2624,7 +2702,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.491Z",
+      "updatedAt": "2026-12-25T08:25:05.628Z",
       "inventory": [
         {
           "name": "노트북 컴퓨터 (사진 목록 1)",
@@ -3310,7 +3388,20 @@
           "id": "65",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6200U",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "DDR4 계열·실제 용량/잔존 미확인",
+            "display": "15.6인치 FHD 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "삼성 조달 카탈로그 세부 모델",
+            "sources": [
+              "https://images.samsung.com/is/content/samsung/p5/sec/business/insights/catalog-download/2018/08/GB-20180830-1.pdf"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 TE-M3-2008 i3-9100",
@@ -3441,7 +3532,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.491Z",
+      "updatedAt": "2026-12-25T08:25:05.628Z",
       "inventory": [
         {
           "name": "데스크톱 TS-M6200H i5-6600",
@@ -3508,7 +3599,20 @@
           "id": "4",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6300HQ",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "출고 4GB DDR4·실제 용량/잔존 미확인",
+            "display": "15.6인치 FHD 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "삼성 조달 카탈로그 세부 모델",
+            "sources": [
+              "https://images.samsung.com/is/content/samsung/p5/sec/business/insights/catalog-download/2018/04/GB-20180425-1.pdf"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "노트북 NT370E5A-K71G i7-6770HQ",
@@ -3518,7 +3622,20 @@
           "id": "5",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i7-6770HQ",
+            "board": "HM170 계열 모델 전용 보드 후보",
+            "memory": "출고 4GB DDR4·실제 용량/잔존 미확인",
+            "display": "15.6인치 FHD 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "삼성 조달 카탈로그 세부 모델",
+            "sources": [
+              "https://images.samsung.com/is/content/samsung/p5/sec/business/insights/catalog-download/2019/GB-20190924-01.pdf"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "영사용스크린 HP-ES5050",
@@ -3755,7 +3872,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.491Z",
+      "updatedAt": "2026-12-25T08:25:05.628Z",
       "inventory": [
         {
           "name": "데스크톱 BRD-CA2600F i5-8500",
@@ -4018,7 +4135,20 @@
           "id": "20",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6200U",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "DDR3 계열 후보·실제 용량/잔존 미확인",
+            "display": "15.6인치 FHD 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "LG 공식 조달 카탈로그 세부 모델",
+            "sources": [
+              "https://www.lge.co.kr/uploads/kr/business/download/catalog/g2b_catalog_0506.PDF"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "19인치 모니터 CB19LS",
@@ -4166,7 +4296,20 @@
           "id": "33",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i7-2670QM",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "DDR3 계열 후보·실제 용량/잔존 미확인",
+            "display": "화면 규격 미확인",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "원문 CPU + LG 호환 제품목록 모델 확인 (세부 사양표 미확인)",
+            "sources": [
+              "https://www.lge.co.kr/care-accessories/desktop/ead61856401"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "프린터 OfficeJetPro K8600",
@@ -4564,7 +4707,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.492Z",
+      "updatedAt": "2026-12-25T08:25:05.628Z",
       "inventory": [
         {
           "name": "보급형 3D프린터",
@@ -4613,7 +4756,20 @@
           "id": "4",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "6세대 Core i5 후보 (6200U 계열·국내 옵션 재확인 필요)",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "DDR4 후보·실제 용량/잔존 미확인",
+            "display": "15.6인치 터치 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "국내 모델 존재 확인 + 해외 740U5L 제품군 추정",
+            "sources": [
+              "https://image-us.samsung.com/SamsungUS/b2b/product/np/74/0u/np740u5ly04us/COM-NOTEBOOK7SPINDSHT-JUL16TFinal7-20-16.pdf"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터 에이텍, A6TBFYH, Intel ",
@@ -4802,7 +4958,20 @@
           "id": "18",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2009년 취득",
+            "cpu": "Atom Z530 후보",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "출고 2GB 계열·실제 잔존 미확인",
+            "display": "8인치 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "소니 P15 제품군 + 국내 P15L/Q 사양 비교",
+            "sources": [
+              "https://www.sony-asia.com/corporate/resources/en_SG/pdf/product_press_releases/january09/080109_VAIO_P.pdf"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "텔레비전",
@@ -6039,7 +6208,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.492Z",
+      "updatedAt": "2026-12-25T08:25:05.629Z",
       "inventory": [
         {
           "name": "라우터 시스코 CISCO 7609",
@@ -6280,7 +6449,20 @@
           "id": "23",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2013년 도입",
+            "cpu": "3세대 Core i5-3360M/i7-3520M 등 후보 (제품번호별 옵션)",
+            "board": "QM77 계열 모델 전용 보드 후보",
+            "memory": "DDR3-1600 SO-DIMM 후보·실제 용량/잔존 미확인",
+            "display": "12.5인치 HD 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "HP 공식 2570p 제품군 옵션표",
+            "sources": [
+              "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/doc/catalog/notebook/jpt12190_03.pdf"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "모니터 휴렛팩커드 L1950G",
@@ -6730,7 +6912,20 @@
           "id": "65",
           "normalUnit": 10000,
           "defectUnit": 10000,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2016년 도입",
+            "cpu": "6세대 Core i5 HQ 계열 후보·세부 CPU 미확인",
+            "board": "모델 전용 노트북 보드·세부 부품번호 미확인",
+            "memory": "DDR4 계열 후보·실제 용량/잔존 미확인",
+            "display": "15.6인치 FHD 후보",
+            "storage": "원문 제거 조건 우선·잔존/용량 미확인·별도 금액 가산 안 함",
+            "basis": "삼성 세부 모델 확인 + NT371B5L 제품군 자료 (세부 suffix 스펙 미확인)",
+            "sources": [
+              "https://www.samsungsvc.co.kr/download?code=nt371b5l"
+            ],
+            "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
+          }
         }
       ]
     },
@@ -6930,5 +7125,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-25T08:21:26.493Z"
+  "updatedAt": "2026-12-25T08:25:05.629Z"
 }
