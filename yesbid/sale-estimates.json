@@ -1924,7 +1924,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.491Z",
+      "updatedAt": "2026-12-25T08:38:13.825Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 에이텍, A6TBCCH, Intel Core i5 6500(3.2GHz)",
@@ -1943,7 +1943,14 @@
             "basis": "원문 CPU + 호환 부품 추정",
             "sources": [],
             "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
-          }
+          },
+          "photos": [
+            {
+              "src": "https://raw.githubusercontent.com/NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/photos/920341-4.jpg",
+              "alt": "공고 제공 에이텍 A6TBCCH 본체 사진",
+              "source": "매각물품 목록 및 사진.xlsx 사진 시트 1-1 항목"
+            }
+          ]
         },
         {
           "name": "데스크톱컴퓨터, 삼성전자, CN/DB405T3A-A08G, Intel Core i7 4770(3.4GHz)",
@@ -1981,7 +1988,14 @@
             "basis": "원문 CPU + 호환 부품 추정",
             "sources": [],
             "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
-          }
+          },
+          "photos": [
+            {
+              "src": "https://raw.githubusercontent.com/NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/photos/920341-3.jpg",
+              "alt": "공고 제공 삼보 DT170-G871-PD03 본체 사진",
+              "source": "매각물품 목록 및 사진.xlsx 사진 시트 3-1 항목"
+            }
+          ]
         },
         {
           "name": "액정모니터, 다나와컴퓨터, SDM-24LEDJH, 60.8cm",
@@ -7207,5 +7221,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-25T08:28:46.142Z"
+  "updatedAt": "2026-12-25T08:38:13.826Z"
 }
