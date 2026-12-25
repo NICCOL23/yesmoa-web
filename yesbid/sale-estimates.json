@@ -29,32 +29,53 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "규격 확인 모니터 부분 산정 · 노트북 29대 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "24인치 모니터",
+            "노트북 15UG590-GP50KN i5-8265U",
+            26,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 NT550P7C-S01G",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 NT550XCJ-K14G i5-10210U",
+            2,
+            10000,
+            "EA"
+          ],
+          [
+            "24인치 모니터 LS24B350HSAGKR",
             3,
             9450,
             "EA"
           ],
           [
-            "노트북",
-            29,
-            10000,
+            "네트워크스위치 GS724TP",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "네트워크스위치 E3010-24PS",
+            1,
+            0,
             "EA"
           ]
         ],
-        "unknown": [
-          "본체·노트북·나머지 장비: 구성품·등급·적용 단가 또는 중량 미확인으로 제외."
-        ],
+        "unknown": [],
         "notes": [
-          "외관 파손·분해 없음 가정. 파손품의 kg 기준 단가와 구분합니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다.",
-          "노트북은 사용자 기준에 따라 정상·불량 모두 10,000원/EA를 적용하며 내부 부품가격을 추가하지 않습니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:48:31.863Z"
+        "updatedAt": "2026-12-25T08:51:43.812Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "노트북 15UG590-GP50KN i5-8265U",
@@ -133,7 +154,16 @@
           "id": "4",
           "normalUnit": 0,
           "defectUnit": 9450,
-          "uncertainty": "인치·단가 미확인"
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "네트워크스위치 GS724TP",
@@ -191,33 +221,38 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 67대 불량·스크랩 참고 · 노트북 98대 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            67,
-            7650,
+            "노트북 S850-ND500 등",
+            98,
+            10000,
             "EA"
           ],
           [
-            "노트북",
-            98,
-            10000,
+            "데스크톱 DC353-G450-EU02 등 (CPU 미확인)",
+            67,
+            7650,
             "EA"
           ]
         ],
         "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+          "모니터 LC743EX-EFG/KR 등 (인치 미확인): 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "TV 55UN7820KNA: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "키보드: 수량 미확인",
+          "마우스: 수량 미확인",
+          "헤드셋: 수량 미확인",
+          "어댑터·케이블: 수량 미확인",
+          "드로잉 태블릿: 수량 미확인",
+          "노트북 가방: 수량 미확인"
         ],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다.",
-          "노트북은 사용자 기준에 따라 정상·불량 모두 10,000원/EA를 적용하며 내부 부품가격을 추가하지 않습니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:48:31.863Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "노트북 S850-ND500 등",
@@ -268,8 +303,17 @@
           "unit": "EA",
           "id": "3",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "TV 55UN7820KNA",
@@ -278,8 +322,20 @@
           "unit": "EA",
           "id": "4",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "키보드",
@@ -405,26 +461,59 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 21대 불량·스크랩 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
+            "광력계 AJW-SWP-01",
+            5,
+            0,
+            "EA"
+          ],
+          [
+            "UTP 테스터 CIQ-Kit",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "선로작업대",
+            6,
+            0,
+            "EA"
+          ],
+          [
+            "PCB 가공시스템 V-ONE (2018)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "PCB 가공시스템 V-ONE (2019)",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "컴퓨터 본체 G-3FG6 i7-6700",
             21,
             7650,
             "EA"
+          ],
+          [
+            "24인치 모니터 L248WHM",
+            24,
+            9450,
+            "EA"
           ]
         ],
-        "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
-        ],
+        "unknown": [],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "광력계 AJW-SWP-01",
@@ -502,8 +591,17 @@
           "unit": "EA",
           "id": "7",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         }
       ],
       "workWarnings": [
@@ -633,17 +731,75 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "불량·스크랩 합계 미산정",
-        "rows": [],
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
+        "rows": [
+          [
+            "데스크톱 DT153-G451-DU01 i5-4590",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "데스크톱 G-TD200-AR21 i5-4570",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "데스크톱 DT166-G651-PU02 i5-6500",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "데스크톱 DT170-G831-PU02 i3-8100",
+            8,
+            0,
+            "EA"
+          ],
+          [
+            "데스크톱 DT170-G951-0BP i5-9500",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "데스크톱 DT231-958200 i5-9500",
+            6,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터 ML-2951D",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터 SL-M3320ND",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터 SL-M2830DW",
+            1,
+            0,
+            "EA"
+          ]
+        ],
         "unknown": [
-          "불량·스크랩 품목의 사양·수량·등급 또는 중량 미확인으로 합계 미산정."
+          "TV 50PT550: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "TV 50PV560G: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "TV UN50F5180AF: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다."
         ],
         "notes": [
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "데스크톱 DT153-G451-DU01 i5-4590",
@@ -796,8 +952,20 @@
           "unit": "EA",
           "id": "10",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "TV 50PV560G",
@@ -806,8 +974,20 @@
           "unit": "EA",
           "id": "11",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "TV UN50F5180AF",
@@ -816,8 +996,20 @@
           "unit": "EA",
           "id": "12",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         }
       ],
       "minimumBid": {
@@ -884,26 +1076,35 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 4대 불량·스크랩 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            4,
+            "데스크톱 DT166-G631-OU01 i3-6100",
+            1,
             7650,
+            "EA"
+          ],
+          [
+            "데스크톱 TAGAN EM60PF5 i5-6500",
+            3,
+            7650,
+            "EA"
+          ],
+          [
+            "24인치 모니터 LS24F352FHKXKR",
+            3,
+            9450,
             "EA"
           ]
         ],
-        "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
-        ],
+        "unknown": [],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "데스크톱 DT166-G631-OU01 i3-6100",
@@ -950,8 +1151,17 @@
           "unit": "EA",
           "id": "3",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         }
       ],
       "minimumBid": {
@@ -1530,33 +1740,221 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 41대 불량·스크랩 참고 · 노트북 2대 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            41,
+            "액정모니터, 대우루컴즈, (CN)L244WM, 59.94cm",
+            3,
+            9450,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 레드스톤시스템, VITO RSS-565PE, Intel Core i5 6500(3.2GHz)",
+            2,
             7650,
             "EA"
           ],
           [
-            "노트북",
+            "데스크톱컴퓨터, 레드스톤시스템, VITO RSS-565SPE, Intel Core i5 6500(3.2GHz)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "액정모니터, (주문자상표부착)삼보컴퓨터, (CN)6220VP, 60.4cm",
+            2,
+            9450,
+            "EA"
+          ],
+          [
+            "레이저프린터, Kyocera document solutions, (CN)ECOSYS P5026cdnG, A4/컬러26/흑백26ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터, Brother, (CN)HL-L8260CDN, A4/컬러31/흑백31ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "액정모니터, 삼성전자, (CN)LS23E20KBSSGKR, 58.4cm",
+            9,
+            9450,
+            "EA"
+          ],
+          [
+            "액정모니터, 레드스톤시스템, RDS-240LVI, 61cm",
+            1,
+            9450,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DG375-GA51-0BQN, Intel Core i5 10500(3.1GHz)",
+            6,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DG371-G951-0BR, Intel Core i5 9500(3.0GHz)",
+            28,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 레드스톤시스템, VITO RSS-567SPE, Intel Core i5 6500(3.2GHz)",
+            2,
+            7650,
+            "EA"
+          ],
+          [
+            "레이저프린터, Fujixerox, (VN)DocuPrint CP555 d, A4/컬러52/흑백52ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "노트북컴퓨터, 삼성전자, CN/NT750BBC-K01G, Intel Core i5 9300H(2.40GHz)",
             2,
             10000,
             "EA"
+          ],
+          [
+            "액정모니터, 레드스톤시스템, RDS-230K, 58.4cm",
+            3,
+            9450,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 에이텍컴퓨터, APSBEGH, Intel Core i5 4570(3.2GHz)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "디지털이미지프린터, Canon, (TH)PRO-100, 4800×2400dpi",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터, Kyocera document solutions, (VN)ECOSYS P2040dnG, A4/흑백40ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "액정모니터, 삼보컴퓨터, TGL 175G, 43.1cm",
+            2,
+            2700,
+            "EA"
+          ],
+          [
+            "전자복사기, Konica minolta, (CN)bizhub 423, 42매/min",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "액정모니터, 삼성전자, (CN)LS23B350HSAGKR, 58.42cm",
+            4,
+            9450,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DG367-G651-PU05, Intel Core i5 6500(3.2GHz)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "레이저프린터, 캐논코리아비즈니스솔루션, (CN)LBP-5970KC, A3, 흑백32/컬러30ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터, Lexmark, (CN)MS415dn, A4/흑백38ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터, 캐논코리아비즈니스솔루션, LBP3380KN, 흑백38ppm",
+            3,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터, Brother, (VN)HL-L5100DN, A4/흑백/40ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "IP전화기, 에릭슨엘지엔터프라이즈, LIP-9020",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터, Canon, (JP)imageCLASS LBP841Cdny, A3/컬러26/흑백26ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "액정모니터， 대우루컴즈， (CN)L244WM-E， 59.9cm",
+            1,
+            9450,
+            "EA"
+          ],
+          [
+            "액정모니터, 에이텍, AL230M, 58.4cm",
+            5,
+            9450,
+            "EA"
+          ],
+          [
+            "주민등록증판독기, 보임테크놀러지, IDS600F, 4초인식",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터， 캐논코리아비즈니스솔루션， LBP3380KNC， 흑백38ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터, HP, (CN)Color LaserJet Enterprise M750dn, A3/컬러30/흑백30ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터, Fuji xerox, CN/DocuPrint 3205d, 흑백32ppm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "액정모니터, (OEM)삼보컴퓨터, CN/6230VP, 60.4cm",
+            1,
+            9450,
+            "EA"
           ]
         ],
-        "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
-        ],
+        "unknown": [],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다.",
-          "노트북은 사용자 기준에 따라 정상·불량 모두 10,000원/EA를 적용하며 내부 부품가격을 추가하지 않습니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:48:31.863Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "액정모니터, 대우루컴즈, (CN)L244WM, 59.94cm",
@@ -1565,8 +1963,17 @@
           "unit": "EA",
           "id": "1",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23.6,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23.6인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크톱컴퓨터, 레드스톤시스템, VITO RSS-565PE, Intel Core i5 6500(3.2GHz)",
@@ -1613,8 +2020,17 @@
           "unit": "EA",
           "id": "4",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23.8,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23.8인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "레이저프린터, Kyocera document solutions, (CN)ECOSYS P5026cdnG, A4/컬러26/흑백26ppm",
@@ -1643,8 +2059,17 @@
           "unit": "EA",
           "id": "7",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "액정모니터, 레드스톤시스템, RDS-240LVI, 61cm",
@@ -1653,8 +2078,17 @@
           "unit": "EA",
           "id": "8",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DG375-GA51-0BQN, Intel Core i5 10500(3.1GHz)",
@@ -1753,8 +2187,17 @@
           "unit": "EA",
           "id": "14",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크톱컴퓨터, 에이텍컴퓨터, APSBEGH, Intel Core i5 4570(3.2GHz)",
@@ -1802,8 +2245,17 @@
           "unit": "EA",
           "id": "18",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 2700,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 17,
+            "amount": 2700,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 17인치 기준 2,700원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "전자복사기, Konica minolta, (CN)bizhub 423, 42매/min",
@@ -1822,8 +2274,17 @@
           "unit": "EA",
           "id": "20",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DG367-G651-PU05, Intel Core i5 6500(3.2GHz)",
@@ -1911,8 +2372,17 @@
           "unit": "EA",
           "id": "28",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23.6,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23.6인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "액정모니터, 에이텍, AL230M, 58.4cm",
@@ -1921,8 +2391,17 @@
           "unit": "EA",
           "id": "29",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "주민등록증판독기, 보임테크놀러지, IDS600F, 4초인식",
@@ -1971,8 +2450,17 @@
           "unit": "EA",
           "id": "34",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23.8,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23.8인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         }
       ],
       "minimumBid": {
@@ -2074,26 +2562,49 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 28대 불량·스크랩 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            28,
+            "데스크톱컴퓨터, 에이텍, A6TBCCH, Intel Core i5 6500(3.2GHz)",
+            19,
             7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼성전자, CN/DB405T3A-A08G, Intel Core i7 4770(3.4GHz)",
+            4,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DT170-G871-PD03, Intel Core i7 8700(3.2GHz)",
+            5,
+            7650,
+            "EA"
+          ],
+          [
+            "액정모니터, 다나와컴퓨터, SDM-24LEDJH, 60.8cm",
+            21,
+            9450,
+            "EA"
+          ],
+          [
+            "액정모니터, 에이텍, CN/AM24LH, 60.4cm",
+            1,
+            9450,
             "EA"
           ]
         ],
         "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+          "액정모니터, 삼성전자, (CN)LS22C20KBSSGKR, 54.68cm: 확인 크기 21.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         ],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 에이텍, A6TBCCH, Intel Core i5 6500(3.2GHz)",
@@ -2173,8 +2684,17 @@
           "unit": "EA",
           "id": "4",
           "normalUnit": 15000,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": 9450,
+          "uncertainty": "",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "액정모니터, 삼성전자, (CN)LS22C20KBSSGKR, 54.68cm",
@@ -2183,8 +2703,17 @@
           "unit": "EA",
           "id": "5",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 21.5,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "확인 크기 21.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "액정모니터, 에이텍, CN/AM24LH, 60.4cm",
@@ -2193,8 +2722,17 @@
           "unit": "EA",
           "id": "6",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23.8,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23.8인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         }
       ],
       "minimumBid": {
@@ -2277,26 +2815,80 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 2대 불량·스크랩 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            2,
+            "데스크톱 JY-네이션스PA32K (CPU 미확인)",
+            1,
             7650,
             "EA"
+          ],
+          [
+            "데스크톱 DM-Z59/N331G (CPU 미확인)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "냉방기 AS-521",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "냉방기 MPA0952",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "냉방기 LP-137CS (실외기 없음)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "냉난방기 AP-SM302",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "프로젝터 PLC-XU350K",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "상업용 국솥 GNR500SS-2P",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "스테인리스 고철 (등급 미확인)",
+            345.35,
+            0,
+            "KG"
+          ],
+          [
+            "잡철",
+            41.16,
+            0,
+            "KG"
           ]
         ],
         "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+          "모니터 DHS-500 (인치 미확인): 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 DHS-800 (인치 미확인): 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         ],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "모니터 DHS-500 (인치 미확인)",
@@ -2305,8 +2897,17 @@
           "unit": "EA",
           "id": "1",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "모니터 DHS-800 (인치 미확인)",
@@ -2315,8 +2916,17 @@
           "unit": "EA",
           "id": "2",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크톱 JY-네이션스PA32K (CPU 미확인)",
@@ -2576,26 +3186,105 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 21대 불량·스크랩 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            21,
+            "데스크톱컴퓨터, 대우루컴즈, 솔로탑G-2SG, Intel Core i5 4570(3.2GHz)",
+            4,
             7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 주연테크, JY-AX459K5GSSD, Intel Core i5 4590(3.3GHz)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 주연테크, SSD-A5-WIN7PRO, Intel Core i5 4590(3.3GHz)",
+            2,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DT166-G631-PU02, Intel Core i3 6100(3.7GHz)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DT166-G651-OU01, Intel Core i5 6500(3.2GHz)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DT166-G651-PU05, Intel Core i5 6500(3.2GHz)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DT170-G851-OU01, Intel Core i5 8500(3.0GHz)",
+            2,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DT170-G951-0BQ, Intel Core i5 9500(3.0GHz)",
+            5,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DT170-G971-5BG, Intel Core i7 9700(3.0GHz)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 삼보컴퓨터, DT170-G951-0BQS, Intel Core i5 9500(3.0GHz)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "개인용컴퓨터, 삼성전자, DB-V40/H304, Pentium4(3.0GHz), 모니터제외",
+            2,
+            7650,
+            "EA"
+          ],
+          [
+            "액정모니터, 삼보컴퓨터, CN/TGL 191G, 48.3cm(19형)",
+            1,
+            3600,
+            "EA"
+          ],
+          [
+            "다기능프린터, Canon, VN/PIXMA G2910, A4/컬러5.0/흑백8.8ipm",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "다기능프린터, Canon, VN/PIXMA G2915, A4/컬러5.0/흑백8.8ipm",
+            2,
+            0,
             "EA"
           ]
         ],
         "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+          "액정모니터, 대우루컴즈, CN/L225WM, 54.6cm: 확인 크기 21.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "액정모니터, 엘지전자, CN/22EA47HQ, 54.6cm: 확인 크기 21.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "텔레비전, 엘지전자, ID/65UN7820KNA, LED, 163cm: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다."
         ],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:48:31.863Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 대우루컴즈, 솔로탑G-2SG, Intel Core i5 4570(3.2GHz)",
@@ -2813,8 +3502,17 @@
           "unit": "EA",
           "id": "12",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 3600,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 19,
+            "amount": 3600,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 19인치 기준 3,600원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "액정모니터, 대우루컴즈, CN/L225WM, 54.6cm",
@@ -2823,8 +3521,17 @@
           "unit": "EA",
           "id": "13",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 21.5,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "확인 크기 21.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "액정모니터, 엘지전자, CN/22EA47HQ, 54.6cm",
@@ -2833,8 +3540,17 @@
           "unit": "EA",
           "id": "14",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 21.5,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "확인 크기 21.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "다기능프린터, Canon, VN/PIXMA G2910, A4/컬러5.0/흑백8.8ipm",
@@ -2863,8 +3579,20 @@
           "unit": "EA",
           "id": "17",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         }
       ],
       "minimumBid": {
@@ -2946,33 +3674,407 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 5대 불량·스크랩 참고 · 노트북 51대 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            5,
+            "노트북 컴퓨터 (사진 목록 1)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 2)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 3)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 4)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 5)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 6)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 7)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 8)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 9)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 10)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 11)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 12)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 13)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 14)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 15)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 16)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 17)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 18)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 19)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 20)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 21)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 22)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 23)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 24)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 25)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 26)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 27)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 28)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 29)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 30)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 31)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 32)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 33)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 34)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 35)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 36)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 37)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 38)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 39)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 40)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 41)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 42)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 43)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 44)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 45)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 46)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 47)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 48)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 49)",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "데스크톱 컴퓨터 (사진 목록 50)",
+            1,
             7650,
             "EA"
           ],
           [
-            "노트북",
-            51,
+            "데스크톱 컴퓨터 (사진 목록 51)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "비디오 프로젝터 (사진 목록 56)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "비디오 프로젝터 (사진 목록 57)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "비디오 프로젝터 (사진 목록 58)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저 프린터 (사진 목록 59)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "복사기 (사진 목록 60)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "노트북 컴퓨터 (사진 목록 62)",
+            1,
             10000,
+            "EA"
+          ],
+          [
+            "데스크톱 솔로탑G-5ME7 (CPU 표기 잘림)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱 TS-M5200H i5-6500",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "노트북 NT300E5L-K52G i5-6200U",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "데스크톱 TE-M3-2008 i3-9100",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "19인치 모니터 LC1940R-ABG/KR",
+            1,
+            3600,
+            "EA"
+          ],
+          [
+            "스피커 Opal M-6",
+            6,
+            0,
+            "EA"
+          ],
+          [
+            "세탁기 DWF-160AEC",
+            1,
+            0,
             "EA"
           ]
         ],
         "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+          "LCD패널 또는 모니터 (사진 목록 52): 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "LCD패널 또는 모니터 (사진 목록 53): 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "LCD패널 또는 모니터 (사진 목록 54): 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "LCD패널 또는 모니터 (사진 목록 55): 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "텔레비전 (사진 목록 61): YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다."
         ],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다.",
-          "노트북은 사용자 기준에 따라 정상·불량 모두 10,000원/EA를 적용하며 내부 부품가격을 추가하지 않습니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:48:31.863Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "노트북 컴퓨터 (사진 목록 1)",
@@ -3509,8 +4611,17 @@
           "unit": "EA",
           "id": "52",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "LCD패널 또는 모니터 (사진 목록 53)",
@@ -3519,8 +4630,17 @@
           "unit": "EA",
           "id": "53",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "LCD패널 또는 모니터 (사진 목록 54)",
@@ -3529,8 +4649,17 @@
           "unit": "EA",
           "id": "54",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "LCD패널 또는 모니터 (사진 목록 55)",
@@ -3539,8 +4668,17 @@
           "unit": "EA",
           "id": "55",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "비디오 프로젝터 (사진 목록 56)",
@@ -3599,8 +4737,20 @@
           "unit": "EA",
           "id": "61",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "노트북 컴퓨터 (사진 목록 62)",
@@ -3699,8 +4849,17 @@
           "unit": "EA",
           "id": "67",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 3600,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 19,
+            "amount": 3600,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 19인치 기준 3,600원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "스피커 Opal M-6",
@@ -3989,17 +5148,20 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "불량·스크랩 합계 미산정",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [],
         "unknown": [
-          "불량·스크랩 품목의 사양·수량·등급 또는 중량 미확인으로 합계 미산정."
+          "데스크톱 HKDA-NP5WERT: 수량 미확인",
+          "모니터 HK24S (인치 미확인): 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "기타 불용물품 (40종·총150개 묶음의 상세목록 미확인): 수량 미확인"
         ],
         "notes": [
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:51:43.814Z",
       "inventory": [
         {
           "name": "데스크톱 HKDA-NP5WERT",
@@ -4027,8 +5189,17 @@
           "unit": "EA",
           "id": "2",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "수량 미확인"
+          "defectUnit": null,
+          "uncertainty": "수량 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "기타 불용물품 (40종·총150개 묶음의 상세목록 미확인)",
@@ -4195,33 +5366,224 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 10대 불량·스크랩 참고 · 노트북 8대 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            10,
+            "데스크톱 BRD-CA2600F i5-8500",
+            1,
             7650,
             "EA"
           ],
           [
-            "노트북",
-            8,
+            "데스크톱 BRD-B5100 i5-8500",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱 솔로탑G-SE2 i3-3220",
+            2,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱 AR5R10D i5-4700 (원문 표기)",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "실물화상기 Magic VT-500PoE",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "데스크톱 CMG-B9535NBO i5-9500",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "프린터 P416dn",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 ML-2951D",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 CLP-680DW",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 SL-M2620",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 LBP4418K",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 CLBP-2260dn",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "데스크톱 TS-M5200H i5-6500",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "24인치 모니터 24MB35PH",
+            7,
+            9450,
+            "EA"
+          ],
+          [
+            "프린터 LBP3400KW",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "서버 CLC-SVR16 i7-4790 (CPU만 산정)",
+            4,
+            0,
+            "EA"
+          ],
+          [
+            "24인치 모니터 24EA57VQ",
+            27,
+            9450,
+            "EA"
+          ],
+          [
+            "데스크톱 TS-M5110PG5 i5-6500",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "노트북 15N365-GP5SKN i5-6200U",
+            7,
             10000,
+            "EA"
+          ],
+          [
+            "19인치 모니터 CB19LS",
+            2,
+            3600,
+            "EA"
+          ],
+          [
+            "데스크톱 B70PS i5-3470",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱 DM500T9Z-AD7A i7-9700",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "17인치 모니터 GH17PS",
+            1,
+            2700,
+            "EA"
+          ],
+          [
+            "19인치 모니터 TGL191G",
+            1,
+            3600,
+            "EA"
+          ],
+          [
+            "터치스크린 IVI170-RT",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "24인치 모니터 AS-240WDLED",
+            1,
+            9450,
+            "EA"
+          ],
+          [
+            "프로젝터 EB-585W",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "27인치 모니터 VA27K9AT",
+            1,
+            3600,
+            "EA"
+          ],
+          [
+            "프로젝터 PT-VX50",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "22인치 모니터 AQ22WS",
+            1,
+            9450,
+            "EA"
+          ],
+          [
+            "노트북 A525-P.AF70KN i7-2670QM",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "프린터 OfficeJetPro K8600",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 LBP841Cdny",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "그래픽태블릿 Intuos 12x18",
+            1,
+            0,
             "EA"
           ]
         ],
         "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+          "18.5인치 모니터 SMO185: 확인 크기 18.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 24MP65HQ (원문 크기 불일치): 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         ],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다.",
-          "노트북은 사용자 기준에 따라 정상·불량 모두 10,000원/EA를 적용하며 내부 부품가격을 추가하지 않습니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:48:31.863Z"
+        "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T08:51:43.815Z",
       "inventory": [
         {
           "name": "데스크톱 BRD-CA2600F i5-8500",
@@ -4414,8 +5776,17 @@
           "unit": "EA",
           "id": "14",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "프린터 LBP3400KW",
@@ -4444,8 +5815,17 @@
           "unit": "EA",
           "id": "17",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크톱 TS-M5110PG5 i5-6500",
@@ -4473,8 +5853,17 @@
           "unit": "EA",
           "id": "19",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 18.5,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "확인 크기 18.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "노트북 15N365-GP5SKN i5-6200U",
@@ -4506,8 +5895,17 @@
           "unit": "EA",
           "id": "21",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 3600,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 19,
+            "amount": 3600,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 19인치 기준 3,600원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "모니터 24MP65HQ (원문 크기 불일치)",
@@ -4516,8 +5914,17 @@
           "unit": "EA",
           "id": "22",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크톱 B70PS i5-3470",
@@ -4564,8 +5971,17 @@
           "unit": "EA",
           "id": "25",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 2700,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 17,
+            "amount": 2700,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 17인치 기준 2,700원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "19인치 모니터 TGL191G",
@@ -4574,8 +5990,17 @@
           "unit": "EA",
           "id": "26",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 3600,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 19,
+            "amount": 3600,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 19인치 기준 3,600원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "터치스크린 IVI170-RT",
@@ -4594,8 +6019,17 @@
           "unit": "EA",
           "id": "28",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "프로젝터 EB-585W",
@@ -4614,8 +6048,17 @@
           "unit": "EA",
           "id": "30",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 3600,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 27,
+            "amount": 3600,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 27인치 기준 3,600원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "프로젝터 PT-VX50",
@@ -4634,8 +6077,17 @@
           "unit": "EA",
           "id": "32",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 22,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 22인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "노트북 A525-P.AF70KN i7-2670QM",
@@ -5075,33 +6527,296 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 25대 불량·스크랩 참고 · 노트북 12대 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            25,
+            "보급형 3D프린터",
+            4,
+            0,
+            "EA"
+          ],
+          [
+            "컴퓨터",
+            6,
             7650,
             "EA"
           ],
           [
-            "노트북",
-            12,
+            "컬러복합기",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "노트북 NT740U5L-Y511C, Inte",
+            2,
             10000,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터 에이텍, A6TBFYH, Intel ",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터 LG, Z70EV",
+            3,
+            7650,
+            "EA"
+          ],
+          [
+            "3D 프린터 신도리코,DP202",
+            5,
+            0,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터 A6SBG7P, Intel Core ",
+            5,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터 A7TFDKG, Intel Core ",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "레이저프린터 CN/SL-C1810W, A4",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "3D스캐너 얼티메이커 S5/330*240*300",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "데스크탑 컴퓨터",
+            5,
+            7650,
+            "EA"
+          ],
+          [
+            "복사기",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "노트북",
+            3,
+            10000,
+            "EA"
+          ],
+          [
+            "문서세단기",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "유리문장식장",
+            5,
+            0,
+            "EA"
+          ],
+          [
+            "노트북 VGN-P15LQ",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "냉난방비",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "컴퓨터 2대 2대 중 1대",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "노트북 2대",
+            2,
+            10000,
+            "EA"
+          ],
+          [
+            "교육용 노트북 2대",
+            2,
+            10000,
+            "EA"
+          ],
+          [
+            "벤처센터 전자복사기",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "실감미디어사업 홍보 홀로그램 액자",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "프로젝터",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "일체형 컴퓨터",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "종이펀칭기(바인딩기) CS Technology, COMBO21",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저 프린터",
+            3,
+            0,
+            "EA"
+          ],
+          [
+            "복사기 신도리코 CN/N607(ADF)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "작업용의자",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "디지털카메라",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "카메라용렌즈(필터)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "노트북컴퓨터",
+            2,
+            10000,
+            "EA"
+          ],
+          [
+            "전자복사기(흑백)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "피니셔",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "팩시밀리",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터(A3/컬러)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "레이저프린터(흑백)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "잉크젯프린터",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터 에이텍, A7TFDQG",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터 삼성, i5-7500(3.4G)",
+            2,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터 i9-9 9900K, RTX2080T",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "실감미디어 범용장비(HMD기기) ATHEER AIR GLASSES",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "실감미디어 범용장비(HMD기기) Samsung Gear VR Innovation Edition",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "실감미디어 소형연구장비(영상컨버터) mini converter quad sdi to hdmi 4k",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "실감미디어 범용장비(PC)",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "실감미디어 범용장비(HDD) APPLE A1379",
+            1,
+            0,
             "EA"
           ]
         ],
         "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+          "텔레비젼외: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "텔레비전: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다."
         ],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다.",
-          "노트북은 사용자 기준에 따라 정상·불량 모두 10,000원/EA를 적용하며 내부 부품가격을 추가하지 않습니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:48:31.863Z"
+        "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T08:51:43.815Z",
       "inventory": [
         {
           "name": "보급형 3D프린터",
@@ -5341,8 +7056,20 @@
           "unit": "EA",
           "id": "17",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "노트북 VGN-P15LQ",
@@ -5374,8 +7101,20 @@
           "unit": "EA",
           "id": "19",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "냉난방비",
@@ -5727,25 +7466,29 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "규격 확인 모니터 부분 산정",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "19인치 모니터",
+            "19인치 모니터 MT-191T",
             1,
             3600,
             "EA"
           ]
         ],
         "unknown": [
-          "본체·노트북·나머지 장비: 구성품·등급·적용 단가 또는 중량 미확인으로 제외."
+          "방송 전원장치 PD-9359A: 수량 미확인",
+          "방송 전원장치 NS-8SK: 수량 미확인",
+          "오디오믹서: 수량 미확인",
+          "앰프: 수량 미확인",
+          "스피커: 수량 미확인"
         ],
         "notes": [
-          "외관 파손·분해 없음 가정. 파손품의 kg 기준 단가와 구분합니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.313Z",
+      "updatedAt": "2026-12-25T08:51:43.815Z",
       "inventory": [
         {
           "name": "방송 전원장치 PD-9359A",
@@ -5805,7 +7548,16 @@
           "id": "6",
           "normalUnit": 0,
           "defectUnit": 3600,
-          "uncertainty": "인치·단가 미확인"
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 19,
+            "amount": 3600,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 19인치 기준 3,600원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         }
       ],
       "minimumBid": {
@@ -5837,17 +7589,140 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "불량·스크랩 합계 미산정",
-        "rows": [],
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
+        "rows": [
+          [
+            "FOG MACHINE ANTARI",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "SNOW MACHINE ANTARI",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "프로젝터 VIVITEK",
+            3,
+            0,
+            "EA"
+          ],
+          [
+            "랙 캐비닛",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "23인치 터치모니터 LG",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "통합관리서버 MARASOL",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "4D 컨트롤 시스템 DMC-294",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "DMX 신호분배기",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "4D 컨트롤서버 P4-3G",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "사운드컨트롤러 XA-4080",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "볼륨컨트롤러 MVCU-200",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "파워앰프 DPA-1200S",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "전력분배장치 LEEM",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "비디오서버 REDROVER XEON",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "무선마이크수신기 BLX4R",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "AV RECEIVER MARANTZ",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "PA AMP",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "MAIN CONTROLLER CRESTRON",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "스위치허브 16port",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "조립 컴퓨터 (CPU 미확인)",
+            1,
+            0,
+            "EA"
+          ]
+        ],
         "unknown": [
-          "불량·스크랩 품목의 사양·수량·등급 또는 중량 미확인으로 합계 미산정."
+          "TV 42인치: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "TV 40인치: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다."
         ],
         "notes": [
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:51:43.815Z",
       "inventory": [
         {
           "name": "FOG MACHINE ANTARI",
@@ -6065,8 +7940,20 @@
           "unit": "EA",
           "id": "21",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "TV 40인치",
@@ -6075,8 +7962,20 @@
           "unit": "EA",
           "id": "22",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         }
       ],
       "workWarnings": [
@@ -6163,26 +8062,77 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 12대 불량·스크랩 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            12,
+            "혈액냉장고 BBR-500",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "채혈혼합기(실러무) CM760",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "채혈의자",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "채혈의자 CompoCouch",
+            7,
+            0,
+            "EA"
+          ],
+          [
+            "비접촉체온계 HNT-010B",
+            9,
+            0,
+            "EA"
+          ],
+          [
+            "아이패드 A2604",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "비접촉체온계 HFS-900",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "컴퓨터 i5-6500 (G3FF9/G3FF8/G3FFC)",
+            11,
+            7650,
+            "EA"
+          ],
+          [
+            "컴퓨터 G5420 (G3FF8)",
+            1,
             7650,
             "EA"
           ]
         ],
         "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+          "TV: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "TV LN32T72BDA: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "TV LN52A610A3F: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "TV LN32A330J1D: YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "모니터: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         ],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.313Z",
+      "updatedAt": "2026-12-25T08:51:43.815Z",
       "inventory": [
         {
           "name": "혈액냉장고 BBR-500",
@@ -6211,8 +8161,20 @@
           "unit": "EA",
           "id": "3",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "TV LN32T72BDA",
@@ -6221,8 +8183,20 @@
           "unit": "EA",
           "id": "4",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "TV LN52A610A3F",
@@ -6231,8 +8205,20 @@
           "unit": "EA",
           "id": "5",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "TV LN32A330J1D",
@@ -6241,8 +8227,20 @@
           "unit": "EA",
           "id": "6",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": null,
+          "uncertainty": "",
+          "defectBasis": "YESMOA 표에 TV 완제품 단가 없음. TV PCB 1,350원/kg은 분리 PCB의 실중량·등급 확인 후 적용하며 TV 대수에 곱하지 않습니다.",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "category": "TV 완제품 단가 미확인",
+            "amount": null,
+            "unit": "EA",
+            "pcbReference": {
+              "amount": 1350,
+              "unit": "KG"
+            }
+          }
         },
         {
           "name": "채혈의자",
@@ -6281,8 +8279,17 @@
           "unit": "EA",
           "id": "10",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "아이패드 A2604",
@@ -6415,26 +8422,41 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 28대 불량·스크랩 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
+            "데스크톱 i5-9500 TMI-958500",
             28,
             7650,
             "EA"
+          ],
+          [
+            "27인치 모니터 T1M-A270P",
+            27,
+            3600,
+            "EA"
+          ],
+          [
+            "24인치 모니터 SDM-24LED",
+            2,
+            9450,
+            "EA"
+          ],
+          [
+            "공기청정기 AX90N7080WBD",
+            38,
+            0,
+            "EA"
           ]
         ],
-        "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
-        ],
+        "unknown": [],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:51:43.815Z",
       "inventory": [
         {
           "name": "데스크톱 i5-9500 TMI-958500",
@@ -6462,8 +8484,17 @@
           "unit": "EA",
           "id": "2",
           "normalUnit": 30000,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": 3600,
+          "uncertainty": "",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 27,
+            "amount": 3600,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 27인치 기준 3,600원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "24인치 모니터 SDM-24LED",
@@ -6472,8 +8503,17 @@
           "unit": "EA",
           "id": "3",
           "normalUnit": 15000,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": 9450,
+          "uncertainty": "",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "공기청정기 AX90N7080WBD",
@@ -6704,33 +8744,353 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 9대 불량·스크랩 참고 · 노트북 8대 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            9,
+            "라우터 시스코 CISCO 7609",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "스위치 익스트림네트웍스 Summit 200-24",
+            17,
+            0,
+            "EA"
+          ],
+          [
+            "스위치 알카텔-루슨트 OS6850-24",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "모니터 엘지전자 L226WTQ",
+            1,
+            9450,
+            "EA"
+          ],
+          [
+            "서버 아이비엠 POWER 550",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "스토리지 히타치 AMS500",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "백업장비 이네트렉스 DK-9000",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "스위치 알카텔-루슨트 OS6850-24X",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "모니터 델 이엠씨 P2311H",
+            1,
+            9450,
+            "EA"
+          ],
+          [
+            "영상장비 삼성전자 SCC-3100A",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "음성장비 인터엠 WRX-F901",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "전기,시설장비 성신전기공업 BLUPS-1000",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "영상장비 에이엠엑스 EPICA256",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "빔프로젝터 파나소닉 PT-DS100XE",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "영상장비 엑스트론 CrossPoint 450 Plus3232HV",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "데스크탑 애플 MacBook Pro",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "데스크탑 휴렛팩커드 3330MT",
+            1,
             7650,
             "EA"
           ],
           [
-            "노트북",
+            "노트북 휴렛팩커드 ELITEBOOK 2570P",
+            1,
+            10000,
+            "EA"
+          ],
+          [
+            "데스크탑 휴렛팩커드 6300MT",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "컴퓨팅서비스장비 지슨 REMON-10R/T",
             8,
+            0,
+            "EA"
+          ],
+          [
+            "컴퓨팅서비스장비 지슨 ORG-8",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "영상장비 엑스트론 FOXBOX 500TX SM",
+            4,
+            0,
+            "EA"
+          ],
+          [
+            "영상장비 엑스트론 FOXBOX 500RX SM",
+            4,
+            0,
+            "EA"
+          ],
+          [
+            "백업장비 시만텍 NBU 5220",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "백업장비 퀀텀 Dxi 8500",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "백업장비 ADIC Scalar i500",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "정보보호장비 시큐아이 MF2 6000",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "모니터 휴렛팩커드 LE1711",
+            1,
+            2700,
+            "EA"
+          ],
+          [
+            "영상장비 알티정보통신 DD-D102N",
+            6,
+            0,
+            "EA"
+          ],
+          [
+            "영상장비 알티정보통신 GS-600",
+            8,
+            0,
+            "EA"
+          ],
+          [
+            "전송장비 플루크 네트웍스 DTX-1200",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 휴렛팩커드 CP5225",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "모뎀 알티정보통신 DC-ADD",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "모뎀 알티정보통신 DC-DA",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 엡손 WF-7521",
+            10,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 엡손 WF-3011",
+            4,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 교세라 FS-C5150DN",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 삼성전자 SL-M3320ND",
+            9,
+            0,
+            "EA"
+          ],
+          [
+            "백업장비 새로텍 FHD-360U3",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "서버 휴렛팩커드 ELITEONE 800 G1",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "서버 휴렛팩커드 PROLIANT MP350P GEN8",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "데스크탑 다나와 TSF-R26MCC-MA",
+            6,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크탑 다나와 SAG-R26MCC- MA",
+            1,
+            7650,
+            "EA"
+          ],
+          [
+            "정보보호장비 윈스 Sniper IPS NE-4000",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "서버 델 이엠씨 POWEREDGE R420",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "저장장치 델 이엠씨 MD3600F",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "정보보호장비 한솔넥스지 vForce 1500",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "프린터 삼성전자 SL-C432",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "빔프로젝터 엡손 EB-750KG",
+            11,
+            0,
+            "EA"
+          ],
+          [
+            "사진장비 한화테크원 SCP-2373",
+            9,
+            0,
+            "EA"
+          ],
+          [
+            "영상장비 알티정보통신 VDM-48X",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "영상장비 카스피 CS-F300",
+            1,
+            0,
+            "EA"
+          ],
+          [
+            "영상장비 카스피 PS-100M",
+            2,
+            0,
+            "EA"
+          ],
+          [
+            "노트북 삼성전자 NT371B5L-X20/R",
+            6,
             10000,
             "EA"
           ]
         ],
         "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+          "모니터 엘지전자 W2453V-PF 24: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 삼성전자 LS22A300: 확인 크기 21.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 대우루컴즈 L223WM: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 삼성전자 LCEX2020: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 대우루컴즈 L2430: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 휴렛팩커드 L1950G: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 엘지전자 E2050: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 삼성전자 ME55C: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 엘지전자 LH55DD: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 삼성전자 LH55DD: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다.",
+          "모니터 삼성전자 DM55E: 인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         ],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다.",
-          "노트북은 사용자 기준에 따라 정상·불량 모두 10,000원/EA를 적용하며 내부 부품가격을 추가하지 않습니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:48:31.863Z"
+        "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T08:51:43.815Z",
       "inventory": [
         {
           "name": "라우터 시스코 CISCO 7609",
@@ -6769,8 +9129,18 @@
           "unit": "EA",
           "id": "4",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 22,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요",
+            "sizeSource": "https://www.lg.com/za/monitors/lcd-monitors/l226wtq-bf/"
+          },
+          "defectBasis": "YESMOA 22인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "서버 아이비엠 POWER 550",
@@ -6809,8 +9179,17 @@
           "unit": "EA",
           "id": "8",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "스위치 알카텔-루슨트 OS6850-24X",
@@ -6829,8 +9208,18 @@
           "unit": "EA",
           "id": "10",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요",
+            "sizeSource": "https://i.dell.com/images/global/products/monitors/P2311H.pdf"
+          },
+          "defectBasis": "YESMOA 23인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "영상장비 삼성전자 SCC-3100A",
@@ -6869,8 +9258,18 @@
           "unit": "EA",
           "id": "14",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 21.5,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요",
+            "sizeSource": "https://www.samsung.com/ca/support/model/LS22A300BS/ZA/"
+          },
+          "defectBasis": "확인 크기 21.5인치: YESMOA 해당 크기 단가 미확인. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "영상장비 에이엠엑스 EPICA256",
@@ -6889,8 +9288,17 @@
           "unit": "EA",
           "id": "16",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "모니터 삼성전자 LCEX2020",
@@ -6899,8 +9307,17 @@
           "unit": "EA",
           "id": "17",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "빔프로젝터 파나소닉 PT-DS100XE",
@@ -6939,8 +9356,17 @@
           "unit": "EA",
           "id": "21",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크탑 휴렛팩커드 3330MT",
@@ -6993,8 +9419,17 @@
           "unit": "EA",
           "id": "24",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크탑 휴렛팩커드 6300MT",
@@ -7025,8 +9460,17 @@
           "unit": "EA",
           "id": "26",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "컴퓨팅서비스장비 지슨 REMON-10R/T",
@@ -7115,8 +9559,18 @@
           "unit": "EA",
           "id": "35",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 2700,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 17,
+            "amount": 2700,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요",
+            "sizeSource": "https://www.hp.com/hpinfo/newsroom/press_kits/2009/domorewithless/FinalHP_Pro3000-ConnectSolutions_advisory.pdf"
+          },
+          "defectBasis": "YESMOA 17인치 기준 2,700원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "모니터 삼성전자 ME55C",
@@ -7125,8 +9579,17 @@
           "unit": "EA",
           "id": "36",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "영상장비 알티정보통신 DD-D102N",
@@ -7175,8 +9638,17 @@
           "unit": "EA",
           "id": "41",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "모니터 삼성전자 LH55DD",
@@ -7185,8 +9657,17 @@
           "unit": "EA",
           "id": "42",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "모뎀 알티정보통신 DC-ADD",
@@ -7285,8 +9766,17 @@
           "unit": "EA",
           "id": "52",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": null,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": null,
+            "amount": null,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "인치·종류 미확인으로 불량 단가 미산정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "데스크탑 다나와 TSF-R26MCC-MA",
@@ -7537,26 +10027,59 @@
       "defect": {
         "priceDate": "2026-12-25",
         "source": "https://yesmoa.kr/",
-        "scope": "PC본체 74대 불량·스크랩 참고",
+        "scope": "YESMOA 품목별 불량·스크랩 부분 산정",
         "rows": [
           [
-            "PC 본체",
-            74,
+            "데스크톱컴퓨터, 레드스톤시스템, Elite-M2F-H1S2, Intel Core i3 8100(3.6GHz)",
+            1,
             7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 레드스톤시스템, VITO RMS-361S, Intel Core i3 6100(3.7GHz)",
+            24,
+            7650,
+            "EA"
+          ],
+          [
+            "데스크톱컴퓨터, 에이텍, A8TBTFNH, Intel Core i3 8100(3.6GHz)",
+            49,
+            7650,
+            "EA"
+          ],
+          [
+            "액정모니터, (OEM)에이텍, CN/AM24LCTS, 60.96cm",
+            37,
+            9450,
+            "EA"
+          ],
+          [
+            "액정모니터, 레드스톤시스템, RDS-240L, 61cm",
+            46,
+            9450,
+            "EA"
+          ],
+          [
+            "액정모니터, 레드스톤시스템, CN/RDS-240H, 60.5cm",
+            1,
+            9450,
+            "EA"
+          ],
+          [
+            "액정모니터, 에이텍, AL230W, 58.4cm, 절전형모니터",
+            1,
+            9450,
             "EA"
           ]
         ],
-        "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
-        ],
+        "unknown": [],
         "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+          "모니터는 액정 파손·분해 없는 상태를 가정하며 현물 검수에 따라 달라집니다.",
+          "TV 완제품 단가는 미확인입니다. TV PCB와 파손품 KG 단가는 실제 해당 중량 없이 대수에 곱하지 않습니다."
         ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
+        "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:51:43.815Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 레드스톤시스템, Elite-M2F-H1S2, Intel Core i3 8100(3.6GHz)",
@@ -7622,8 +10145,17 @@
           "unit": "EA",
           "id": "4",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "액정모니터, 레드스톤시스템, RDS-240L, 61cm",
@@ -7632,8 +10164,17 @@
           "unit": "EA",
           "id": "5",
           "normalUnit": 15000,
-          "defectUnit": 0,
-          "uncertainty": ""
+          "defectUnit": 9450,
+          "uncertainty": "",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 24,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 24인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "액정모니터, 레드스톤시스템, CN/RDS-240H, 60.5cm",
@@ -7642,8 +10183,17 @@
           "unit": "EA",
           "id": "6",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23.8,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23.8인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         },
         {
           "name": "액정모니터, 에이텍, AL230W, 58.4cm, 절전형모니터",
@@ -7652,8 +10202,17 @@
           "unit": "EA",
           "id": "7",
           "normalUnit": 0,
-          "defectUnit": 0,
-          "uncertainty": "인치·단가 미확인"
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인",
+          "defectPricing": {
+            "source": "https://yesmoa.kr/",
+            "priceDate": "2026-12-25",
+            "inches": 23,
+            "amount": 9450,
+            "unit": "EA",
+            "condition": "액정 파손·분해 없음 가정; 실제 검수 상태 확인 필요"
+          },
+          "defectBasis": "YESMOA 23인치 기준 9,450원/대 · 액정 파손·분해 없음 가정. 파손품 180원/kg은 실제 중량 확인 전 적용하지 않습니다."
         }
       ],
       "minimumBid": {
@@ -7669,5 +10228,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-25T08:49:13.687Z"
+  "updatedAt": "2026-12-25T08:51:43.815Z"
 }
