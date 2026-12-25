@@ -75,7 +75,7 @@
         ],
         "updatedAt": "2026-12-25T08:51:43.812Z"
       },
-      "updatedAt": "2026-12-25T08:51:43.814Z",
+      "updatedAt": "2026-12-25T08:57:00.096Z",
       "inventory": [
         {
           "name": "노트북 15UG590-GP50KN i5-8265U",
@@ -196,7 +196,16 @@
         "deadline": "2026-12-29 18:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=856938&pbctNo=10009605",
         "verifiedAt": "2026-12-25T08:43:27.200Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "지역 제한",
+          "text": "공고일 전일부터 입찰일까지 주된 영업소 소재지가 부산광역시인 업체여야 하며, 낙찰자는 계약체결일까지 유지해야 합니다.",
+          "clause": "온비드 원문 참가자격",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=856938&pbctNo=10009605",
+          "verifiedAt": "2026-12-25T08:57:00.094Z"
+        }
+      ]
     },
     "918422": {
       "title": "매탄고등학교",
@@ -513,7 +522,7 @@
         ],
         "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:51:43.814Z",
+      "updatedAt": "2026-12-25T08:57:00.096Z",
       "inventory": [
         {
           "name": "광력계 AJW-SWP-01",
@@ -624,7 +633,23 @@
         "deadline": "2026-12-28 11:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=919840&pbctNo=10132253",
         "verifiedAt": "2026-12-25T08:43:38.827Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "지역 제한",
+          "text": "공고문은 개인·일반사업자·법인사업자 중 부산광역시로 등록되어 있는 자로 참가자격을 제한합니다.",
+          "clause": "공고문 제3항 가목",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=919840&pbctNo=10132253",
+          "verifiedAt": "2026-12-25T08:57:00.096Z"
+        },
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "공동수급 및 대리입찰은 허용하지 않습니다.",
+          "clause": "공고문 제3항 라목",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=919840&pbctNo=10132253",
+          "verifiedAt": "2026-12-25T08:57:00.096Z"
+        }
+      ]
     },
     "920125": {
       "title": "대전금동초등학교",
@@ -799,7 +824,7 @@
         ],
         "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:51:43.814Z",
+      "updatedAt": "2026-12-25T08:57:00.096Z",
       "inventory": [
         {
           "name": "데스크톱 DT153-G451-DU01 i5-4590",
@@ -1022,7 +1047,16 @@
         "deadline": "2026-12-29 16:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920125&pbctNo=10132839",
         "verifiedAt": "2026-12-25T08:43:41.606Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "지역 제한",
+          "text": "공고일 현재 대전·충남·충북·세종 지역 거주자 또는 사업자로 참가자격을 제한합니다.",
+          "clause": "온비드 원문 참가자격",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920125&pbctNo=10132839",
+          "verifiedAt": "2026-12-25T08:57:00.096Z"
+        }
+      ]
     },
     "920126": {
       "title": "부산학교행정지원본부",
@@ -6816,7 +6850,7 @@
         ],
         "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:54:15.741Z",
+      "updatedAt": "2026-12-25T08:57:00.096Z",
       "inventory": [
         {
           "name": "보급형 3D프린터",
@@ -7450,7 +7484,23 @@
         "deadline": "2026-12-30 17:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920711&pbctNo=10134230",
         "verifiedAt": "2026-12-25T08:54:15.741Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "공동·대리 입찰 제한",
+          "text": "2인 이상 공동참가와 대리입찰은 불가합니다. 1인 1회 입찰 조건입니다.",
+          "clause": "공고문 제3항 라목",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920711&pbctNo=10134230",
+          "verifiedAt": "2026-12-25T08:57:00.096Z"
+        },
+        {
+          "category": "필수 제출서류",
+          "text": "개인·개인사업자·법인별 신분/인감/사업자 서류 외에 국세·지방세 납세증명서, 청렴계약이행각서, 물품인수확인서를 공통 제출해야 합니다.",
+          "clause": "공고문 제10항 다목",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920711&pbctNo=10134230",
+          "verifiedAt": "2026-12-25T08:57:00.096Z"
+        }
+      ]
     },
     "920771": {
       "title": "성서초등학교",
@@ -8693,7 +8743,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:54:15.741Z",
+      "updatedAt": "2026-12-25T08:57:00.096Z",
       "inventory": [
         {
           "name": "폐처리 회로카드 PCB (등급 미확인)",
@@ -8716,7 +8766,37 @@
         "deadline": "2026-12-30 16:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920905&pbctNo=10134602",
         "verifiedAt": "2026-12-25T08:54:15.741Z"
-      }
+      },
+      "eligibilityConditions": [
+        {
+          "category": "처리업체 허가",
+          "text": "계약특수조건은 폐기물 처리업(최종재활용업·종합재활용업) 허가와 영업대상 ‘폐전기전자제품’을 요구합니다. 허가 범위는 원문 제5조와 대조해야 합니다.",
+          "clause": "계약특수조건.hwpx 제5조",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920905&pbctNo=10134602",
+          "verifiedAt": "2026-12-25T08:57:00.096Z"
+        },
+        {
+          "category": "별도 계약보증금",
+          "text": "계약금액의 10%를 현금 계약보증금으로 납부하는 조건이며, 매각대금과 별도로 수수됩니다.",
+          "clause": "계약특수조건.hwpx 제4조",
+          "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920905&pbctNo=10134602",
+          "verifiedAt": "2026-12-25T08:57:00.096Z"
+        }
+      ],
+      "workWarnings": [
+        {
+          "text": "군부대 출입 인력·차량은 출입 예정일 5근무일 이전까지 통보하고 출입 승인을 받아야 합니다.",
+          "source": "계약특수조건.hwpx 제8조 4~5항"
+        },
+        {
+          "text": "계약체결일부터 30일의 계약기간 내 반출해야 합니다. 실제 반출 중량으로 정산하는 조건입니다.",
+          "source": "계약특수조건.hwpx 제6조·제7조"
+        },
+        {
+          "text": "시중 재사용이 불가능하도록 파손·변형 처리하고 완료 사진을 제출해야 합니다. 작업 후 원상복구 조건도 있습니다.",
+          "source": "계약특수조건.hwpx 제8조 7~8항"
+        }
+      ]
     },
     "920921": {
       "title": "공군본부 불용 전산장비",
@@ -10228,5 +10308,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-25T08:54:15.741Z"
+  "updatedAt": "2026-12-25T08:57:00.096Z"
 }
