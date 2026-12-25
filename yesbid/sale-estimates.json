@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 46424)
-Total output lines: 6197
-
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-25",
@@ -2578,7 +2575,899 @@ Total output lines: 6197
           "name": "노트북 컴퓨터 (사진 목록 27)",
           "quantity": 1,
           "kind": "laptop",
-          "…6424 tokens truncated…t": 0,
+          "unit": "EA",
+          "id": "27",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 28)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "28",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 29)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "29",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 30)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "30",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 31)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "31",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 32)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "32",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 33)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "33",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 34)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "34",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 35)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "35",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 36)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "36",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 37)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "37",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 38)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "38",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 39)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "39",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 40)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "40",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 41)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "41",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 42)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "42",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 43)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "43",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 44)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "44",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 45)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "45",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 46)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "46",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 47)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "47",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 48)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "48",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 49)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "49",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 컴퓨터 (사진 목록 50)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "50",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "데스크톱 컴퓨터 (사진 목록 51)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "51",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "LCD패널 또는 모니터 (사진 목록 52)",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "52",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "LCD패널 또는 모니터 (사진 목록 53)",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "53",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "LCD패널 또는 모니터 (사진 목록 54)",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "54",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "LCD패널 또는 모니터 (사진 목록 55)",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "55",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "비디오 프로젝터 (사진 목록 56)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "56",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "비디오 프로젝터 (사진 목록 57)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "57",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "비디오 프로젝터 (사진 목록 58)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "58",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저 프린터 (사진 목록 59)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "59",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "복사기 (사진 목록 60)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "60",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "텔레비전 (사진 목록 61)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "61",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 62)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "62",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 솔로탑G-5ME7 (CPU 표기 잘림)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "63",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "데스크톱 TS-M5200H i5-6500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "64",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 NT300E5L-K52G i5-6200U",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "65",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 TE-M3-2008 i3-9100",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "66",
+          "normalUnit": 31000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "19인치 모니터 LC1940R-ABG/KR",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "67",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "스피커 Opal M-6",
+          "quantity": 6,
+          "kind": "other",
+          "unit": "EA",
+          "id": "68",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "세탁기 DWF-160AEC",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "69",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
+    },
+    "920582": {
+      "title": "용남중학교",
+      "scope": "CPU 확인 본체 3대 부분 산정",
+      "rows": [
+        [
+          "i5-6600 CPU",
+          1,
+          7000
+        ],
+        [
+          "B150 보드 (가정)",
+          1,
+          10000
+        ],
+        [
+          "i7-9700 CPU",
+          2,
+          80000
+        ],
+        [
+          "B365 보드 (가정)",
+          2,
+          12000
+        ],
+        [
+          "케이스+파워",
+          3,
+          5000
+        ]
+      ],
+      "notes": [
+        "정상 작동 및 구성품 보유 가정의 부분 회수금액입니다. 실제 불용 사유와 현물 상태를 확인해야 합니다. 운송·철거·검수비와 목표이익은 차감하지 않아 적정 입찰가격이 아닙니다.",
+        "실제 보드 모델은 미확인으로 CPU에 호환되는 일반 보드 단가를 가정했습니다. OEM 전용 보드·백패널 누락 등에 따라 달라집니다. 케이스와 파워는 합계 5,000원/대 한 번만 적용했습니다. RAM·저장장치는 별도 산정하지 않았습니다."
+      ],
+      "unknown": [
+        "삼성 노트북 6대: HQ CPU 표기와 모델·구성의 정확한 매입 단가 미확인. 영사용스크린·프로젝터 단가도 미확인."
+      ],
+      "sources": [
+        [
+          "CPU 6세대",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=3682"
+        ],
+        [
+          "B150 단가표",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3701"
+        ],
+        [
+          "CPU 9세대",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=25"
+        ],
+        [
+          "B365 단가표",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3932"
+        ]
+      ],
+      "reviewedAt": "2026-12-25",
+      "defect": {
+        "priceDate": "2026-12-25",
+        "source": "https://yesmoa.kr/",
+        "scope": "PC본체 3대 불량·스크랩 참고",
+        "rows": [
+          [
+            "PC 본체",
+            3,
+            7650,
+            "EA"
+          ]
+        ],
+        "unknown": [
+          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+        ],
+        "notes": [
+          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
+          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
+          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+        ],
+        "updatedAt": "2026-12-25T08:03:24.210Z"
+      },
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱 TS-M6200H i5-6600",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 TE-M7-2008 i7-9700",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 97000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DG371-G971-0BQN i7-9700",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 97000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 NT370E5L-K24G i5-6300HQ",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 NT370E5A-K71G i7-6770HQ",
+          "quantity": 5,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "영사용스크린 HP-ES5050",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "비디오프로젝터 NP-PA722X",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
+    },
+    "920622": {
+      "title": "강화종합재가센터",
+      "scope": "40종·150개 묶음, 합계 미산정",
+      "rows": [],
+      "unknown": [
+        "공고 첨부는 40종 총 150개로 표기하며 CPU별 수량·구체 규격 명세를 확인하지 못했습니다. HKDA-NP5WERT 본체·HK24S 모니터 단가 산정 보류."
+      ],
+      "notes": [
+        "미산정은 가치 0원을 뜻하지 않습니다. 공고의 취득가·예정가·감정평가액을 실매입 단가로 대신하지 않았습니다."
+      ],
+      "sources": [],
+      "reviewedAt": "2026-12-25",
+      "defect": {
+        "priceDate": "2026-12-25",
+        "source": "https://yesmoa.kr/",
+        "scope": "불량·스크랩 합계 미산정",
+        "rows": [],
+        "unknown": [
+          "불량·스크랩 품목의 사양·수량·등급 또는 중량 미확인으로 합계 미산정."
+        ],
+        "notes": [
+          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+        ],
+        "updatedAt": "2026-12-25T08:03:24.210Z"
+      },
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱 HKDA-NP5WERT",
+          "quantity": null,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "모니터 HK24S (인치 미확인)",
+          "quantity": null,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "기타 불용물품 (40종·총150개 묶음의 상세목록 미확인)",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        }
+      ]
+    },
+    "920683": {
+      "title": "충무고등학교",
+      "scope": "CPU 확인 본체 9대 부분 산정",
+      "rows": [
+        [
+          "i5-8500 CPU",
+          2,
+          32000
+        ],
+        [
+          "B360 보드 (가정)",
+          2,
+          12000
+        ],
+        [
+          "i3-3220 CPU",
+          2,
+          300
+        ],
+        [
+          "B75 보드 (가정)",
+          2,
+          2000
+        ],
+        [
+          "i5-9500 CPU",
+          1,
+          45000
+        ],
+        [
+          "B365 보드 (가정)",
+          1,
+          12000
+        ],
+        [
+          "i5-6500 CPU",
+          2,
+          7000
+        ],
+        [
+          "B150 보드 (가정)",
+          2,
+          10000
+        ],
+        [
+          "i5-3470 CPU",
+          1,
+          4000
+        ],
+        [
+          "B75 보드 (가정)",
+          1,
+          2000
+        ],
+        [
+          "i7-9700 CPU",
+          1,
+          80000
+        ],
+        [
+          "B365 보드 (가정)",
+          1,
+          12000
+        ],
+        [
+          "케이스+파워",
+          9,
+          5000
+        ],
+        [
+          "서버 i7-4790 CPU만",
+          4,
+          30000
+        ]
+      ],
+      "notes": [
+        "정상 작동 및 구성품 보유 가정의 부분 회수금액입니다. 실제 불용 사유와 현물 상태를 확인해야 합니다. 운송·철거·검수비와 목표이익은 차감하지 않아 적정 입찰가격이 아닙니다.",
+        "실제 보드 모델은 미확인으로 CPU에 호환되는 일반 보드 단가를 가정했습니다. OEM 전용 보드·백패널 누락 등에 따라 달라집니다. 케이스와 파워는 합계 5,000원/대 한 번만 적용했습니다. RAM·저장장치는 별도 산정하지 않았습니다.",
+        "CLC-SVR16 서버 4대는 i7-4790 CPU만 계산했습니다. 서버에 데스크톱 케이스·파워나 가정 보드를 추가하지 않았습니다."
+      ],
+      "unknown": [
+        "i5 4700 표기 본체 1대: CPU 모델 오기 가능성으로 제외.",
+        "노트북 8대·모니터·프린터·프로젝터 등은 적용 매입 등급·단가 미확인."
+      ],
+      "sources": [
+        [
+          "CPU 8세대",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=3918"
+        ],
+        [
+          "B360 단가표",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3932"
+        ],
+        [
+          "CPU 3세대",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=1188"
+        ],
+        [
+          "B75 단가표",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=1208"
+        ],
+        [
+          "CPU 9세대",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=25"
+        ],
+        [
+          "B365 단가표",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3932"
+        ],
+        [
+          "CPU 6세대",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=3682"
+        ],
+        [
+          "B150 단가표",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3701"
+        ],
+        [
+          "4세대 CPU 단가표",
+          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=1684"
+        ]
+      ],
+      "reviewedAt": "2026-12-25",
+      "defect": {
+        "priceDate": "2026-12-25",
+        "source": "https://yesmoa.kr/",
+        "scope": "PC본체 9대 불량·스크랩 참고",
+        "rows": [
+          [
+            "PC 본체",
+            9,
+            7650,
+            "EA"
+          ]
+        ],
+        "unknown": [
+          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
+        ],
+        "notes": [
+          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
+          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
+          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
+        ],
+        "updatedAt": "2026-12-25T08:03:24.210Z"
+      },
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱 BRD-CA2600F i5-8500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 49000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 BRD-B5100 i5-8500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 49000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 솔로탑G-SE2 i3-3220",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 7300,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 AR5R10D i5-4700 (원문 표기)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "실물화상기 Magic VT-500PoE",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 CMG-B9535NBO i5-9500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 62000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 P416dn",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 ML-2951D",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 CLP-680DW",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 SL-M2620",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 LBP4418K",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 0,
           "defectUnit": 0,
           "uncertainty": ""
         },
