@@ -40,7 +40,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:25:05.627Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "노트북 15UG590-GP50KN i5-8265U",
@@ -141,7 +141,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-22 16:00",
+        "deadline": "2026-12-29 18:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=856938&pbctNo=10009605",
+        "verifiedAt": "2026-12-25T08:43:27.200Z"
+      }
     },
     "918422": {
       "title": "매탄고등학교",
@@ -178,7 +189,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:28:46.140Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "노트북 S850-ND500 등",
@@ -312,7 +323,18 @@
           "text": "재활용할 수 없는 물품도 목록 전부를 수거·처리해야 합니다. 철거·운반·원상복구 등 비용은 낙찰자 부담입니다.",
           "source": "918422.txt 1.현품설명·10.인도조건"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-22 18:00",
+        "deadline": "2026-12-28 23:59",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=918422&pbctNo=10129293",
+        "verifiedAt": "2026-12-25T08:43:27.670Z"
+      }
     },
     "919840": {
       "title": "대양고등학교",
@@ -374,7 +396,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:28:46.142Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "광력계 AJW-SWP-01",
@@ -465,7 +487,18 @@
           "text": "대금 완납 전 이전작업이 불가하며, 학교 일정에 맞춰 인도 일정을 협의해야 합니다. 반출비와 시설물 손상 책임은 낙찰자 부담입니다.",
           "source": "919840.txt 5.인도조건·11.유의사항"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-21 12:00",
+        "deadline": "2026-12-28 11:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=919840&pbctNo=10132253",
+        "verifiedAt": "2026-12-25T08:43:38.827Z"
+      }
     },
     "920125": {
       "title": "대전금동초등학교",
@@ -582,7 +615,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.491Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱 DT153-G451-DU01 i5-4590",
@@ -758,7 +791,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-18 16:00",
+        "deadline": "2026-12-29 16:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920125&pbctNo=10132839",
+        "verifiedAt": "2026-12-25T08:43:41.606Z"
+      }
     },
     "920126": {
       "title": "부산학교행정지원본부",
@@ -831,7 +875,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.491Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱 DT166-G631-OU01 i3-6100",
@@ -881,7 +925,18 @@
           "defectUnit": 0,
           "uncertainty": "인치·단가 미확인"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-21 10:00",
+        "deadline": "2026-12-31 17:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920126&pbctNo=10132840",
+        "verifiedAt": "2026-12-25T08:43:39.270Z"
+      }
     },
     "920145": {
       "title": "매홀고등학교",
@@ -909,7 +964,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:25:05.628Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "노트북 NT550XCJ-K13G i5-10210U",
@@ -934,7 +989,18 @@
             "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
           }
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-21 09:00",
+        "deadline": "2026-12-28 17:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920145&pbctNo=10132852",
+        "verifiedAt": "2026-12-25T08:43:42.073Z"
+      }
     },
     "920252": {
       "title": "강원소방본부",
@@ -962,7 +1028,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "네트워크라우터 43222609-22896546",
@@ -1144,7 +1210,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "public",
+        "amount": 1600000,
+        "round": "1",
+        "startAt": "2026-12-28 10:00",
+        "deadline": "2026-12-30 17:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920252&pbctNo=10133259",
+        "verifiedAt": "2026-12-25T08:43:39.742Z"
+      }
     },
     "920324": {
       "title": "부산사대부고",
@@ -1181,7 +1258,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:28:46.142Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱 삼보 i5 (세부 CPU 미확인)",
@@ -1281,7 +1358,18 @@
           "text": "철거·운반·처리 비용과 반출 과정의 인적·물적 피해 책임은 낙찰자에게 있습니다.",
           "source": "920324.txt 10.인도조건"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-21 16:30",
+        "deadline": "2026-12-28 16:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920324&pbctNo=10133339",
+        "verifiedAt": "2026-12-25T08:43:40.197Z"
+      }
     },
     "920326": {
       "title": "가평군",
@@ -1398,7 +1486,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:25:05.628Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "액정모니터, 대우루컴즈, (CN)L244WM, 59.94cm",
@@ -1816,7 +1904,18 @@
           "defectUnit": 0,
           "uncertainty": "인치·단가 미확인"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-22 09:10",
+        "deadline": "2026-12-29 18:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920326&pbctNo=10133356",
+        "verifiedAt": "2026-12-25T08:43:37.055Z"
+      }
     },
     "920341": {
       "title": "대전삼육초등학교",
@@ -1924,7 +2023,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:38:13.825Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 에이텍, A6TBCCH, Intel Core i5 6500(3.2GHz)",
@@ -2027,7 +2126,18 @@
           "defectUnit": 0,
           "uncertainty": "인치·단가 미확인"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-22 11:00",
+        "deadline": "2026-12-31 11:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920341&pbctNo=10133399",
+        "verifiedAt": "2026-12-25T08:43:40.676Z"
+      }
     },
     "920381": {
       "title": "서울농수산식품공사",
@@ -2055,7 +2165,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "스토리지 장치 (구성·수량 미확인)",
@@ -2067,7 +2177,18 @@
           "defectUnit": 0,
           "uncertainty": "수량 미확인"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "public",
+        "amount": 3600000,
+        "round": "1",
+        "startAt": "2026-12-22 10:00",
+        "deadline": "2026-12-28 23:59",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920381&pbctNo=10133509",
+        "verifiedAt": "2026-12-25T08:43:41.121Z"
+      }
     },
     "920501": {
       "title": "흥진중학교",
@@ -2105,7 +2226,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.491Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "모니터 DHS-500 (인치 미확인)",
@@ -2245,7 +2366,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "public",
+        "amount": 484100,
+        "round": "1",
+        "startAt": "2026-12-22 16:00",
+        "deadline": "2026-12-28 18:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920501&pbctNo=10133752",
+        "verifiedAt": "2026-12-25T08:43:37.516Z"
+      }
     },
     "920513": {
       "title": "산서초등학교",
@@ -2393,7 +2525,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.491Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 대우루컴즈, 솔로탑G-2SG, Intel Core i5 4570(3.2GHz)",
@@ -2664,7 +2796,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-23 11:00",
+        "deadline": "2027-01-04 16:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920513&pbctNo=10133808",
+        "verifiedAt": "2026-12-25T08:43:24.436Z"
+      }
     },
     "920535": {
       "title": "수원외국어고등학교",
@@ -2746,7 +2889,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:25:05.628Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "노트북 컴퓨터 (사진 목록 1)",
@@ -3496,7 +3639,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-23 10:00",
+        "deadline": "2026-12-28 16:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920535&pbctNo=10133819",
+        "verifiedAt": "2026-12-25T08:43:37.968Z"
+      }
     },
     "920582": {
       "title": "용남중학교",
@@ -3576,7 +3730,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:28:46.142Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱 TS-M6200H i5-6600",
@@ -3711,7 +3865,18 @@
           "text": "철거 시 발생하는 폐기물까지 안전하게 반출해야 하며 철거·운반·처리비와 작업 사고 책임은 낙찰자 부담입니다.",
           "source": "920582.txt 유의사항·계약특수조건 6"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "public",
+        "amount": 150000,
+        "round": "1",
+        "startAt": "2026-12-23 15:00",
+        "deadline": "2026-12-29 18:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920582&pbctNo=10133979",
+        "verifiedAt": "2026-12-25T08:43:24.891Z"
+      }
     },
     "920622": {
       "title": "강화종합재가센터",
@@ -3738,7 +3903,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:28:46.142Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱 HKDA-NP5WERT",
@@ -3789,7 +3954,18 @@
           "text": "낙찰자가 보관장소에서 직접 인수하며 인수·운반·처리 비용과 안전사고 책임을 부담합니다.",
           "source": "920622.txt 13.기타사항"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "2",
+        "startAt": "2026-12-23 10:00",
+        "deadline": "2026-12-30 10:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920622&pbctNo=10134082",
+        "verifiedAt": "2026-12-25T08:43:25.324Z"
+      }
     },
     "920683": {
       "title": "충무고등학교",
@@ -3936,7 +4112,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:25:05.628Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱 BRD-CA2600F i5-8500",
@@ -4405,7 +4581,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-23 13:00",
+        "deadline": "2026-12-28 23:59",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920683&pbctNo=10134152",
+        "verifiedAt": "2026-12-25T08:43:25.772Z"
+      }
     },
     "920692": {
       "title": "대전선암초등학교",
@@ -4515,7 +4702,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:28:46.142Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱 솔로탑G-5MF8 i5-8500",
@@ -4701,7 +4888,18 @@
           "text": "해체·운반·장비료·폐기물 처리비와 시설물 손상 등 반출 책임은 낙찰자 부담입니다.",
           "source": "920692.txt 10·12.인도조건"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-24 10:00",
+        "deadline": "2026-12-31 16:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920692&pbctNo=10134205",
+        "verifiedAt": "2026-12-25T08:43:26.229Z"
+      }
     },
     "920711": {
       "title": "전남정보문화산업진흥원",
@@ -4781,7 +4979,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:28:46.142Z",
+      "updatedAt": "2026-12-25T08:44:30.312Z",
       "inventory": [
         {
           "name": "보급형 3D프린터",
@@ -5380,7 +5578,18 @@
           "text": "나주·순천의 반출 장소가 나뉘어 있습니다. 장소별 물품과 이동·상차 계획을 확인해야 합니다.",
           "source": "원문·첨부 조사 기록 / records.920711.notes"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "public",
+        "amount": 3544000,
+        "round": "1",
+        "startAt": "2026-12-24 11:00",
+        "deadline": "2026-12-30 17:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920711&pbctNo=10134230",
+        "verifiedAt": "2026-12-25T08:43:11.958Z"
+      }
     },
     "920771": {
       "title": "성서초등학교",
@@ -5414,7 +5623,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:44:30.313Z",
       "inventory": [
         {
           "name": "방송 전원장치 PD-9359A",
@@ -5476,7 +5685,18 @@
           "defectUnit": 3600,
           "uncertainty": "인치·단가 미확인"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-24 10:00",
+        "deadline": "2027-01-04 17:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920771&pbctNo=10134317",
+        "verifiedAt": "2026-12-25T08:43:12.428Z"
+      }
     },
     "920804": {
       "title": "전주기상지청",
@@ -5505,7 +5725,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:28:46.142Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "FOG MACHINE ANTARI",
@@ -5746,7 +5966,18 @@
           "text": "낙찰자가 직접 해체·이송하며 운반·처리 비용과 시설물 손상 책임을 부담합니다. 인수일은 기관과 협의합니다.",
           "source": "920804.txt 11.인도조건"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "public",
+        "amount": 3345760,
+        "round": "1",
+        "startAt": "2026-12-24 10:00",
+        "deadline": "2026-12-29 10:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920804&pbctNo=10134386",
+        "verifiedAt": "2026-12-25T08:43:26.706Z"
+      }
     },
     "920837": {
       "title": "대구경북혈액원",
@@ -5829,7 +6060,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:28:46.142Z",
+      "updatedAt": "2026-12-25T08:44:30.313Z",
       "inventory": [
         {
           "name": "혈액냉장고 BBR-500",
@@ -5995,7 +6226,18 @@
           "text": "지하·1층·4층에 분산 보관되며 엘리베이터가 없습니다. 층간 운반과 반출 인력·장비를 별도로 검토해야 합니다.",
           "source": "원문·첨부 조사 기록 / records.920837.notes"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-24 16:00",
+        "deadline": "2026-12-29 18:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920837&pbctNo=10134516",
+        "verifiedAt": "2026-12-25T08:43:12.851Z"
+      }
     },
     "920839": {
       "title": "무봉초등학교",
@@ -6070,7 +6312,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.492Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱 i5-9500 TMI-958500",
@@ -6121,7 +6363,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-24 16:00",
+        "deadline": "2027-01-04 20:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920839&pbctNo=10134520",
+        "verifiedAt": "2026-12-25T08:43:13.322Z"
+      }
     },
     "920899": {
       "title": "버터플라잉(주) 비품",
@@ -6150,7 +6403,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "노트북 (모델 미확인)",
@@ -6222,7 +6475,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "public",
+        "amount": 8500000,
+        "round": "1",
+        "startAt": "2026-12-24 13:00",
+        "deadline": "2027-01-08 18:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920899&pbctNo=10134578",
+        "verifiedAt": "2026-12-25T08:43:13.800Z"
+      }
     },
     "920905": {
       "title": "공군종합보급창 PCB",
@@ -6252,7 +6516,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "폐처리 회로카드 PCB (등급 미확인)",
@@ -6264,7 +6528,18 @@
           "defectUnit": 0,
           "uncertainty": ""
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "public",
+        "amount": 23446800,
+        "round": "1",
+        "startAt": "2026-12-24 15:00",
+        "deadline": "2026-12-30 16:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920905&pbctNo=10134602",
+        "verifiedAt": "2026-12-25T08:43:23.117Z"
+      }
     },
     "920921": {
       "title": "공군본부 불용 전산장비",
@@ -6304,7 +6579,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:25:05.629Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "라우터 시스코 CISCO 7609",
@@ -7023,7 +7298,18 @@
             "warning": "출고/제품군 자료에 따른 추정 사양이며 실물·교체·제거 여부에 따라 다를 수 있습니다."
           }
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-24 15:30",
+        "deadline": "2027-01-04 10:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920921&pbctNo=10134713",
+        "verifiedAt": "2026-12-25T08:43:23.553Z"
+      }
     },
     "920970": {
       "title": "경주여자정보고등학교",
@@ -7119,7 +7405,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:21:26.493Z",
+      "updatedAt": "2026-12-25T08:44:30.314Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 레드스톤시스템, Elite-M2F-H1S2, Intel Core i3 8100(3.6GHz)",
@@ -7218,8 +7504,19 @@
           "defectUnit": 0,
           "uncertainty": "인치·단가 미확인"
         }
-      ]
+      ],
+      "minimumBid": {
+        "kind": "official-minimum",
+        "verified": true,
+        "status": "private",
+        "amount": null,
+        "round": "1",
+        "startAt": "2026-12-24 16:30",
+        "deadline": "2027-01-04 10:00",
+        "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920970&pbctNo=10134799",
+        "verifiedAt": "2026-12-25T08:43:23.990Z"
+      }
     }
   },
-  "updatedAt": "2026-12-25T08:38:13.826Z"
+  "updatedAt": "2026-12-25T08:44:30.314Z"
 }
