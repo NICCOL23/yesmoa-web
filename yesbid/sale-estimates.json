@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 46424)
+Total output lines: 6197
+
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-25",
@@ -40,7 +43,69 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.591Z",
+      "inventory": [
+        {
+          "name": "노트북 15UG590-GP50KN i5-8265U",
+          "quantity": 26,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 NT550P7C-S01G",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 NT550XCJ-K14G i5-10210U",
+          "quantity": 2,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "24인치 모니터 LS24B350HSAGKR",
+          "quantity": 3,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 9450,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "네트워크스위치 GS724TP",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "네트워크스위치 E3010-24PS",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "918422": {
       "title": "매탄고등학교",
@@ -77,7 +142,109 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "노트북 S850-ND500 등",
+          "quantity": 98,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DC353-G450-EU02 등 (CPU 미확인)",
+          "quantity": 67,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "모니터 LC743EX-EFG/KR 등 (인치 미확인)",
+          "quantity": 71,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "TV 55UN7820KNA",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "키보드",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "마우스",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "헤드셋",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "어댑터·케이블",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "드로잉 태블릿",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "노트북 가방",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        }
+      ]
     },
     "919840": {
       "title": "대양고등학교",
@@ -139,7 +306,79 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "광력계 AJW-SWP-01",
+          "quantity": 5,
+          "kind": "other",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "UTP 테스터 CIQ-Kit",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "선로작업대",
+          "quantity": 6,
+          "kind": "other",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "PCB 가공시스템 V-ONE (2018)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "PCB 가공시스템 V-ONE (2019)",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터 본체 G-3FG6 i7-6700",
+          "quantity": 21,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 38000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "24인치 모니터 L248WHM",
+          "quantity": 24,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        }
+      ]
     },
     "920125": {
       "title": "대전금동초등학교",
@@ -256,7 +495,129 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱 DT153-G451-DU01 i5-4590",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 19000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 G-TD200-AR21 i5-4570",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 18000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DT166-G651-PU02 i5-6500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 22000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DT170-G831-PU02 i3-8100",
+          "quantity": 8,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 26000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DT170-G951-0BP i5-9500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 62000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DT231-958200 i5-9500",
+          "quantity": 6,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 62000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터 ML-2951D",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터 SL-M3320ND",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터 SL-M2830DW",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "TV 50PT550",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "TV 50PV560G",
+          "quantity": 4,
+          "kind": "other",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "TV UN50F5180AF",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920126": {
       "title": "부산학교행정지원본부",
@@ -329,7 +690,39 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱 DT166-G631-OU01 i3-6100",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 15300,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 TAGAN EM60PF5 i5-6500",
+          "quantity": 3,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "24인치 모니터 LS24F352FHKXKR",
+          "quantity": 3,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        }
+      ]
     },
     "920145": {
       "title": "매홀고등학교",
@@ -357,7 +750,19 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "노트북 NT550XCJ-K13G i5-10210U",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        }
+      ]
     },
     "920252": {
       "title": "강원소방본부",
@@ -385,7 +790,189 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "네트워크라우터 43222609-22896546",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "네트워크스위치 43222612-22693741",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "네트워크스위치 43222612-23275004",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "네트워크스위치 43222612-22887213",
+          "quantity": 4,
+          "kind": "other",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "네트워크스위치 43222612-20496577",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "방화벽장치 43222501-23230249",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-23483944",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-23462825",
+          "quantity": 2,
+          "kind": "server",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-20265855",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-23055563",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-20544409",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-22661604",
+          "quantity": 4,
+          "kind": "server",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-22432108",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "13",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-22432076",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "14",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-20621686",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "15",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터서버 43211501-20871280",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "16",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "테이프드라이브라이브러리 43201903-21078477",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "17",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "하드디스크드라이브 43201803-23314418",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "18",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920324": {
       "title": "부산사대부고",
@@ -422,7 +1009,79 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱 삼보 i5 (세부 CPU 미확인)",
+          "quantity": 29,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "데스크톱 삼보 i3 (세부 CPU 미확인)",
+          "quantity": 5,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "노트북 삼성 i5 (세부 사양 미확인)",
+          "quantity": 57,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "네트워크스위치 24port (2018)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "네트워크스위치 24port (2015)",
+          "quantity": 18,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터",
+          "quantity": 4,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "다기능복사기",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920326": {
       "title": "가평군",
@@ -539,7 +1198,349 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "액정모니터, 대우루컴즈, (CN)L244WM, 59.94cm",
+          "quantity": 3,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크톱컴퓨터, 레드스톤시스템, VITO RSS-565PE, Intel Core i5 6500(3.2GHz)",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 레드스톤시스템, VITO RSS-565SPE, Intel Core i5 6500(3.2GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, (주문자상표부착)삼보컴퓨터, (CN)6220VP, 60.4cm",
+          "quantity": 2,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "레이저프린터, Kyocera document solutions, (CN)ECOSYS P5026cdnG, A4/컬러26/흑백26ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, Brother, (CN)HL-L8260CDN, A4/컬러31/흑백31ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, 삼성전자, (CN)LS23E20KBSSGKR, 58.4cm",
+          "quantity": 9,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "액정모니터, 레드스톤시스템, RDS-240LVI, 61cm",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DG375-GA51-0BQN, Intel Core i5 10500(3.1GHz)",
+          "quantity": 6,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 112000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DG371-G951-0BR, Intel Core i5 9500(3.0GHz)",
+          "quantity": 28,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 62000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 레드스톤시스템, VITO RSS-567SPE, Intel Core i5 6500(3.2GHz)",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, Fujixerox, (VN)DocuPrint CP555 d, A4/컬러52/흑백52ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북컴퓨터, 삼성전자, CN/NT750BBC-K01G, Intel Core i5 9300H(2.40GHz)",
+          "quantity": 2,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "13",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, 레드스톤시스템, RDS-230K, 58.4cm",
+          "quantity": 3,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "14",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크톱컴퓨터, 에이텍컴퓨터, APSBEGH, Intel Core i5 4570(3.2GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "15",
+          "normalUnit": 18000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "디지털이미지프린터, Canon, (TH)PRO-100, 4800×2400dpi",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "16",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, Kyocera document solutions, (VN)ECOSYS P2040dnG, A4/흑백40ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "17",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, 삼보컴퓨터, TGL 175G, 43.1cm",
+          "quantity": 2,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "18",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "전자복사기, Konica minolta, (CN)bizhub 423, 42매/min",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "19",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, 삼성전자, (CN)LS23B350HSAGKR, 58.42cm",
+          "quantity": 4,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "20",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DG367-G651-PU05, Intel Core i5 6500(3.2GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "21",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, 캐논코리아비즈니스솔루션, (CN)LBP-5970KC, A3, 흑백32/컬러30ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "22",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, Lexmark, (CN)MS415dn, A4/흑백38ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "23",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, 캐논코리아비즈니스솔루션, LBP3380KN, 흑백38ppm",
+          "quantity": 3,
+          "kind": "other",
+          "unit": "EA",
+          "id": "24",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, Brother, (VN)HL-L5100DN, A4/흑백/40ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "25",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "IP전화기, 에릭슨엘지엔터프라이즈, LIP-9020",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "26",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, Canon, (JP)imageCLASS LBP841Cdny, A3/컬러26/흑백26ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "27",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터， 대우루컴즈， (CN)L244WM-E， 59.9cm",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "28",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "액정모니터, 에이텍, AL230M, 58.4cm",
+          "quantity": 5,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "29",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "주민등록증판독기, 보임테크놀러지, IDS600F, 4초인식",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "30",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터， 캐논코리아비즈니스솔루션， LBP3380KNC， 흑백38ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "31",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, HP, (CN)Color LaserJet Enterprise M750dn, A3/컬러30/흑백30ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "32",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터, Fuji xerox, CN/DocuPrint 3205d, 흑백32ppm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "33",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, (OEM)삼보컴퓨터, CN/6230VP, 60.4cm",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "34",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        }
+      ]
     },
     "920341": {
       "title": "대전삼육초등학교",
@@ -647,7 +1648,69 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱컴퓨터, 에이텍, A6TBCCH, Intel Core i5 6500(3.2GHz)",
+          "quantity": 19,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼성전자, CN/DB405T3A-A08G, Intel Core i7 4770(3.4GHz)",
+          "quantity": 4,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 39000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G871-PD03, Intel Core i7 8700(3.2GHz)",
+          "quantity": 5,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 82000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, 다나와컴퓨터, SDM-24LEDJH, 60.8cm",
+          "quantity": 21,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 15000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, 삼성전자, (CN)LS22C20KBSSGKR, 54.68cm",
+          "quantity": 2,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "액정모니터, 에이텍, CN/AM24LH, 60.4cm",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        }
+      ]
     },
     "920381": {
       "title": "서울농수산식품공사",
@@ -675,7 +1738,19 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "스토리지 장치 (구성·수량 미확인)",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        }
+      ]
     },
     "920501": {
       "title": "흥진중학교",
@@ -713,7 +1788,129 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "모니터 DHS-500 (인치 미확인)",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "모니터 DHS-800 (인치 미확인)",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크톱 JY-네이션스PA32K (CPU 미확인)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "데스크톱 DM-Z59/N331G (CPU 미확인)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "냉방기 AS-521",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "냉방기 MPA0952",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "냉방기 LP-137CS (실외기 없음)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "냉난방기 AP-SM302",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프로젝터 PLC-XU350K",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "상업용 국솥 GNR500SS-2P",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "스테인리스 고철 (등급 미확인)",
+          "quantity": 345.35,
+          "kind": "other",
+          "unit": "KG",
+          "id": "11",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "잡철",
+          "quantity": 41.16,
+          "kind": "other",
+          "unit": "KG",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920513": {
       "title": "산서초등학교",
@@ -861,7 +2058,179 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱컴퓨터, 대우루컴즈, 솔로탑G-2SG, Intel Core i5 4570(3.2GHz)",
+          "quantity": 4,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 18000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 주연테크, JY-AX459K5GSSD, Intel Core i5 4590(3.3GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 19000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 주연테크, SSD-A5-WIN7PRO, Intel Core i5 4590(3.3GHz)",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 19000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DT166-G631-PU02, Intel Core i3 6100(3.7GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 15300,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DT166-G651-OU01, Intel Core i5 6500(3.2GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DT166-G651-PU05, Intel Core i5 6500(3.2GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G851-OU01, Intel Core i5 8500(3.0GHz)",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 49000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G951-0BQ, Intel Core i5 9500(3.0GHz)",
+          "quantity": 5,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 62000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G971-5BG, Intel Core i7 9700(3.0GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 97000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G951-0BQS, Intel Core i5 9500(3.0GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 62000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "개인용컴퓨터, 삼성전자, DB-V40/H304, Pentium4(3.0GHz), 모니터제외",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "액정모니터, 삼보컴퓨터, CN/TGL 191G, 48.3cm(19형)",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "액정모니터, 대우루컴즈, CN/L225WM, 54.6cm",
+          "quantity": 6,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "13",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "액정모니터, 엘지전자, CN/22EA47HQ, 54.6cm",
+          "quantity": 2,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "14",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "다기능프린터, Canon, VN/PIXMA G2910, A4/컬러5.0/흑백8.8ipm",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "15",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "다기능프린터, Canon, VN/PIXMA G2915, A4/컬러5.0/흑백8.8ipm",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "16",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "텔레비전, 엘지전자, ID/65UN7820KNA, LED, 163cm",
+          "quantity": 6,
+          "kind": "other",
+          "unit": "EA",
+          "id": "17",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920535": {
       "title": "수원외국어고등학교",
@@ -943,261 +2312,527 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
-    },
-    "920582": {
-      "title": "용남중학교",
-      "scope": "CPU 확인 본체 3대 부분 산정",
-      "rows": [
-        [
-          "i5-6600 CPU",
-          1,
-          7000
-        ],
-        [
-          "B150 보드 (가정)",
-          1,
-          10000
-        ],
-        [
-          "i7-9700 CPU",
-          2,
-          80000
-        ],
-        [
-          "B365 보드 (가정)",
-          2,
-          12000
-        ],
-        [
-          "케이스+파워",
-          3,
-          5000
-        ]
-      ],
-      "notes": [
-        "정상 작동 및 구성품 보유 가정의 부분 회수금액입니다. 실제 불용 사유와 현물 상태를 확인해야 합니다. 운송·철거·검수비와 목표이익은 차감하지 않아 적정 입찰가격이 아닙니다.",
-        "실제 보드 모델은 미확인으로 CPU에 호환되는 일반 보드 단가를 가정했습니다. OEM 전용 보드·백패널 누락 등에 따라 달라집니다. 케이스와 파워는 합계 5,000원/대 한 번만 적용했습니다. RAM·저장장치는 별도 산정하지 않았습니다."
-      ],
-      "unknown": [
-        "삼성 노트북 6대: HQ CPU 표기와 모델·구성의 정확한 매입 단가 미확인. 영사용스크린·프로젝터 단가도 미확인."
-      ],
-      "sources": [
-        [
-          "CPU 6세대",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=3682"
-        ],
-        [
-          "B150 단가표",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3701"
-        ],
-        [
-          "CPU 9세대",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=25"
-        ],
-        [
-          "B365 단가표",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3932"
-        ]
-      ],
-      "reviewedAt": "2026-12-25",
-      "defect": {
-        "priceDate": "2026-12-25",
-        "source": "https://yesmoa.kr/",
-        "scope": "PC본체 3대 불량·스크랩 참고",
-        "rows": [
-          [
-            "PC 본체",
-            3,
-            7650,
-            "EA"
-          ]
-        ],
-        "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
-        ],
-        "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
-        ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
-      },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
-    },
-    "920622": {
-      "title": "강화종합재가센터",
-      "scope": "40종·150개 묶음, 합계 미산정",
-      "rows": [],
-      "unknown": [
-        "공고 첨부는 40종 총 150개로 표기하며 CPU별 수량·구체 규격 명세를 확인하지 못했습니다. HKDA-NP5WERT 본체·HK24S 모니터 단가 산정 보류."
-      ],
-      "notes": [
-        "미산정은 가치 0원을 뜻하지 않습니다. 공고의 취득가·예정가·감정평가액을 실매입 단가로 대신하지 않았습니다."
-      ],
-      "sources": [],
-      "reviewedAt": "2026-12-25",
-      "defect": {
-        "priceDate": "2026-12-25",
-        "source": "https://yesmoa.kr/",
-        "scope": "불량·스크랩 합계 미산정",
-        "rows": [],
-        "unknown": [
-          "불량·스크랩 품목의 사양·수량·등급 또는 중량 미확인으로 합계 미산정."
-        ],
-        "notes": [
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
-        ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
-      },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
-    },
-    "920683": {
-      "title": "충무고등학교",
-      "scope": "CPU 확인 본체 9대 부분 산정",
-      "rows": [
-        [
-          "i5-8500 CPU",
-          2,
-          32000
-        ],
-        [
-          "B360 보드 (가정)",
-          2,
-          12000
-        ],
-        [
-          "i3-3220 CPU",
-          2,
-          300
-        ],
-        [
-          "B75 보드 (가정)",
-          2,
-          2000
-        ],
-        [
-          "i5-9500 CPU",
-          1,
-          45000
-        ],
-        [
-          "B365 보드 (가정)",
-          1,
-          12000
-        ],
-        [
-          "i5-6500 CPU",
-          2,
-          7000
-        ],
-        [
-          "B150 보드 (가정)",
-          2,
-          10000
-        ],
-        [
-          "i5-3470 CPU",
-          1,
-          4000
-        ],
-        [
-          "B75 보드 (가정)",
-          1,
-          2000
-        ],
-        [
-          "i7-9700 CPU",
-          1,
-          80000
-        ],
-        [
-          "B365 보드 (가정)",
-          1,
-          12000
-        ],
-        [
-          "케이스+파워",
-          9,
-          5000
-        ],
-        [
-          "서버 i7-4790 CPU만",
-          4,
-          30000
-        ]
-      ],
-      "notes": [
-        "정상 작동 및 구성품 보유 가정의 부분 회수금액입니다. 실제 불용 사유와 현물 상태를 확인해야 합니다. 운송·철거·검수비와 목표이익은 차감하지 않아 적정 입찰가격이 아닙니다.",
-        "실제 보드 모델은 미확인으로 CPU에 호환되는 일반 보드 단가를 가정했습니다. OEM 전용 보드·백패널 누락 등에 따라 달라집니다. 케이스와 파워는 합계 5,000원/대 한 번만 적용했습니다. RAM·저장장치는 별도 산정하지 않았습니다.",
-        "CLC-SVR16 서버 4대는 i7-4790 CPU만 계산했습니다. 서버에 데스크톱 케이스·파워나 가정 보드를 추가하지 않았습니다."
-      ],
-      "unknown": [
-        "i5 4700 표기 본체 1대: CPU 모델 오기 가능성으로 제외.",
-        "노트북 8대·모니터·프린터·프로젝터 등은 적용 매입 등급·단가 미확인."
-      ],
-      "sources": [
-        [
-          "CPU 8세대",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=3918"
-        ],
-        [
-          "B360 단가표",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3932"
-        ],
-        [
-          "CPU 3세대",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=1188"
-        ],
-        [
-          "B75 단가표",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=1208"
-        ],
-        [
-          "CPU 9세대",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=25"
-        ],
-        [
-          "B365 단가표",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3932"
-        ],
-        [
-          "CPU 6세대",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=3682"
-        ],
-        [
-          "B150 단가표",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=12&ctgry_no2=42&ctgry_no3=3701"
-        ],
-        [
-          "4세대 CPU 단가표",
-          "https://worldmemory.co.kr/price/computer.do?ctgry_no1=8&ctgry_no2=9&ctgry_no3=1684"
-        ]
-      ],
-      "reviewedAt": "2026-12-25",
-      "defect": {
-        "priceDate": "2026-12-25",
-        "source": "https://yesmoa.kr/",
-        "scope": "PC본체 9대 불량·스크랩 참고",
-        "rows": [
-          [
-            "PC 본체",
-            9,
-            7650,
-            "EA"
-          ]
-        ],
-        "unknown": [
-          "전원·보드·케이스 등 본체 일괄 인도 여부와 실제 검수 상태를 확인해야 합니다. 부품 누락 시 단가가 달라질 수 있습니다."
-        ],
-        "notes": [
-          "정상 작동 부품 회수액과 별도로 표시하는 참고합계이며 두 금액을 중복 합산하지 않습니다.",
-          "134개 품목·단가 수정일 2026-12-25·확인일 2026-12-25 기준. EA는 본체 1대 단위입니다.",
-          "YESMOA 134개 품목 단가표의 수정일·확인일 2026-12-25 기준이며, EA는 개당, KG는 1kg당입니다."
-        ],
-        "updatedAt": "2026-12-25T08:03:24.210Z"
-      },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "노트북 컴퓨터 (사진 목록 1)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 2)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 3)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 4)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 5)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 6)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 7)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 8)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 9)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 10)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 11)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 12)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 13)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "13",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 14)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "14",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 15)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "15",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 16)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "16",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 17)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "17",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 18)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "18",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 19)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "19",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 20)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "20",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 21)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "21",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 22)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "22",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 23)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "23",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 24)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "24",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 25)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "25",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 26)",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "26",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 컴퓨터 (사진 목록 27)",
+          "quantity": 1,
+          "kind": "laptop",
+          "…6424 tokens truncated…t": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 CLBP-2260dn",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 TS-M5200H i5-6500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "13",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "24인치 모니터 24MB35PH",
+          "quantity": 7,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "14",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "프린터 LBP3400KW",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "15",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "서버 CLC-SVR16 i7-4790 (CPU만 산정)",
+          "quantity": 4,
+          "kind": "server",
+          "unit": "EA",
+          "id": "16",
+          "normalUnit": 30000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "24인치 모니터 24EA57VQ",
+          "quantity": 27,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "17",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크톱 TS-M5110PG5 i5-6500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "18",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "18.5인치 모니터 SMO185",
+          "quantity": 2,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "19",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "노트북 15N365-GP5SKN i5-6200U",
+          "quantity": 7,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "20",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "19인치 모니터 CB19LS",
+          "quantity": 2,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "21",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "모니터 24MP65HQ (원문 크기 불일치)",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "22",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크톱 B70PS i5-3470",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "23",
+          "normalUnit": 11000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DM500T9Z-AD7A i7-9700",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "24",
+          "normalUnit": 97000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "17인치 모니터 GH17PS",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "25",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "19인치 모니터 TGL191G",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "26",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "터치스크린 IVI170-RT",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "27",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "24인치 모니터 AS-240WDLED",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "28",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "프로젝터 EB-585W",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "29",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "27인치 모니터 VA27K9AT",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "30",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "프로젝터 PT-VX50",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "31",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "22인치 모니터 AQ22WS",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "32",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "노트북 A525-P.AF70KN i7-2670QM",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "33",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 OfficeJetPro K8600",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "34",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 LBP841Cdny",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "35",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "그래픽태블릿 Intuos 12x18",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "36",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920692": {
       "title": "대전선암초등학교",
@@ -1307,7 +2942,111 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱 솔로탑G-5MF8 i5-8500",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 49000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 솔로탑G-5MF8 i5-8500 (파워 분리)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "noPower": true,
+          "id": "2",
+          "normalUnit": 44000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 솔로탑G-3FF9 i5-6500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 솔로탑G-3FE8 i5-6500",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DT231-958200 i5-9500",
+          "quantity": 16,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 62000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DT231-958200 i5-9500 (파워 분리)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "noPower": true,
+          "id": "6",
+          "normalUnit": 57000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 DS231-976200 i7-9700",
+          "quantity": 3,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 97000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱 JY-NA97F1T25SD i7-9700",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 97000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터 SL-M3820DW",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터 ML-2950ND",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920711": {
       "title": "전남정보문화산업진흥원",
@@ -1387,7 +3126,489 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "보급형 3D프린터",
+          "quantity": 4,
+          "kind": "other",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터",
+          "quantity": 6,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "컬러복합기",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 NT740U5L-Y511C, Inte",
+          "quantity": 2,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터 에이텍, A6TBFYH, Intel ",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "데스크톱컴퓨터 LG, Z70EV",
+          "quantity": 3,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "3D 프린터 신도리코,DP202",
+          "quantity": 5,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터 A6SBG7P, Intel Core ",
+          "quantity": 5,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "데스크톱컴퓨터 A7TFDKG, Intel Core ",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "레이저프린터 CN/SL-C1810W, A4",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "3D스캐너 얼티메이커 S5/330*240*300",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크탑 컴퓨터",
+          "quantity": 5,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "복사기",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "13",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북",
+          "quantity": 3,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "14",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "문서세단기",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "15",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "유리문장식장",
+          "quantity": 5,
+          "kind": "other",
+          "unit": "EA",
+          "id": "16",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "텔레비젼외",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "17",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 VGN-P15LQ",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "18",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "텔레비전",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "19",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "냉난방비",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "20",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터 2대 2대 중 1대",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "21",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 2대",
+          "quantity": 2,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "22",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "교육용 노트북 2대",
+          "quantity": 2,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "23",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "벤처센터 전자복사기",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "24",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "실감미디어사업 홍보 홀로그램 액자",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "25",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프로젝터",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "26",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "일체형 컴퓨터",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "27",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "종이펀칭기(바인딩기) CS Technology, COMBO21",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "28",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저 프린터",
+          "quantity": 3,
+          "kind": "other",
+          "unit": "EA",
+          "id": "29",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "복사기 신도리코 CN/N607(ADF)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "30",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "작업용의자",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "31",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "디지털카메라",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "32",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "카메라용렌즈(필터)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "33",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북컴퓨터",
+          "quantity": 2,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "34",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "전자복사기(흑백)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "35",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "피니셔",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "36",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "팩시밀리",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "37",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터(A3/컬러)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "38",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "레이저프린터(흑백)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "39",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "잉크젯프린터",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "40",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터 에이텍, A7TFDQG",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "41",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "데스크톱컴퓨터 삼성, i5-7500(3.4G)",
+          "quantity": 2,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "42",
+          "normalUnit": 26000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터 i9-9 9900K, RTX2080T",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "43",
+          "normalUnit": 150000,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "실감미디어 범용장비(HMD기기) ATHEER AIR GLASSES",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "44",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "실감미디어 범용장비(HMD기기) Samsung Gear VR Innovation Edition",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "45",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "실감미디어 소형연구장비(영상컨버터) mini converter quad sdi to hdmi 4k",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "46",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "실감미디어 범용장비(PC)",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "47",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "실감미디어 범용장비(HDD) APPLE A1379",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "48",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920771": {
       "title": "성서초등학교",
@@ -1421,7 +3642,69 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "방송 전원장치 PD-9359A",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "방송 전원장치 NS-8SK",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "오디오믹서",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "앰프",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "스피커",
+          "quantity": null,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "수량 미확인"
+        },
+        {
+          "name": "19인치 모니터 MT-191T",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 3600,
+          "uncertainty": "인치·단가 미확인"
+        }
+      ]
     },
     "920804": {
       "title": "전주기상지청",
@@ -1450,7 +3733,229 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "FOG MACHINE ANTARI",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "SNOW MACHINE ANTARI",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프로젝터 VIVITEK",
+          "quantity": 3,
+          "kind": "other",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "랙 캐비닛",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "23인치 터치모니터 LG",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "통합관리서버 MARASOL",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "4D 컨트롤 시스템 DMC-294",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "DMX 신호분배기",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "4D 컨트롤서버 P4-3G",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "사운드컨트롤러 XA-4080",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "볼륨컨트롤러 MVCU-200",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "파워앰프 DPA-1200S",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "전력분배장치 LEEM",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "13",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "비디오서버 REDROVER XEON",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "14",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "무선마이크수신기 BLX4R",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "15",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "AV RECEIVER MARANTZ",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "16",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "PA AMP",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "17",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "MAIN CONTROLLER CRESTRON",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "18",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "스위치허브 16port",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "19",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "조립 컴퓨터 (CPU 미확인)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "20",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "TV 42인치",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "21",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "TV 40인치",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "22",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920837": {
       "title": "대구경북혈액원",
@@ -1533,7 +4038,149 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "혈액냉장고 BBR-500",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "채혈혼합기(실러무) CM760",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "TV",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "TV LN32T72BDA",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "TV LN52A610A3F",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "TV LN32A330J1D",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "채혈의자",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "채혈의자 CompoCouch",
+          "quantity": 7,
+          "kind": "other",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "비접촉체온계 HNT-010B",
+          "quantity": 9,
+          "kind": "other",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터",
+          "quantity": 3,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "아이패드 A2604",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "비접촉체온계 HFS-900",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터 i5-6500 (G3FF9/G3FF8/G3FFC)",
+          "quantity": 11,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "13",
+          "normalUnit": 22000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨터 G5420 (G3FF8)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "14",
+          "normalUnit": 17500,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        }
+      ]
     },
     "920839": {
       "title": "무봉초등학교",
@@ -1608,7 +4255,49 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱 i5-9500 TMI-958500",
+          "quantity": 28,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 62000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "27인치 모니터 T1M-A270P",
+          "quantity": 27,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 30000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "24인치 모니터 SDM-24LED",
+          "quantity": 2,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 15000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "공기청정기 AX90N7080WBD",
+          "quantity": 38,
+          "kind": "other",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920899": {
       "title": "버터플라잉(주) 비품",
@@ -1637,7 +4326,79 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "노트북 (모델 미확인)",
+          "quantity": 2,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "산리오 쿠로미 문구세트",
+          "quantity": 28,
+          "kind": "other",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "산리오 시나모롤 문구세트",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "5부 청바지",
+          "quantity": 552,
+          "kind": "other",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "밴딩 츄리닝",
+          "quantity": 33,
+          "kind": "other",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "속옷",
+          "quantity": 83,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "별도 보관 청바지",
+          "quantity": 89,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920905": {
       "title": "공군종합보급창 PCB",
@@ -1667,7 +4428,19 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "폐처리 회로카드 PCB (등급 미확인)",
+          "quantity": 1803.6,
+          "kind": "other",
+          "unit": "KG",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        }
+      ]
     },
     "920921": {
       "title": "공군본부 불용 전산장비",
@@ -1707,7 +4480,659 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "라우터 시스코 CISCO 7609",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "스위치 익스트림네트웍스 Summit 200-24",
+          "quantity": 17,
+          "kind": "other",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "스위치 알카텔-루슨트 OS6850-24",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 엘지전자 L226WTQ",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "서버 아이비엠 POWER 550",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "스토리지 히타치 AMS500",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "백업장비 이네트렉스 DK-9000",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 엘지전자 W2453V-PF 24",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "8",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "스위치 알카텔-루슨트 OS6850-24X",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "9",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 델 이엠씨 P2311H",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "10",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "영상장비 삼성전자 SCC-3100A",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "11",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "음성장비 인터엠 WRX-F901",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "12",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "전기,시설장비 성신전기공업 BLUPS-1000",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "13",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 삼성전자 LS22A300",
+          "quantity": 2,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "14",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "영상장비 에이엠엑스 EPICA256",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "15",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 대우루컴즈 L223WM",
+          "quantity": 8,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "16",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "모니터 삼성전자 LCEX2020",
+          "quantity": 3,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "17",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "빔프로젝터 파나소닉 PT-DS100XE",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "18",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "영상장비 엑스트론 CrossPoint 450 Plus3232HV",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "19",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크탑 애플 MacBook Pro",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "20",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 대우루컴즈 L2430",
+          "quantity": 20,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "21",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크탑 휴렛팩커드 3330MT",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "22",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "노트북 휴렛팩커드 ELITEBOOK 2570P",
+          "quantity": 1,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "23",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 휴렛팩커드 L1950G",
+          "quantity": 3,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "24",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크탑 휴렛팩커드 6300MT",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "25",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "모니터 엘지전자 E2050",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "26",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "컴퓨팅서비스장비 지슨 REMON-10R/T",
+          "quantity": 8,
+          "kind": "other",
+          "unit": "EA",
+          "id": "27",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "컴퓨팅서비스장비 지슨 ORG-8",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "28",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "영상장비 엑스트론 FOXBOX 500TX SM",
+          "quantity": 4,
+          "kind": "other",
+          "unit": "EA",
+          "id": "29",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "영상장비 엑스트론 FOXBOX 500RX SM",
+          "quantity": 4,
+          "kind": "other",
+          "unit": "EA",
+          "id": "30",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "백업장비 시만텍 NBU 5220",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "31",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "백업장비 퀀텀 Dxi 8500",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "32",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "백업장비 ADIC Scalar i500",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "33",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "정보보호장비 시큐아이 MF2 6000",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "34",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 휴렛팩커드 LE1711",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "35",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "모니터 삼성전자 ME55C",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "36",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "영상장비 알티정보통신 DD-D102N",
+          "quantity": 6,
+          "kind": "other",
+          "unit": "EA",
+          "id": "37",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "영상장비 알티정보통신 GS-600",
+          "quantity": 8,
+          "kind": "other",
+          "unit": "EA",
+          "id": "38",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "전송장비 플루크 네트웍스 DTX-1200",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "39",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 휴렛팩커드 CP5225",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "40",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 엘지전자 LH55DD",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "41",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "모니터 삼성전자 LH55DD",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "42",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "모뎀 알티정보통신 DC-ADD",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "43",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모뎀 알티정보통신 DC-DA",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "44",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 엡손 WF-7521",
+          "quantity": 10,
+          "kind": "other",
+          "unit": "EA",
+          "id": "45",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 엡손 WF-3011",
+          "quantity": 4,
+          "kind": "other",
+          "unit": "EA",
+          "id": "46",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 교세라 FS-C5150DN",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "47",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 삼성전자 SL-M3320ND",
+          "quantity": 9,
+          "kind": "other",
+          "unit": "EA",
+          "id": "48",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "백업장비 새로텍 FHD-360U3",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "49",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "서버 휴렛팩커드 ELITEONE 800 G1",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "50",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "서버 휴렛팩커드 PROLIANT MP350P GEN8",
+          "quantity": 1,
+          "kind": "server",
+          "unit": "EA",
+          "id": "51",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "모니터 삼성전자 DM55E",
+          "quantity": 8,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "52",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "데스크탑 다나와 TSF-R26MCC-MA",
+          "quantity": 6,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "53",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "데스크탑 다나와 SAG-R26MCC- MA",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "54",
+          "normalUnit": 0,
+          "defectUnit": 7650,
+          "uncertainty": "사양 미확인"
+        },
+        {
+          "name": "정보보호장비 윈스 Sniper IPS NE-4000",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "55",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "서버 델 이엠씨 POWEREDGE R420",
+          "quantity": 2,
+          "kind": "server",
+          "unit": "EA",
+          "id": "56",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "저장장치 델 이엠씨 MD3600F",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "57",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "정보보호장비 한솔넥스지 vForce 1500",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "58",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "프린터 삼성전자 SL-C432",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "59",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "빔프로젝터 엡손 EB-750KG",
+          "quantity": 11,
+          "kind": "other",
+          "unit": "EA",
+          "id": "60",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "사진장비 한화테크원 SCP-2373",
+          "quantity": 9,
+          "kind": "other",
+          "unit": "EA",
+          "id": "61",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "영상장비 알티정보통신 VDM-48X",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "62",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "영상장비 카스피 CS-F300",
+          "quantity": 1,
+          "kind": "other",
+          "unit": "EA",
+          "id": "63",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "영상장비 카스피 PS-100M",
+          "quantity": 2,
+          "kind": "other",
+          "unit": "EA",
+          "id": "64",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "노트북 삼성전자 NT371B5L-X20/R",
+          "quantity": 6,
+          "kind": "laptop",
+          "unit": "EA",
+          "id": "65",
+          "normalUnit": 10000,
+          "defectUnit": 10000,
+          "uncertainty": ""
+        }
+      ]
     },
     "920970": {
       "title": "경주여자정보고등학교",
@@ -1803,8 +5228,80 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:03:24.210Z"
+      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "inventory": [
+        {
+          "name": "데스크톱컴퓨터, 레드스톤시스템, Elite-M2F-H1S2, Intel Core i3 8100(3.6GHz)",
+          "quantity": 1,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "1",
+          "normalUnit": 26000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 레드스톤시스템, VITO RMS-361S, Intel Core i3 6100(3.7GHz)",
+          "quantity": 24,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "2",
+          "normalUnit": 15300,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "데스크톱컴퓨터, 에이텍, A8TBTFNH, Intel Core i3 8100(3.6GHz)",
+          "quantity": 49,
+          "kind": "desktop",
+          "unit": "EA",
+          "id": "3",
+          "normalUnit": 26000,
+          "defectUnit": 7650,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, (OEM)에이텍, CN/AM24LCTS, 60.96cm",
+          "quantity": 37,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "4",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "액정모니터, 레드스톤시스템, RDS-240L, 61cm",
+          "quantity": 46,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "5",
+          "normalUnit": 15000,
+          "defectUnit": 0,
+          "uncertainty": ""
+        },
+        {
+          "name": "액정모니터, 레드스톤시스템, CN/RDS-240H, 60.5cm",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "6",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        },
+        {
+          "name": "액정모니터, 에이텍, AL230W, 58.4cm, 절전형모니터",
+          "quantity": 1,
+          "kind": "monitor",
+          "unit": "EA",
+          "id": "7",
+          "normalUnit": 0,
+          "defectUnit": 0,
+          "uncertainty": "인치·단가 미확인"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-25T08:03:24.210Z"
+  "updatedAt": "2026-12-25T08:10:10.592Z"
 }
