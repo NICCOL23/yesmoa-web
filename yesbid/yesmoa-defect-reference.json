@@ -1,0 +1,813 @@
+{
+  "source": "https://yesmoa.kr/",
+  "checkedAt": "2026-12-25T07:46:16.348Z",
+  "priceDate": "2026-08-25",
+  "refreshButtonChecked": true,
+  "liveMarketVerified": false,
+  "rows": [
+    {
+      "item": "PC 본체",
+      "unit": "EA",
+      "price": 7650,
+      "displayPrice": "7,650원"
+    },
+    {
+      "item": "BOARD 1칩",
+      "unit": "KG",
+      "price": 9000,
+      "displayPrice": "9,000원"
+    },
+    {
+      "item": "BOARD 0칩",
+      "unit": "KG",
+      "price": 5850,
+      "displayPrice": "5,850원"
+    },
+    {
+      "item": "AGP",
+      "unit": "KG",
+      "price": 9000,
+      "displayPrice": "9,000원"
+    },
+    {
+      "item": "AGP PCB",
+      "unit": "KG",
+      "price": 14400,
+      "displayPrice": "14,400원"
+    },
+    {
+      "item": "AD PCB",
+      "unit": "KG",
+      "price": 9000,
+      "displayPrice": "9,000원"
+    },
+    {
+      "item": "쫄대",
+      "unit": "KG",
+      "price": 16200,
+      "displayPrice": "16,200원"
+    },
+    {
+      "item": "PCB A",
+      "unit": "KG",
+      "price": 14400,
+      "displayPrice": "14,400원"
+    },
+    {
+      "item": "PCB B",
+      "unit": "KG",
+      "price": 9900,
+      "displayPrice": "9,900원"
+    },
+    {
+      "item": "PCB C",
+      "unit": "KG",
+      "price": 6300,
+      "displayPrice": "6,300원"
+    },
+    {
+      "item": "PCB D",
+      "unit": "KG",
+      "price": 3600,
+      "displayPrice": "3,600원"
+    },
+    {
+      "item": "PCB E 청",
+      "unit": "KG",
+      "price": 3150,
+      "displayPrice": "3,150원"
+    },
+    {
+      "item": "PCB F 잡",
+      "unit": "KG",
+      "price": 2250,
+      "displayPrice": "2,250원"
+    },
+    {
+      "item": "알PW + WIRE",
+      "unit": "KG",
+      "price": 3150,
+      "displayPrice": "3,150원"
+    },
+    {
+      "item": "WIRE 28~30% (아답터 X)",
+      "unit": "KG",
+      "price": 2970,
+      "displayPrice": "2,970원"
+    },
+    {
+      "item": "WIRE 중선 42%",
+      "unit": "KG",
+      "price": 4680,
+      "displayPrice": "4,680원"
+    },
+    {
+      "item": "HDD",
+      "unit": "KG",
+      "price": 4500,
+      "displayPrice": "4,500원"
+    },
+    {
+      "item": "HDD PCB",
+      "unit": "KG",
+      "price": 52200,
+      "displayPrice": "52,200원"
+    },
+    {
+      "item": "HDD 분쇄",
+      "unit": "KG",
+      "price": 2070,
+      "displayPrice": "2,070원"
+    },
+    {
+      "item": "POWER",
+      "unit": "KG",
+      "price": 1800,
+      "displayPrice": "1,800원"
+    },
+    {
+      "item": "CDROM (노트북CD X)",
+      "unit": "KG",
+      "price": 900,
+      "displayPrice": "900원"
+    },
+    {
+      "item": "CDROM PCB",
+      "unit": "KG",
+      "price": 14400,
+      "displayPrice": "14,400원"
+    },
+    {
+      "item": "휴대폰(국산)",
+      "unit": "KG",
+      "price": 21600,
+      "displayPrice": "21,600원"
+    },
+    {
+      "item": "ECU/TCU",
+      "unit": "KG",
+      "price": 3600,
+      "displayPrice": "3,600원"
+    },
+    {
+      "item": "허브 / 스위치",
+      "unit": "KG",
+      "price": 1350,
+      "displayPrice": "1,350원"
+    },
+    {
+      "item": "TV PCB",
+      "unit": "KG",
+      "price": 1350,
+      "displayPrice": "1,350원"
+    },
+    {
+      "item": "네비게이션/블랙박스",
+      "unit": "KG",
+      "price": 3600,
+      "displayPrice": "3,600원"
+    },
+    {
+      "item": "마그네트",
+      "unit": "KG",
+      "price": 3600,
+      "displayPrice": "3,600원"
+    },
+    {
+      "item": "차단기",
+      "unit": "KG",
+      "price": 2700,
+      "displayPrice": "2,700원"
+    },
+    {
+      "item": "아답터",
+      "unit": "KG",
+      "price": 1080,
+      "displayPrice": "1,080원"
+    },
+    {
+      "item": "프린터",
+      "unit": "KG",
+      "price": 90,
+      "displayPrice": "90원"
+    },
+    {
+      "item": "테블릿",
+      "unit": "KG",
+      "price": 2700,
+      "displayPrice": "2,700원"
+    },
+    {
+      "item": "PC 반본체",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "프린터 파손",
+      "unit": "KG",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "H 110/ B150/ B250 (DELL,LENOVO 불가)",
+      "unit": "EA",
+      "price": 8100,
+      "displayPrice": "8,100원"
+    },
+    {
+      "item": "H 310 / H410 (DELL,LENOVO 불가)",
+      "unit": "EA",
+      "price": 5400,
+      "displayPrice": "5,400원"
+    },
+    {
+      "item": "H 81 BOARD",
+      "unit": "EA",
+      "price": 2700,
+      "displayPrice": "2,700원"
+    },
+    {
+      "item": "AMD 320 / B450",
+      "unit": "EA",
+      "price": 4500,
+      "displayPrice": "4,500원"
+    },
+    {
+      "item": "NOTEBOOK P4 13\" ~ 15\"",
+      "unit": "EA",
+      "price": 9000,
+      "displayPrice": "9,000원"
+    },
+    {
+      "item": "NOTEBOOK P4 13\" 파손",
+      "unit": "EA",
+      "price": 7200,
+      "displayPrice": "7,200원"
+    },
+    {
+      "item": "NOTEBOOK P4 8\"~12\"",
+      "unit": "EA",
+      "price": 4500,
+      "displayPrice": "4,500원"
+    },
+    {
+      "item": "i5,i7급 4세대",
+      "unit": "EA",
+      "price": 11700,
+      "displayPrice": "11,700원"
+    },
+    {
+      "item": "i5,i7급 6세대",
+      "unit": "EA",
+      "price": 14400,
+      "displayPrice": "14,400원"
+    },
+    {
+      "item": "i5,i7급 6세대 파손",
+      "unit": "EA",
+      "price": 7200,
+      "displayPrice": "7,200원"
+    },
+    {
+      "item": "NOTEBOOK 파손",
+      "unit": "KG",
+      "price": 4050,
+      "displayPrice": "4,050원"
+    },
+    {
+      "item": "i3 6th ~ i5,i7 4th 파손",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "i3 6th 이상 양품",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "i5,i7 4th 이상 양품",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "i5,i7 6th 이상 양품",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "17\"",
+      "unit": "EA",
+      "price": 2700,
+      "displayPrice": "2,700원"
+    },
+    {
+      "item": "19\" / 19\"W / 27\"",
+      "unit": "EA",
+      "price": 3600,
+      "displayPrice": "3,600원"
+    },
+    {
+      "item": "22~24\"",
+      "unit": "EA",
+      "price": 9450,
+      "displayPrice": "9,450원"
+    },
+    {
+      "item": "32\"",
+      "unit": "EA",
+      "price": 8550,
+      "displayPrice": "8,550원"
+    },
+    {
+      "item": "파손",
+      "unit": "KG",
+      "price": 180,
+      "displayPrice": "180원"
+    },
+    {
+      "item": "쿨러",
+      "unit": "KG",
+      "price": 1080,
+      "displayPrice": "1,080원"
+    },
+    {
+      "item": "샤시 A",
+      "unit": "KG",
+      "price": 2700,
+      "displayPrice": "2,700원"
+    },
+    {
+      "item": "샤시 B",
+      "unit": "KG",
+      "price": 2070,
+      "displayPrice": "2,070원"
+    },
+    {
+      "item": "케스팅 A",
+      "unit": "KG",
+      "price": 2250,
+      "displayPrice": "2,250원"
+    },
+    {
+      "item": "케스팅 B",
+      "unit": "KG",
+      "price": 1620,
+      "displayPrice": "1,620원"
+    },
+    {
+      "item": "양은",
+      "unit": "KG",
+      "price": 1350,
+      "displayPrice": "1,350원"
+    },
+    {
+      "item": "알루미늄 압축캔 (NO 철캔)",
+      "unit": "KG",
+      "price": 1980,
+      "displayPrice": "1,980원"
+    },
+    {
+      "item": "알루미늄 칩",
+      "unit": "KG",
+      "price": 1620,
+      "displayPrice": "1,620원"
+    },
+    {
+      "item": "MEMORY (외산 10%포함)",
+      "unit": "KG",
+      "price": 130500,
+      "displayPrice": "130,500원"
+    },
+    {
+      "item": "MEMORY (외산 )",
+      "unit": "KG",
+      "price": 45000,
+      "displayPrice": "45,000원"
+    },
+    {
+      "item": "CPU 478 / 775",
+      "unit": "KG",
+      "price": 31500,
+      "displayPrice": "31,500원"
+    },
+    {
+      "item": "GTX 430/440/650/950",
+      "unit": "EA",
+      "price": 5400,
+      "displayPrice": "5,400원"
+    },
+    {
+      "item": "GTX 530/630",
+      "unit": "EA",
+      "price": 4500,
+      "displayPrice": "4,500원"
+    },
+    {
+      "item": "GTX 640/670/680",
+      "unit": "EA",
+      "price": 3600,
+      "displayPrice": "3,600원"
+    },
+    {
+      "item": "GTX 710/720",
+      "unit": "EA",
+      "price": 8100,
+      "displayPrice": "8,100원"
+    },
+    {
+      "item": "GTX 740",
+      "unit": "EA",
+      "price": 7200,
+      "displayPrice": "7,200원"
+    },
+    {
+      "item": "GTX 730/750",
+      "unit": "EA",
+      "price": 8100,
+      "displayPrice": "8,100원"
+    },
+    {
+      "item": "GTX 750 TI",
+      "unit": "EA",
+      "price": 17100,
+      "displayPrice": "17,100원"
+    },
+    {
+      "item": "GTX 760/770/780/560",
+      "unit": "EA",
+      "price": 2700,
+      "displayPrice": "2,700원"
+    },
+    {
+      "item": "GTX 950",
+      "unit": "EA",
+      "price": 6300,
+      "displayPrice": "6,300원"
+    },
+    {
+      "item": "GTX 960",
+      "unit": "EA",
+      "price": 10800,
+      "displayPrice": "10,800원"
+    },
+    {
+      "item": "GTX 970/980/980TI",
+      "unit": "EA",
+      "price": 5400,
+      "displayPrice": "5,400원"
+    },
+    {
+      "item": "GTX 1030/1050",
+      "unit": "EA",
+      "price": 17100,
+      "displayPrice": "17,100원"
+    },
+    {
+      "item": "GTX 1050 TI",
+      "unit": "EA",
+      "price": 31500,
+      "displayPrice": "31,500원"
+    },
+    {
+      "item": "GTX 1060",
+      "unit": "EA",
+      "price": 17100,
+      "displayPrice": "17,100원"
+    },
+    {
+      "item": "GTX 1070 / 1070 TI",
+      "unit": "EA",
+      "price": 17100,
+      "displayPrice": "17,100원"
+    },
+    {
+      "item": "GTX 1080 / 1080 TI",
+      "unit": "EA",
+      "price": 22500,
+      "displayPrice": "22,500원"
+    },
+    {
+      "item": "GTX 1650",
+      "unit": "EA",
+      "price": 40500,
+      "displayPrice": "40,500원"
+    },
+    {
+      "item": "GTX 1660 S, TI",
+      "unit": "EA",
+      "price": 40500,
+      "displayPrice": "40,500원"
+    },
+    {
+      "item": "RTX 460/550",
+      "unit": "EA",
+      "price": 12600,
+      "displayPrice": "12,600원"
+    },
+    {
+      "item": "RTX 470/480/570/580/ 8G",
+      "unit": "EA",
+      "price": 20700,
+      "displayPrice": "20,700원"
+    },
+    {
+      "item": "RTX 2050",
+      "unit": "EA",
+      "price": 22500,
+      "displayPrice": "22,500원"
+    },
+    {
+      "item": "RTX 2060",
+      "unit": "EA",
+      "price": 42300,
+      "displayPrice": "42,300원"
+    },
+    {
+      "item": "RTX 2070/2070S",
+      "unit": "EA",
+      "price": 42300,
+      "displayPrice": "42,300원"
+    },
+    {
+      "item": "RTX 2080/2080TI",
+      "unit": "EA",
+      "price": 44100,
+      "displayPrice": "44,100원"
+    },
+    {
+      "item": "RTX 3050",
+      "unit": "EA",
+      "price": 43200,
+      "displayPrice": "43,200원"
+    },
+    {
+      "item": "RTX 3060/3060TI",
+      "unit": "EA",
+      "price": 63000,
+      "displayPrice": "63,000원"
+    },
+    {
+      "item": "RTX 3070 TI",
+      "unit": "EA",
+      "price": 90000,
+      "displayPrice": "90,000원"
+    },
+    {
+      "item": "RTX 3080",
+      "unit": "EA",
+      "price": 99000,
+      "displayPrice": "99,000원"
+    },
+    {
+      "item": "P106 (100)",
+      "unit": "EA",
+      "price": 7200,
+      "displayPrice": "7,200원"
+    },
+    {
+      "item": "P106 (090)",
+      "unit": "EA",
+      "price": 1800,
+      "displayPrice": "1,800원"
+    },
+    {
+      "item": "GT510/520",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GT610/620",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GT640",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GT670/680",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GT730",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GTX430/440/960",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GTX530/630/650/660",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GTX640/660/680",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GTX705/710/720",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GTX750",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GTX750Ti",
+      "unit": "EA",
+      "price": 17100,
+      "displayPrice": "17,100원"
+    },
+    {
+      "item": "GTX560/760",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "GTX770/780",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "SSD/M2 32G",
+      "unit": "EA",
+      "price": 1350,
+      "displayPrice": "1,350원"
+    },
+    {
+      "item": "SSD/M2 64G",
+      "unit": "EA",
+      "price": 1350,
+      "displayPrice": "1,350원"
+    },
+    {
+      "item": "SSD/M2 128G",
+      "unit": "EA",
+      "price": 3150,
+      "displayPrice": "3,150원"
+    },
+    {
+      "item": "SSD/M2 256G",
+      "unit": "EA",
+      "price": 6300,
+      "displayPrice": "6,300원"
+    },
+    {
+      "item": "SSD/M2 512G",
+      "unit": "EA",
+      "price": 12600,
+      "displayPrice": "12,600원"
+    },
+    {
+      "item": "SSD/M2 1T",
+      "unit": "EA",
+      "price": 25200,
+      "displayPrice": "25,200원"
+    },
+    {
+      "item": "SSD/M2 2T",
+      "unit": "EA",
+      "price": 50400,
+      "displayPrice": "50,400원"
+    },
+    {
+      "item": "불량 SSD / M.2 8G·16G",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "불량 SSD / M.2 4TB",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "저용량 SSD 60G/64G/80G",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "SATA SSD 외산 120/128G",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "SATA SSD 삼성 120/128G",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "SATA SSD 외산 240/256G",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "SATA SSD 삼성 250/256G",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "SATA SSD 외산 480/512G",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "SATA SSD 삼성 500/512G",
+      "unit": "EA",
+      "price": null,
+      "displayPrice": "상담 견적"
+    },
+    {
+      "item": "A동 (꽈배기)",
+      "unit": "KG",
+      "price": 14220,
+      "displayPrice": "14,220원"
+    },
+    {
+      "item": "상동",
+      "unit": "KG",
+      "price": 13320,
+      "displayPrice": "13,320원"
+    },
+    {
+      "item": "파동",
+      "unit": "KG",
+      "price": 11970,
+      "displayPrice": "11,970원"
+    },
+    {
+      "item": "신주",
+      "unit": "KG",
+      "price": 6300,
+      "displayPrice": "6,300원"
+    },
+    {
+      "item": "에어컨 라지에타",
+      "unit": "KG",
+      "price": 6300,
+      "displayPrice": "6,300원"
+    },
+    {
+      "item": "라지에타 쿨러 (NO FAN)",
+      "unit": "KG",
+      "price": 1800,
+      "displayPrice": "1,800원"
+    },
+    {
+      "item": "동 쿨러",
+      "unit": "KG",
+      "price": 1530,
+      "displayPrice": "1,530원"
+    },
+    {
+      "item": "라지에타 쿨러 (NO FAN)",
+      "unit": "KG",
+      "price": 1800,
+      "displayPrice": "1,800원"
+    },
+    {
+      "item": "동 쿨러",
+      "unit": "KG",
+      "price": 1530,
+      "displayPrice": "1,530원"
+    },
+    {
+      "item": "쿨러",
+      "unit": "KG",
+      "price": 1080,
+      "displayPrice": "1,080원"
+    }
+  ]
+}
