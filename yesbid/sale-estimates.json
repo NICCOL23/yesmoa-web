@@ -1281,7 +1281,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:54:15.741Z",
       "inventory": [
         {
           "name": "네트워크라우터 43222609-22896546",
@@ -1473,7 +1473,7 @@
         "startAt": "2026-12-28 10:00",
         "deadline": "2026-12-30 17:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920252&pbctNo=10133259",
-        "verifiedAt": "2026-12-25T08:43:39.742Z"
+        "verifiedAt": "2026-12-25T08:54:15.741Z"
       }
     },
     "920324": {
@@ -2773,7 +2773,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:54:15.741Z",
       "inventory": [
         {
           "name": "스토리지 장치 (구성·수량 미확인)",
@@ -2795,7 +2795,7 @@
         "startAt": "2026-12-22 10:00",
         "deadline": "2026-12-28 23:59",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920381&pbctNo=10133509",
-        "verifiedAt": "2026-12-25T08:43:41.121Z"
+        "verifiedAt": "2026-12-25T08:54:15.741Z"
       }
     },
     "920501": {
@@ -2888,7 +2888,7 @@
         ],
         "updatedAt": "2026-12-25T08:51:43.814Z"
       },
-      "updatedAt": "2026-12-25T08:51:43.814Z",
+      "updatedAt": "2026-12-25T08:54:15.741Z",
       "inventory": [
         {
           "name": "모니터 DHS-500 (인치 미확인)",
@@ -3056,7 +3056,7 @@
         "startAt": "2026-12-22 16:00",
         "deadline": "2026-12-28 18:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920501&pbctNo=10133752",
-        "verifiedAt": "2026-12-25T08:43:37.516Z"
+        "verifiedAt": "2026-12-25T08:54:15.741Z"
       }
     },
     "920513": {
@@ -4985,7 +4985,7 @@
         ],
         "updatedAt": "2026-12-25T08:48:31.863Z"
       },
-      "updatedAt": "2026-12-25T08:48:31.863Z",
+      "updatedAt": "2026-12-25T08:54:15.741Z",
       "inventory": [
         {
           "name": "데스크톱 TS-M6200H i5-6600",
@@ -5130,7 +5130,7 @@
         "startAt": "2026-12-23 15:00",
         "deadline": "2026-12-29 18:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920582&pbctNo=10133979",
-        "verifiedAt": "2026-12-25T08:43:24.891Z"
+        "verifiedAt": "2026-12-25T08:54:15.741Z"
       }
     },
     "920622": {
@@ -6816,7 +6816,7 @@
         ],
         "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:51:43.815Z",
+      "updatedAt": "2026-12-25T08:54:15.741Z",
       "inventory": [
         {
           "name": "보급형 3D프린터",
@@ -7449,7 +7449,7 @@
         "startAt": "2026-12-24 11:00",
         "deadline": "2026-12-30 17:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920711&pbctNo=10134230",
-        "verifiedAt": "2026-12-25T08:43:11.958Z"
+        "verifiedAt": "2026-12-25T08:54:15.741Z"
       }
     },
     "920771": {
@@ -7722,7 +7722,7 @@
         ],
         "updatedAt": "2026-12-25T08:51:43.815Z"
       },
-      "updatedAt": "2026-12-25T08:51:43.815Z",
+      "updatedAt": "2026-12-25T08:54:15.741Z",
       "inventory": [
         {
           "name": "FOG MACHINE ANTARI",
@@ -7997,7 +7997,7 @@
         "startAt": "2026-12-24 10:00",
         "deadline": "2026-12-29 10:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920804&pbctNo=10134386",
-        "verifiedAt": "2026-12-25T08:43:26.706Z"
+        "verifiedAt": "2026-12-25T08:54:15.741Z"
       }
     },
     "920837": {
@@ -8580,7 +8580,7 @@
         ],
         "updatedAt": "2026-12-25T08:49:13.687Z"
       },
-      "updatedAt": "2026-12-25T08:49:13.687Z",
+      "updatedAt": "2026-12-25T08:54:15.741Z",
       "inventory": [
         {
           "name": "노트북 (모델 미확인)",
@@ -8662,7 +8662,7 @@
         "startAt": "2026-12-24 13:00",
         "deadline": "2027-01-08 18:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920899&pbctNo=10134578",
-        "verifiedAt": "2026-12-25T08:43:13.800Z"
+        "verifiedAt": "2026-12-25T08:54:15.741Z"
       }
     },
     "920905": {
@@ -8693,7 +8693,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:44:30.314Z",
+      "updatedAt": "2026-12-25T08:54:15.741Z",
       "inventory": [
         {
           "name": "폐처리 회로카드 PCB (등급 미확인)",
@@ -8715,7 +8715,7 @@
         "startAt": "2026-12-24 15:00",
         "deadline": "2026-12-30 16:00",
         "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920905&pbctNo=10134602",
-        "verifiedAt": "2026-12-25T08:43:23.117Z"
+        "verifiedAt": "2026-12-25T08:54:15.741Z"
       }
     },
     "920921": {
@@ -10228,5 +10228,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-25T08:51:43.815Z"
+  "updatedAt": "2026-12-25T08:54:15.741Z"
 }
