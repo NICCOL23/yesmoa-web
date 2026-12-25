@@ -1,193 +1,55 @@
 {
-  "checkedAt": "2026-12-25T03:18:47.514Z",
+  "checkedAt": "2026-12-25T10:58:17.135Z",
   "trigger": "schedule",
   "checks": [
     {
       "type": "sale-popup",
-      "width": 1280,
-      "pageCounts": [
-        10,
-        10,
-        8
-      ],
-      "duplicates": 0,
-      "refreshPagePreserved": true
-    },
-    {
-      "type": "live",
-      "width": 1280,
-      "purchaseCount": 74,
-      "closingCount": 10,
-      "defaultSale": true,
-      "resetSale": true,
-      "arrows": true,
-      "resultsPosition": true,
-      "filtersPreserved": true,
-      "pagePreserved": true,
-      "layout": [
-        {
-          "height": 65,
-          "top": 347.359375
-        },
-        {
-          "height": 65,
-          "top": 347.359375
-        },
-        {
-          "height": 65,
-          "top": 347.359375
-        },
-        {
-          "height": 65,
-          "top": 347.359375
-        },
-        {
-          "height": 65,
-          "top": 347.359375
-        },
-        {
-          "height": 65,
-          "top": 420.359375
-        },
-        {
-          "height": 65,
-          "top": 420.359375
-        },
-        {
-          "height": 65,
-          "top": 420.359375
-        },
-        {
-          "height": 65,
-          "top": 420.359375
-        },
-        {
-          "height": 65,
-          "top": 420.359375
-        }
-      ]
-    },
-    {
-      "type": "sale-popup",
       "width": 390,
       "pageCounts": [
         10,
         10,
-        8
+        7
       ],
       "duplicates": 0,
       "refreshPagePreserved": true
-    },
-    {
-      "type": "live",
-      "width": 390,
-      "purchaseCount": 74,
-      "closingCount": 10,
-      "defaultSale": true,
-      "resetSale": true,
-      "arrows": true,
-      "resultsPosition": true,
-      "filtersPreserved": true,
-      "pagePreserved": true,
-      "layout": [
-        {
-          "height": 63,
-          "top": 156.171875
-        },
-        {
-          "height": 63,
-          "top": 156.171875
-        },
-        {
-          "height": 63,
-          "top": 227.171875
-        },
-        {
-          "height": 63,
-          "top": 227.171875
-        },
-        {
-          "height": 63,
-          "top": 298.171875
-        },
-        {
-          "height": 63,
-          "top": 298.171875
-        },
-        {
-          "height": 63,
-          "top": 369.171875
-        },
-        {
-          "height": 63,
-          "top": 369.171875
-        },
-        {
-          "height": 63,
-          "top": 440.171875
-        },
-        {
-          "height": 63,
-          "top": 440.171875
-        }
-      ]
-    },
-    {
-      "type": "offline-expiry",
-      "width": 1280,
-      "initialFetchFailed": true,
-      "expiredRemoved": true,
-      "validKept": true,
-      "checkedAtUnchanged": true
-    },
-    {
-      "type": "offline-expiry",
-      "width": 390,
-      "initialFetchFailed": true,
-      "expiredRemoved": true,
-      "validKept": true,
-      "checkedAtUnchanged": true
     }
   ],
   "errors": [
+    "collection: HTTP 503 /NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/purchase-status.json",
     "location: blocked",
-    "website: isolated 1280: page.waitForFunction: Timeout 75000ms exceeded.; isolated 390: page.waitForFunction: Timeout 75000ms exceeded."
+    "website: live 1280: page.waitForFunction: Timeout 45000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
   ],
   "collectionRun": {
-    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51713930805",
+    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51770135631",
     "status": "completed",
     "conclusion": "success",
-    "createdAt": "2026-12-25T03:03:20Z"
+    "createdAt": "2026-12-25T10:24:57Z"
   },
-  "feedCheckedAt": "2026-12-25 12:04",
+  "feedCheckedAt": "2026-12-25 19:25",
   "sections": {
     "schedule": {
       "status": "completed",
-      "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51713930805",
+      "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51770135631",
       "conclusion": "success",
-      "createdAt": "2026-12-25T03:03:20Z"
+      "createdAt": "2026-12-25T10:24:57Z"
     },
     "collection": {
-      "status": "completed",
-      "checkedAt": "2026-12-25 12:04",
-      "lastSuccessAt": "2026-12-25 12:04",
-      "feedCheckedAt": "2026-12-25 12:04",
-      "count": 74,
-      "unverifiedCount": 0
+      "status": "failed",
+      "error": "HTTP 503 /NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/purchase-status.json"
     },
     "location": {
       "status": "blocked",
-      "checkedAt": "2026-12-25 12:04",
+      "checkedAt": "2026-12-25 19:25",
       "lastSuccessAt": null,
       "lookups": 1,
       "unavailable": true,
       "errorCode": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
       "verified": 0,
-      "total": 74
+      "total": 75
     },
     "website": {
       "status": "failed",
-      "error": "isolated 1280: page.waitForFunction: Timeout 75000ms exceeded.; isolated 390: page.waitForFunction: Timeout 75000ms exceeded."
+      "error": "live 1280: page.waitForFunction: Timeout 45000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
     }
   },
   "status": "partial"
