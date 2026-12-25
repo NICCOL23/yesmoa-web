@@ -174,18 +174,6 @@
           "cancelled": false
         },
         {
-          "id": "202612-47068-00",
-          "region": "",
-          "publishedAt": "2026-12-23",
-          "organization": "공군종합보급창",
-          "title": "'26년 폐처리 회로카드 조립체(PCB) 매각",
-          "items": "폐처리 회로카드 조립체(PCB)",
-          "deadline": "2026-12-30 16:00",
-          "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920676&pbctNo=10134172",
-          "disposition": "sale",
-          "cancelled": false
-        },
-        {
           "id": "202612-47075-00",
           "region": "대전",
           "locationAddress": "대전광역시 서구 관저동 1152 대전선암초등학교 행정실",
