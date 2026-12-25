@@ -139,7 +139,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.489Z",
       "inventory": [
         {
           "name": "노트북 S850-ND500 등",
@@ -159,7 +159,16 @@
           "id": "2",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2011~2021년 취득 (혼합 물품)",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "모니터 LC743EX-EFG/KR 등 (인치 미확인)",
@@ -303,7 +312,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "광력계 AJW-SWP-01",
@@ -363,7 +372,16 @@
           "id": "6",
           "normalUnit": 38000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i7-6700",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "24인치 모니터 L248WHM",
@@ -492,7 +510,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "데스크톱 DT153-G451-DU01 i5-4590",
@@ -502,7 +520,16 @@
           "id": "1",
           "normalUnit": 19000,
           "defectUnit": 0,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-4590",
+            "board": "B85 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 G-TD200-AR21 i5-4570",
@@ -512,7 +539,16 @@
           "id": "2",
           "normalUnit": 18000,
           "defectUnit": 0,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-4570",
+            "board": "B85 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DT166-G651-PU02 i5-6500",
@@ -522,7 +558,16 @@
           "id": "3",
           "normalUnit": 22000,
           "defectUnit": 0,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DT170-G831-PU02 i3-8100",
@@ -532,7 +577,16 @@
           "id": "4",
           "normalUnit": 26000,
           "defectUnit": 0,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i3-8100",
+            "board": "B360 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DT170-G951-0BP i5-9500",
@@ -542,7 +596,16 @@
           "id": "5",
           "normalUnit": 62000,
           "defectUnit": 0,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-9500",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DT231-958200 i5-9500",
@@ -552,7 +615,16 @@
           "id": "6",
           "normalUnit": 62000,
           "defectUnit": 0,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-9500",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "레이저프린터 ML-2951D",
@@ -687,7 +759,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "데스크톱 DT166-G631-OU01 i3-6100",
@@ -697,7 +769,16 @@
           "id": "1",
           "normalUnit": 15300,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i3-6100",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 TAGAN EM60PF5 i5-6500",
@@ -707,7 +788,16 @@
           "id": "2",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "24인치 모니터 LS24F352FHKXKR",
@@ -1006,7 +1096,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "데스크톱 삼보 i5 (세부 CPU 미확인)",
@@ -1016,7 +1106,16 @@
           "id": "1",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2020년 취득",
+            "cpu": "Core i5 8~10세대 후보 (연도 기반·구형 재고 가능)",
+            "board": "300/400 계열 후보·미확정",
+            "memory": "원문 메모리 제거·예상 금액 제외",
+            "basis": "취득연도만 이용한 낮은 신뢰도 후보",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 삼보 i3 (세부 CPU 미확인)",
@@ -1026,7 +1125,16 @@
           "id": "2",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2017~2018년 취득",
+            "cpu": "Core i3 6~8세대 후보 (연도 기반·구형 재고 가능)",
+            "board": "100/200/300 계열 후보·미확정",
+            "memory": "원문 메모리 제거·예상 금액 제외",
+            "basis": "취득연도만 이용한 낮은 신뢰도 후보",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "노트북 삼성 i5 (세부 사양 미확인)",
@@ -1195,7 +1303,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "액정모니터, 대우루컴즈, (CN)L244WM, 59.94cm",
@@ -1215,7 +1323,16 @@
           "id": "2",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 레드스톤시스템, VITO RSS-565SPE, Intel Core i5 6500(3.2GHz)",
@@ -1225,7 +1342,16 @@
           "id": "3",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "액정모니터, (주문자상표부착)삼보컴퓨터, (CN)6220VP, 60.4cm",
@@ -1285,7 +1411,16 @@
           "id": "9",
           "normalUnit": 112000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2021년 취득",
+            "cpu": "원문 i5-10500",
+            "board": "B460 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DG371-G951-0BR, Intel Core i5 9500(3.0GHz)",
@@ -1295,7 +1430,16 @@
           "id": "10",
           "normalUnit": 62000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2020년 취득",
+            "cpu": "원문 i5-9500",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 레드스톤시스템, VITO RSS-567SPE, Intel Core i5 6500(3.2GHz)",
@@ -1305,7 +1449,16 @@
           "id": "11",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2019년 취득",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "레이저프린터, Fujixerox, (VN)DocuPrint CP555 d, A4/컬러52/흑백52ppm",
@@ -1345,7 +1498,16 @@
           "id": "15",
           "normalUnit": 18000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-4570",
+            "board": "B85 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "디지털이미지프린터, Canon, (TH)PRO-100, 4800×2400dpi",
@@ -1405,7 +1567,16 @@
           "id": "21",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2019년 취득",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "레이저프린터, 캐논코리아비즈니스솔루션, (CN)LBP-5970KC, A3, 흑백32/컬러30ppm",
@@ -1645,7 +1816,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 에이텍, A6TBCCH, Intel Core i5 6500(3.2GHz)",
@@ -1655,7 +1826,16 @@
           "id": "1",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2017년 취득",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼성전자, CN/DB405T3A-A08G, Intel Core i7 4770(3.4GHz)",
@@ -1665,7 +1845,16 @@
           "id": "2",
           "normalUnit": 39000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2014년 취득",
+            "cpu": "원문 i7-4770",
+            "board": "B85 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G871-PD03, Intel Core i7 8700(3.2GHz)",
@@ -1675,7 +1864,16 @@
           "id": "3",
           "normalUnit": 82000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2019년 취득",
+            "cpu": "원문 i7-8700",
+            "board": "B360 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "액정모니터, 다나와컴퓨터, SDM-24LEDJH, 60.8cm",
@@ -1785,7 +1983,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "모니터 DHS-500 (인치 미확인)",
@@ -1815,7 +2013,16 @@
           "id": "3",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DM-Z59/N331G (CPU 미확인)",
@@ -1825,7 +2032,16 @@
           "id": "4",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "냉방기 AS-521",
@@ -2055,7 +2271,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 대우루컴즈, 솔로탑G-2SG, Intel Core i5 4570(3.2GHz)",
@@ -2065,7 +2281,16 @@
           "id": "1",
           "normalUnit": 18000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-4570",
+            "board": "B85 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 주연테크, JY-AX459K5GSSD, Intel Core i5 4590(3.3GHz)",
@@ -2075,7 +2300,16 @@
           "id": "2",
           "normalUnit": 19000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-4590",
+            "board": "B85 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 주연테크, SSD-A5-WIN7PRO, Intel Core i5 4590(3.3GHz)",
@@ -2085,7 +2319,16 @@
           "id": "3",
           "normalUnit": 19000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-4590",
+            "board": "B85 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DT166-G631-PU02, Intel Core i3 6100(3.7GHz)",
@@ -2095,7 +2338,16 @@
           "id": "4",
           "normalUnit": 15300,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i3-6100",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DT166-G651-OU01, Intel Core i5 6500(3.2GHz)",
@@ -2105,7 +2357,16 @@
           "id": "5",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DT166-G651-PU05, Intel Core i5 6500(3.2GHz)",
@@ -2115,7 +2376,16 @@
           "id": "6",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G851-OU01, Intel Core i5 8500(3.0GHz)",
@@ -2125,7 +2395,16 @@
           "id": "7",
           "normalUnit": 49000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-8500",
+            "board": "B360 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G951-0BQ, Intel Core i5 9500(3.0GHz)",
@@ -2135,7 +2414,16 @@
           "id": "8",
           "normalUnit": 62000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-9500",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G971-5BG, Intel Core i7 9700(3.0GHz)",
@@ -2145,7 +2433,16 @@
           "id": "9",
           "normalUnit": 97000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i7-9700",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 삼보컴퓨터, DT170-G951-0BQS, Intel Core i5 9500(3.0GHz)",
@@ -2155,7 +2452,16 @@
           "id": "10",
           "normalUnit": 62000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-9500",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "개인용컴퓨터, 삼성전자, DB-V40/H304, Pentium4(3.0GHz), 모니터제외",
@@ -2165,7 +2471,16 @@
           "id": "11",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 Pentium 4 3.0GHz·세부 모델 미확인",
+            "board": "소켓·칩셋 미확인",
+            "memory": "DDR/DDR2 등 후보·보드 확인 필요",
+            "basis": "원문 CPU 제품군",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "액정모니터, 삼보컴퓨터, CN/TGL 191G, 48.3cm(19형)",
@@ -2309,7 +2624,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "노트북 컴퓨터 (사진 목록 1)",
@@ -2809,7 +3124,16 @@
           "id": "50",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 컴퓨터 (사진 목록 51)",
@@ -2819,7 +3143,16 @@
           "id": "51",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "LCD패널 또는 모니터 (사진 목록 52)",
@@ -2939,7 +3272,16 @@
           "id": "63",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 TS-M5200H i5-6500",
@@ -2949,7 +3291,16 @@
           "id": "64",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "노트북 NT300E5L-K52G i5-6200U",
@@ -2969,7 +3320,16 @@
           "id": "66",
           "normalUnit": 31000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i3-9100",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "19인치 모니터 LC1940R-ABG/KR",
@@ -3081,7 +3441,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "데스크톱 TS-M6200H i5-6600",
@@ -3091,7 +3451,16 @@
           "id": "1",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6600",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 TE-M7-2008 i7-9700",
@@ -3101,7 +3470,16 @@
           "id": "2",
           "normalUnit": 97000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i7-9700",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DG371-G971-0BQN i7-9700",
@@ -3111,7 +3489,16 @@
           "id": "3",
           "normalUnit": 97000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i7-9700",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "노트북 NT370E5L-K24G i5-6300HQ",
@@ -3180,7 +3567,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "데스크톱 HKDA-NP5WERT",
@@ -3190,7 +3577,16 @@
           "id": "1",
           "normalUnit": 0,
           "defectUnit": 0,
-          "uncertainty": "수량 미확인"
+          "uncertainty": "수량 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "모니터 HK24S (인치 미확인)",
@@ -3359,7 +3755,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "데스크톱 BRD-CA2600F i5-8500",
@@ -3369,7 +3765,16 @@
           "id": "1",
           "normalUnit": 49000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-8500",
+            "board": "B360 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 BRD-B5100 i5-8500",
@@ -3379,7 +3784,16 @@
           "id": "2",
           "normalUnit": 49000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-8500",
+            "board": "B360 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 솔로탑G-SE2 i3-3220",
@@ -3389,7 +3803,16 @@
           "id": "3",
           "normalUnit": 7300,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i3-3220",
+            "board": "B75 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 AR5R10D i5-4700 (원문 표기)",
@@ -3399,7 +3822,16 @@
           "id": "4",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "실물화상기 Magic VT-500PoE",
@@ -3419,7 +3851,16 @@
           "id": "6",
           "normalUnit": 62000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-9500",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "프린터 P416dn",
@@ -3489,7 +3930,16 @@
           "id": "13",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "24인치 모니터 24MB35PH",
@@ -3539,7 +3989,16 @@
           "id": "18",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "18.5인치 모니터 SMO185",
@@ -3589,7 +4048,16 @@
           "id": "23",
           "normalUnit": 11000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-3470",
+            "board": "B75 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DM500T9Z-AD7A i7-9700",
@@ -3599,7 +4067,16 @@
           "id": "24",
           "normalUnit": 97000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i7-9700",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "17인치 모니터 GH17PS",
@@ -3831,7 +4308,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.491Z",
       "inventory": [
         {
           "name": "데스크톱 솔로탑G-5MF8 i5-8500",
@@ -3841,7 +4318,16 @@
           "id": "1",
           "normalUnit": 49000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-8500",
+            "board": "B360 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 솔로탑G-5MF8 i5-8500 (파워 분리)",
@@ -3852,7 +4338,16 @@
           "id": "2",
           "normalUnit": 44000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-8500",
+            "board": "B360 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 솔로탑G-3FF9 i5-6500",
@@ -3862,7 +4357,16 @@
           "id": "3",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 솔로탑G-3FE8 i5-6500",
@@ -3872,7 +4376,16 @@
           "id": "4",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DT231-958200 i5-9500",
@@ -3882,7 +4395,16 @@
           "id": "5",
           "normalUnit": 62000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-9500",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DT231-958200 i5-9500 (파워 분리)",
@@ -3893,7 +4415,16 @@
           "id": "6",
           "normalUnit": 57000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-9500",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 DS231-976200 i7-9700",
@@ -3903,7 +4434,16 @@
           "id": "7",
           "normalUnit": 97000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i7-9700",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱 JY-NA97F1T25SD i7-9700",
@@ -3913,7 +4453,16 @@
           "id": "8",
           "normalUnit": 97000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i7-9700",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "레이저프린터 SL-M3820DW",
@@ -4015,7 +4564,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.492Z",
       "inventory": [
         {
           "name": "보급형 3D프린터",
@@ -4035,7 +4584,16 @@
           "id": "2",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "컬러복합기",
@@ -4065,7 +4623,16 @@
           "id": "5",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터 LG, Z70EV",
@@ -4075,7 +4642,20 @@
           "id": "6",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "6~7세대 Core 후보 (i3/i5/i7 옵션·세부 CPU 미확인)",
+            "board": "H110 계열 OEM 후보",
+            "memory": "DDR4 후보·용량/잔존 미확인",
+            "basis": "2018년 취득 + Z70EV 제품군 옵션 비교",
+            "sources": [
+              "https://prod.danawa.com/info/?pcode=6308037",
+              "https://www.bpshop.co.kr/41/?idx=193",
+              "https://price.enuri.com/catalog/132215084"
+            ],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "3D 프린터 신도리코,DP202",
@@ -4095,7 +4675,16 @@
           "id": "8",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터 A7TFDKG, Intel Core ",
@@ -4105,7 +4694,16 @@
           "id": "9",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "레이저프린터 CN/SL-C1810W, A4",
@@ -4135,7 +4733,16 @@
           "id": "12",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "복사기",
@@ -4425,7 +5032,16 @@
           "id": "41",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터 삼성, i5-7500(3.4G)",
@@ -4435,7 +5051,16 @@
           "id": "42",
           "normalUnit": 26000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "원문 i5-7500",
+            "board": "B250 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터 i9-9 9900K, RTX2080T",
@@ -4445,7 +5070,16 @@
           "id": "43",
           "normalUnit": 150000,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2019년 취득",
+            "cpu": "원문 i9-9900K (표기 정규화)",
+            "board": "Z390 계열 (호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "실감미디어 범용장비(HMD기기) ATHEER AIR GLASSES",
@@ -4622,7 +5256,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.492Z",
       "inventory": [
         {
           "name": "FOG MACHINE ANTARI",
@@ -4822,7 +5456,16 @@
           "id": "20",
           "normalUnit": 0,
           "defectUnit": 0,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "미확인",
+            "board": "미확인",
+            "memory": "규격·용량 미확인",
+            "basis": "모델·연식 근거 부족",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "TV 42인치",
@@ -4927,7 +5570,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.492Z",
       "inventory": [
         {
           "name": "혈액냉장고 BBR-500",
@@ -5057,7 +5700,16 @@
           "id": "13",
           "normalUnit": 22000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-6500",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "컴퓨터 G5420 (G3FF8)",
@@ -5067,7 +5719,16 @@
           "id": "14",
           "normalUnit": 17500,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 Pentium G5420",
+            "board": "B365 계열 (호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         }
       ]
     },
@@ -5144,7 +5805,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.492Z",
       "inventory": [
         {
           "name": "데스크톱 i5-9500 TMI-958500",
@@ -5154,7 +5815,16 @@
           "id": "1",
           "normalUnit": 62000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "취득·제조연도 미확인",
+            "cpu": "원문 i5-9500",
+            "board": "B365 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "27인치 모니터 T1M-A270P",
@@ -5369,7 +6039,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.492Z",
       "inventory": [
         {
           "name": "라우터 시스코 CISCO 7609",
@@ -5589,7 +6259,18 @@
           "id": "22",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2013년 도입",
+            "cpu": "2세대 Core i5/i7·2~3세대 i3 또는 Pentium/Celeron 후보 (세부 CPU 미확인)",
+            "board": "H61 계열 OEM 후보",
+            "memory": "DDR3 후보·용량/잔존 미확인",
+            "basis": "2013년 도입 + 제조사 3330MT 부품표",
+            "sources": [
+              "https://h10032.www1.hp.com/ctg/Manual/c03565509.pdf"
+            ],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "노트북 휴렛팩커드 ELITEBOOK 2570P",
@@ -5619,7 +6300,19 @@
           "id": "25",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2013년 도입",
+            "cpu": "2~3세대 Core 또는 Pentium/Celeron 후보 (세부 CPU 미확인)",
+            "board": "Q75 계열 OEM 후보",
+            "memory": "DDR3 후보·용량/잔존 미확인",
+            "basis": "2013년 도입 + HP 6300 제품군 자료",
+            "sources": [
+              "https://www.winpy.cl/files/fw4439_p_cpq_pro_6300_datasheet_current.pdf",
+              "https://h30434.www3.hp.com/t5/Desktops-Archive-Read-Only/Help-with-HP-Compaq-Pro-6300-RAM-Upgrade/m-p/8068038/highlight/true"
+            ],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "모니터 엘지전자 E2050",
@@ -5899,7 +6592,16 @@
           "id": "53",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2015년 도입",
+            "cpu": "Core 4~6세대 등 후보 (2015년 도입만 이용·세부 모델 미확인)",
+            "board": "8/9/100 계열 등 후보·미확정",
+            "memory": "DDR3/DDR3L/DDR4 후보·보드별 상이",
+            "basis": "도입연도만 이용한 낮은 신뢰도 후보",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크탑 다나와 SAG-R26MCC- MA",
@@ -5909,7 +6611,16 @@
           "id": "54",
           "normalUnit": 0,
           "defectUnit": 7650,
-          "uncertainty": "사양 미확인"
+          "uncertainty": "사양 미확인",
+          "componentEstimate": {
+            "yearLabel": "2015년 도입",
+            "cpu": "Core 4~6세대 등 후보 (2015년 도입만 이용·세부 모델 미확인)",
+            "board": "8/9/100 계열 등 후보·미확정",
+            "memory": "DDR3/DDR3L/DDR4 후보·보드별 상이",
+            "basis": "도입연도만 이용한 낮은 신뢰도 후보",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "정보보호장비 윈스 Sniper IPS NE-4000",
@@ -6117,7 +6828,7 @@
         ],
         "updatedAt": "2026-12-25T08:03:24.210Z"
       },
-      "updatedAt": "2026-12-25T08:10:10.592Z",
+      "updatedAt": "2026-12-25T08:21:26.493Z",
       "inventory": [
         {
           "name": "데스크톱컴퓨터, 레드스톤시스템, Elite-M2F-H1S2, Intel Core i3 8100(3.6GHz)",
@@ -6127,7 +6838,16 @@
           "id": "1",
           "normalUnit": 26000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2019년 취득",
+            "cpu": "원문 i3-8100",
+            "board": "B360 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 레드스톤시스템, VITO RMS-361S, Intel Core i3 6100(3.7GHz)",
@@ -6137,7 +6857,16 @@
           "id": "2",
           "normalUnit": 15300,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2018년 취득",
+            "cpu": "원문 i3-6100",
+            "board": "B150 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR3L/DDR4 후보·보드별 상이·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "데스크톱컴퓨터, 에이텍, A8TBTFNH, Intel Core i3 8100(3.6GHz)",
@@ -6147,7 +6876,16 @@
           "id": "3",
           "normalUnit": 26000,
           "defectUnit": 7650,
-          "uncertainty": ""
+          "uncertainty": "",
+          "componentEstimate": {
+            "yearLabel": "2019년 취득",
+            "cpu": "원문 i3-8100",
+            "board": "B360 계열 (가격 산정용 호환 가정·실제 보드 미확인)",
+            "memory": "DDR4 계열·용량/잔존 미확인",
+            "basis": "원문 CPU + 호환 부품 추정",
+            "sources": [],
+            "warning": "추정 사양이며 실제 구성·부품 교체·제거 여부에 따라 다를 수 있습니다."
+          }
         },
         {
           "name": "액정모니터, (OEM)에이텍, CN/AM24LCTS, 60.96cm",
@@ -6192,5 +6930,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-25T08:10:10.592Z"
+  "updatedAt": "2026-12-25T08:21:26.493Z"
 }
