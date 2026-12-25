@@ -1,35 +1,72 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25 12:04",
+  "checkedAt": "2026-12-25 19:25",
   "recheckCursor": 0,
   "recheckedCount": 74,
   "verification": {
-    "confirmedCount": 74,
+    "confirmedCount": 75,
     "unverifiedCount": 0
   },
   "collection": {
     "status": "completed",
-    "startedAt": "2026-12-25 12:03",
-    "checkedAt": "2026-12-25 12:04",
+    "startedAt": "2026-12-25 19:25",
+    "checkedAt": "2026-12-25 19:25",
     "searchCompleted": 30,
     "searchTotal": 30,
     "rechecked": 74,
     "recheckTotal": 74,
     "unverifiedCount": 0,
     "apiCalls": 105,
-    "confirmedCount": 74
+    "confirmedCount": 75
   },
   "location": {
     "status": "blocked",
-    "checkedAt": "2026-12-25 12:04",
+    "checkedAt": "2026-12-25 19:25",
     "lastSuccessAt": null,
     "lookups": 1,
     "unavailable": true,
     "errorCode": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
     "verified": 0,
-    "total": 74
+    "total": 75
   },
   "notices": [
+    {
+      "id": "R26BK01924869-000",
+      "number": "R26BK01924869",
+      "order": "000",
+      "source": "g2b",
+      "organization": "주식회사 뉴로다임",
+      "title": "AI 추론용 엣지 서버 구매",
+      "items": "[1^4321150102^컴퓨터서버] · 컴퓨터서버",
+      "publishedAt": "2026-12-25",
+      "deadline": "2026-12-31 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924869&bidPbancOrd=000",
+      "disposition": "purchase",
+      "cancelled": false,
+      "categories": [
+        "network"
+      ],
+      "institutionCode": "Z062245",
+      "documents": [
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+          "name": "(입찰공고서) AI 추론용 엣지 서버 구매_261225.hwpx"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+          "name": "(입찰공고서) AI 추론용 엣지 서버 구매_261225.pdf"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+          "name": "(규격서) AI 추론용 엣지서버_구매 시방서 및 규격서_261225.hwpx"
+        }
+      ],
+      "documentsPossiblyTruncated": false,
+      "restrictedToNamedSupplier": false,
+      "locationAddress": "",
+      "region": "",
+      "regionBasis": "unknown"
+    },
     {
       "id": "R26BK01921708-000",
       "number": "R26BK01921708",
