@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26 11:58",
+  "checkedAt": "2026-12-26 18:52",
   "recheckCursor": 0,
   "recheckedCount": 75,
   "verification": {
@@ -9,8 +9,8 @@
   },
   "collection": {
     "status": "completed",
-    "startedAt": "2026-12-26 11:57",
-    "checkedAt": "2026-12-26 11:58",
+    "startedAt": "2026-12-26 18:51",
+    "checkedAt": "2026-12-26 18:52",
     "searchCompleted": 30,
     "searchTotal": 30,
     "rechecked": 75,
@@ -21,7 +21,7 @@
   },
   "location": {
     "status": "blocked",
-    "checkedAt": "2026-12-26 11:58",
+    "checkedAt": "2026-12-26 18:52",
     "lastSuccessAt": null,
     "lookups": 1,
     "unavailable": true,
