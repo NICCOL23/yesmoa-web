@@ -1,48 +1,62 @@
-name: YESBID award source verification
+name: YESBID automatic award collection
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths: [.github/workflows/yesbid-awards.yml]
+  schedule:
+    - cron: '25 23,0-9 * * *'
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: yesbid-award-collection
+  cancel-in-progress: false
 jobs:
-  verify:
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Verify official award API access
+      - uses: actions/cache/restore@v4
+        with:
+          path: yesbid/award-cache.json
+          key: yesbid-award-cache-${{ github.run_id }}
+          restore-keys: yesbid-award-cache-
+      - name: Validate award collector
+        run: node --test yesbid/award-collector.test.cjs
+      - name: Collect verified award evidence
+        id: collect
+        continue-on-error: true
         env:
           ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
+          AWARD_MAX_CALLS: ${{ github.event_name == 'workflow_dispatch' && '200' || '120' }}
+        run: node yesbid/award-collector.cjs
+      - name: Publish award data and status
         run: |
-          node <<'NODE'
-          async function main(){
-            const key=process.env.ONBID_SERVICE_KEY;if(!key)throw Error('MISSING_KEY');
-            const today=new Date(Date.now()+32400000),start=new Date(today);start.setUTCMonth(start.getUTCMonth()-1);
-            const fmt=d=>d.toISOString().slice(0,10).replaceAll('-','');
-            async function call(service,operation,params){
-              const u=new URL('https://apis.data.go.kr/B010003/'+service+'/'+operation);
-              for(const[k,v]of Object.entries({serviceKey:key.includes('%')?decodeURIComponent(key):key,resultType:'json',pageNo:1,numOfRows:100,...params}))u.searchParams.set(k,v);
-              const res=await fetch(u,{signal:AbortSignal.timeout(30000)}),text=await res.text();
-              if(!res.ok){console.log(service, 'HTTP',res.status, text.match(/SERVICE_[A-Z_]+ERROR|[A-Z_]+_ACCESS_ERROR/)?.[0]||'');return null;}
-              let data;try{data=JSON.parse(text)}catch{console.log(service,'NON_JSON',text.match(/SERVICE_[A-Z_]+ERROR|[A-Z_]+_ACCESS_ERROR/)?.[0]||'');return null;}
-              const r=data.response??data,items=r.body?.items?.item??r.body?.items;
-              console.log(service,JSON.stringify({code:r.header?.resultCode,total:r.body?.totalCount,keys:Array.isArray(items)?Object.keys(items[0]||{}):Object.keys(items||{})}));
-              return Array.isArray(items)?items:items?[items]:[];
-            }
-            const rows=await call('OnbidCltrBidRsltListSrvc2','getCltrBidRsltList2',{cltrTypeCd:'0003',prptDivCd:'0004,0002,0005,0013',dspsMthodCd:'0001',pbctStatCd:'0010',cltrUsgSclsCtgrNm:'컴퓨터및주변기기',opbdDtStart:fmt(start),opbdDtEnd:fmt(today)});
-            if(!rows)throw Error('AWARD_LIST_UNAVAILABLE');
-            const row=rows.find(r=>/i5.*9500/i.test(r.onbidCltrNm))||rows[0];
-            if(row){
-              console.log('LIST_SAMPLE',JSON.stringify(row));
-              const params={cltrMngNo:row.cltrMngNo,pbctCdtnNo:row.pbctCdtnNo};
-              for(const [s,o]of [['OnbidCltrBidRsltDtlSrvc2','getCltrBidRsltDtl2'],['OnbidMvastDtlSrvc2','getMvastDtlInf2']]){
-                const detail=await call(s,o,params);if(detail)console.log('DETAIL_SAMPLE',JSON.stringify(detail.map(d=>Object.fromEntries(Object.entries(d).filter(([k])=>/cltrMng|pbctCdtn|pbctStat|scfb|cncl|Cncl|opbd|cltrNm|onbidCltrNm|mvast|Mvast|mdl|Mdl|qty|Qty|qnt|Qnt|als|Als|unty|Unty|mnft|Mnft/i.test(k))))).slice(0,20000));
-              }
-            }
-          }
-          main().catch(e=>{console.error(e.message);process.exitCode=1});
-          NODE
+          git add -- yesbid/award-cases.json yesbid/award-status.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update official award evidence and collection status'
+            for attempt in 1 2 3; do
+              git fetch origin yesbid-notice-feed
+              git rebase origin/yesbid-notice-feed
+              if git push origin HEAD:yesbid-notice-feed; then break; fi
+              if [ "$attempt" -eq 3 ]; then exit 1; fi
+              sleep $((attempt * 2))
+            done
+          fi
+      - name: Save award progress
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: yesbid/award-cache.json
+          key: yesbid-award-cache-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Report collection failure
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
