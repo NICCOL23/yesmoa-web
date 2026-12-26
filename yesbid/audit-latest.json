@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T03:15:56.246Z",
+  "checkedAt": "2026-12-26T10:30:36.357Z",
   "trigger": "schedule",
   "checks": [
     {
@@ -30,30 +30,30 @@
     "website: live 1280: page.waitForFunction: Timeout 75000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
   ],
   "collectionRun": {
-    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51887099029",
+    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51930737939",
     "status": "completed",
     "conclusion": "success",
-    "createdAt": "2026-12-26T02:57:19Z"
+    "createdAt": "2026-12-26T09:51:37Z"
   },
-  "feedCheckedAt": "2026-12-26 11:58",
+  "feedCheckedAt": "2026-12-26 18:52",
   "sections": {
     "schedule": {
       "status": "completed",
-      "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51887099029",
+      "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51930737939",
       "conclusion": "success",
-      "createdAt": "2026-12-26T02:57:19Z"
+      "createdAt": "2026-12-26T09:51:37Z"
     },
     "collection": {
       "status": "completed",
-      "checkedAt": "2026-12-26 11:58",
-      "lastSuccessAt": "2026-12-26 11:58",
-      "feedCheckedAt": "2026-12-26 11:58",
+      "checkedAt": "2026-12-26 18:52",
+      "lastSuccessAt": "2026-12-26 18:52",
+      "feedCheckedAt": "2026-12-26 18:52",
       "count": 75,
       "unverifiedCount": 0
     },
     "location": {
       "status": "blocked",
-      "checkedAt": "2026-12-26 11:58",
+      "checkedAt": "2026-12-26 18:52",
       "lastSuccessAt": null,
       "lookups": 1,
       "unavailable": true,
