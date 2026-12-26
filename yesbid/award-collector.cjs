@@ -19,6 +19,7 @@ function client(key,fetchImpl=fetch,max=120){let calls=0;return Object.assign(as
    if(r.status>=500&&attempt<2){await new Promise(resolve=>setTimeout(resolve,1000*(attempt+1)));continue}
    throw Error(code||'API_HTTP_'+r.status)}
   let raw;try{raw=JSON.parse(text)}catch{throw Error(text.match(/SERVICE_KEY_IS_NOT_REGISTERED_ERROR|SERVICE_ACCESS_DENIED_ERROR/)?.[0]||'NON_JSON_API_RESPONSE')}
+  if(raw.result&&!raw.header&&!raw.response){const message=String(raw.result.resultMsg||'').replaceAll(key,'[redacted]').replace(/[A-Za-z0-9%+/=]{32,}/g,'[redacted]').slice(0,250);console.warn('Award API result '+String(raw.result.resultCode).replace(/[^A-Za-z0-9_-]/g,'')+' '+message);throw Error('API_RESULT_'+String(raw.result.resultCode).replace(/[^A-Za-z0-9_-]/g,''));}
   return rowsOf(raw);
  }
  },{remaining:()=>max-calls})}
