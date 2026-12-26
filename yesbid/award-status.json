@@ -1,5 +1,5 @@
 {
   "state": "failed",
-  "attemptedAt": "2026-12-26T12:45:23.413Z",
-  "code": "API_RESULT_03"
+  "attemptedAt": "2026-12-26T12:46:49.523Z",
+  "code": "API_NETWORK_UND_ERR_CONNECT_TIMEOUT"
 }
