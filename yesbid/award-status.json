@@ -1,5 +1,6 @@
 {
-  "state": "failed",
-  "attemptedAt": "2026-12-26T12:46:49.523Z",
-  "code": "API_NETWORK_UND_ERR_CONNECT_TIMEOUT"
+  "state": "collecting",
+  "checkedAt": "2026-12-26T12:48:10.941Z",
+  "reviewed": 55,
+  "total": 78
 }
