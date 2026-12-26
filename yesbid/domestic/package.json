@@ -1,0 +1,1 @@
+{"private":true,"type":"commonjs","dependencies":{"parse5":"8.1.1"},"scripts":{"test":"node --test collector.test.cjs"}}

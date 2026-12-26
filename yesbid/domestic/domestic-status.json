@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-27 00:03",
+  "sources": [
+    {
+      "id": "official-national-0",
+      "name": "온비드",
+      "state": "upstream-stale-or-unavailable",
+      "lastSuccessAt": "2026-12-26 18:16",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "official-national-1",
+      "name": "나라장터",
+      "state": "upstream-stale-or-unavailable",
+      "lastSuccessAt": "2026-12-26 18:16",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "direct-0",
+      "name": "기업·병원 전체 게시판",
+      "state": "directory",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "direct-1",
+      "name": "BNK금융지주",
+      "state": "checked",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0,
+      "examined": 0,
+      "review": 0
+    },
+    {
+      "id": "direct-2",
+      "name": "한국거래소",
+      "state": "dynamic-board",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "direct-3",
+      "name": "부산대학교병원",
+      "state": "unavailable",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0,
+      "error": "ROBOTS_DISALLOWED"
+    },
+    {
+      "id": "direct-4",
+      "name": "연세의료원",
+      "state": "checked",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0,
+      "examined": 0,
+      "review": 0
+    },
+    {
+      "id": "direct-5",
+      "name": "DB생명",
+      "state": "checked",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0,
+      "examined": 0,
+      "review": 0
+    },
+    {
+      "id": "direct-6",
+      "name": "코리아크레딧뷰로",
+      "state": "checked",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0,
+      "examined": 0,
+      "review": 0
+    },
+    {
+      "id": "consignment-0",
+      "name": "이트너스 비딩",
+      "state": "member-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "consignment-1",
+      "name": "직딜",
+      "state": "permission-required",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "consignment-2",
+      "name": "클립마켓",
+      "state": "dynamic-board",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "consignment-3",
+      "name": "리퍼센트",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "resale-0",
+      "name": "리맨",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "resale-1",
+      "name": "아이태드",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "resale-2",
+      "name": "월드메모리",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "resale-3",
+      "name": "비전컴퍼니",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "resale-4",
+      "name": "그리니시스템",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "resale-5",
+      "name": "크로스중고마켓",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "resale-6",
+      "name": "리뉴올PC",
+      "state": "checked",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 10,
+      "examined": 10,
+      "review": 2
+    },
+    {
+      "id": "resale-7",
+      "name": "디테크몰",
+      "state": "checked",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 18,
+      "examined": 20,
+      "review": 2
+    },
+    {
+      "id": "resale-8",
+      "name": "컴온",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "purchase-service-0",
+      "name": "위펀 자산매각24",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "purchase-service-1",
+      "name": "바이아이티",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "purchase-service-2",
+      "name": "아이바바",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "purchase-service-3",
+      "name": "동우네트워크",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "purchase-service-4",
+      "name": "룩엔에스",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "purchase-service-5",
+      "name": "정팩코리아",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "purchase-service-6",
+      "name": "진성아이테크",
+      "state": "service-only",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "marketplace-0",
+      "name": "중고나라",
+      "state": "permission-required",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "marketplace-1",
+      "name": "번개장터",
+      "state": "permission-required",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    },
+    {
+      "id": "marketplace-2",
+      "name": "당근",
+      "state": "permission-required",
+      "checkedAt": "2026-12-27 00:03",
+      "count": 0
+    }
+  ],
+  "noticeCount": 28,
+  "complete": false
+}

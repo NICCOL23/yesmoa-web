@@ -1,0 +1,226 @@
+[
+  {
+    "id": "official-national-0",
+    "name": "온비드",
+    "url": "https://m.onbid.co.kr/",
+    "group": "official",
+    "mode": "existing-api"
+  },
+  {
+    "id": "official-national-1",
+    "name": "나라장터",
+    "url": "https://www.g2b.go.kr/",
+    "group": "official",
+    "mode": "existing-api"
+  },
+  {
+    "id": "direct-0",
+    "name": "기업·병원 전체 게시판",
+    "url": "#ymab-company-directory",
+    "group": "official",
+    "mode": "directory"
+  },
+  {
+    "id": "direct-1",
+    "name": "BNK금융지주",
+    "url": "https://www.bnkfg.com/02/02.jsp",
+    "group": "official",
+    "mode": "public-board"
+  },
+  {
+    "id": "direct-2",
+    "name": "한국거래소",
+    "url": "https://info.krx.co.kr/board/KRX06040000T3/bbs?pageCount=2",
+    "group": "official",
+    "mode": "dynamic-board"
+  },
+  {
+    "id": "direct-3",
+    "name": "부산대학교병원",
+    "url": "https://www.pnuh.or.kr/pnuh/hospital/forum/bidding-information.do",
+    "group": "official",
+    "mode": "public-board"
+  },
+  {
+    "id": "direct-4",
+    "name": "연세의료원",
+    "url": "https://yuhs.severance.healthcare/news/bid-notice2.do",
+    "group": "official",
+    "mode": "public-board"
+  },
+  {
+    "id": "direct-5",
+    "name": "DB생명",
+    "url": "https://idblife.com/support/notice/notice",
+    "group": "official",
+    "mode": "public-board"
+  },
+  {
+    "id": "direct-6",
+    "name": "코리아크레딧뷰로",
+    "url": "https://www.koreacb.com/mobile/kr/company/notice/",
+    "group": "official",
+    "mode": "public-board"
+  },
+  {
+    "id": "consignment-0",
+    "name": "이트너스 비딩",
+    "url": "https://www.etnersbidding.com/",
+    "group": "consignment",
+    "mode": "member-only"
+  },
+  {
+    "id": "consignment-1",
+    "name": "직딜",
+    "url": "https://zigdeal.ai/bidding-list",
+    "group": "consignment",
+    "mode": "permission-required"
+  },
+  {
+    "id": "consignment-2",
+    "name": "클립마켓",
+    "url": "https://clipmarket.kr/market",
+    "group": "consignment",
+    "mode": "dynamic-board"
+  },
+  {
+    "id": "consignment-3",
+    "name": "리퍼센트",
+    "url": "https://repercent.com/b2b/it-asset",
+    "group": "consignment",
+    "mode": "service-only"
+  },
+  {
+    "id": "resale-0",
+    "name": "리맨",
+    "url": "https://remann.co.kr/service/itad",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "resale-1",
+    "name": "아이태드",
+    "url": "https://www.itad.kr/whatisitad",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "resale-2",
+    "name": "월드메모리",
+    "url": "https://www.worldmemory.co.kr/",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "resale-3",
+    "name": "비전컴퍼니",
+    "url": "https://www.visioncompany.co.kr/",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "resale-4",
+    "name": "그리니시스템",
+    "url": "https://www.greenysystem.com/service02.php",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "resale-5",
+    "name": "크로스중고마켓",
+    "url": "https://crossjm.co.kr/32",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "resale-6",
+    "name": "리뉴올PC",
+    "url": "https://www.renewallpc.co.kr/",
+    "group": "resale",
+    "mode": "public-catalog"
+  },
+  {
+    "id": "resale-7",
+    "name": "디테크몰",
+    "url": "https://www.dtek.kr/",
+    "group": "resale",
+    "mode": "public-catalog"
+  },
+  {
+    "id": "resale-8",
+    "name": "컴온",
+    "url": "https://comoncom.co.kr/",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "purchase-service-0",
+    "name": "위펀 자산매각24",
+    "url": "https://www.wefun-corp.com/disposal",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "purchase-service-1",
+    "name": "바이아이티",
+    "url": "https://webuyit.co.kr/b2b/",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "purchase-service-2",
+    "name": "아이바바",
+    "url": "https://www.i-baba.co.kr/",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "purchase-service-3",
+    "name": "동우네트워크",
+    "url": "https://www.dwnetwork.co.kr/business-it-sale",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "purchase-service-4",
+    "name": "룩엔에스",
+    "url": "https://lookns.com/?page_id=596",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "purchase-service-5",
+    "name": "정팩코리아",
+    "url": "https://jfktrade.com/",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "purchase-service-6",
+    "name": "진성아이테크",
+    "url": "https://jsitech.co.kr/blog/?bmode=view&idx=177138281",
+    "group": "resale",
+    "mode": "service-only"
+  },
+  {
+    "id": "marketplace-0",
+    "name": "중고나라",
+    "url": "https://web.joongna.com/",
+    "group": "resale",
+    "mode": "permission-required"
+  },
+  {
+    "id": "marketplace-1",
+    "name": "번개장터",
+    "url": "https://m.bunjang.co.kr/",
+    "group": "resale",
+    "mode": "permission-required"
+  },
+  {
+    "id": "marketplace-2",
+    "name": "당근",
+    "url": "https://www.daangn.com/kr/",
+    "group": "resale",
+    "mode": "permission-required"
+  }
+]
