@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "status": "seed",
+  "checkedAt": "2026-12-26T11:40:00Z",
+  "records": [
+    {
+      "id": "2026-1200-070466",
+      "openedAt": "2026-12-23T11:00:00+09:00",
+      "title": "고대초등학교",
+      "amount": 65000,
+      "quantity": 1,
+      "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=919608&pbctNo=10131823",
+      "type": "single",
+      "cpu": "I5-9500",
+      "condition": "본체 1대 · 중고·요정비 · 일부 부품 없을 수 있음"
+    },
+    {
+      "id": "2026-1100-064802",
+      "openedAt": "2026-12-02T11:00:00+09:00",
+      "title": "대구학생문화센터",
+      "amount": 6750000,
+      "quantity": 144,
+      "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=915572&pbctNo=10123497",
+      "type": "mixed",
+      "condition": "본체 71대·모니터 73대 · 정상작동 보장 없음 · 저장매체 데이터 삭제",
+      "attachment": "(붙임3) 매각대상 물품명세서(학생문화센터).xlsx",
+      "items": [
+        [
+          "cpu",
+          "I5-8500",
+          63,
+          49000
+        ],
+        [
+          "cpu",
+          "I5-2500",
+          1,
+          7650
+        ],
+        [
+          "cpu",
+          "G4500",
+          1,
+          7650
+        ],
+        [
+          "cpu",
+          "I3-6100",
+          2,
+          15300
+        ],
+        [
+          "cpu",
+          "I5-6500",
+          3,
+          22000
+        ],
+        [
+          "cpu",
+          "I3-9100",
+          1,
+          31000
+        ],
+        [
+          "monitor",
+          21.5,
+          37,
+          9450
+        ],
+        [
+          "monitor",
+          21.7,
+          4,
+          9450
+        ],
+        [
+          "monitor",
+          22,
+          1,
+          9450
+        ],
+        [
+          "monitor",
+          23,
+          30,
+          9450
+        ],
+        [
+          "monitor",
+          23.8,
+          1,
+          15000
+        ]
+      ]
+    },
+    {
+      "id": "2026-1200-067724",
+      "openedAt": "2026-12-11T10:00:00+09:00",
+      "title": "서원고등학교",
+      "amount": 2090000,
+      "quantity": 60,
+      "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=917348&pbctNo=10126986",
+      "type": "mixed",
+      "condition": "본체 33대·모니터 27대 · 폐품 · HDD·SSD 제거 · 작동불능 포함 가능",
+      "attachment": "서원고등학교 불용물품(데스크탑 모니터) 매각 공고문.hwpx",
+      "items": [
+        [
+          "cpu",
+          "I5-6500",
+          33,
+          22000
+        ],
+        [
+          "monitor",
+          23.6,
+          23,
+          15000
+        ],
+        [
+          "monitor",
+          23.8,
+          1,
+          15000
+        ],
+        [
+          "monitor",
+          21.5,
+          1,
+          9450
+        ],
+        [
+          "monitor",
+          19,
+          1,
+          3600
+        ],
+        [
+          "monitor",
+          24,
+          1,
+          15000
+        ]
+      ]
+    }
+  ]
+}
