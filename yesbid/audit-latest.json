@@ -1,7 +1,18 @@
 {
-  "checkedAt": "2026-12-25T10:58:17.135Z",
+  "checkedAt": "2026-12-26T03:15:56.246Z",
   "trigger": "schedule",
   "checks": [
+    {
+      "type": "sale-popup",
+      "width": 1280,
+      "pageCounts": [
+        10,
+        10,
+        7
+      ],
+      "duplicates": 0,
+      "refreshPagePreserved": true
+    },
     {
       "type": "sale-popup",
       "width": 390,
@@ -15,31 +26,34 @@
     }
   ],
   "errors": [
-    "collection: HTTP 503 /NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/purchase-status.json",
     "location: blocked",
-    "website: live 1280: page.waitForFunction: Timeout 45000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
+    "website: live 1280: page.waitForFunction: Timeout 75000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
   ],
   "collectionRun": {
-    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51770135631",
+    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51887099029",
     "status": "completed",
     "conclusion": "success",
-    "createdAt": "2026-12-25T10:24:57Z"
+    "createdAt": "2026-12-26T02:57:19Z"
   },
-  "feedCheckedAt": "2026-12-25 19:25",
+  "feedCheckedAt": "2026-12-26 11:58",
   "sections": {
     "schedule": {
       "status": "completed",
-      "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51770135631",
+      "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51887099029",
       "conclusion": "success",
-      "createdAt": "2026-12-25T10:24:57Z"
+      "createdAt": "2026-12-26T02:57:19Z"
     },
     "collection": {
-      "status": "failed",
-      "error": "HTTP 503 /NICCOL23/yesmoa-web/yesbid-notice-feed/yesbid/purchase-status.json"
+      "status": "completed",
+      "checkedAt": "2026-12-26 11:58",
+      "lastSuccessAt": "2026-12-26 11:58",
+      "feedCheckedAt": "2026-12-26 11:58",
+      "count": 75,
+      "unverifiedCount": 0
     },
     "location": {
       "status": "blocked",
-      "checkedAt": "2026-12-25 19:25",
+      "checkedAt": "2026-12-26 11:58",
       "lastSuccessAt": null,
       "lookups": 1,
       "unavailable": true,
@@ -49,7 +63,7 @@
     },
     "website": {
       "status": "failed",
-      "error": "live 1280: page.waitForFunction: Timeout 45000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
+      "error": "live 1280: page.waitForFunction: Timeout 75000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
     }
   },
   "status": "partial"
