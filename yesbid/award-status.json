@@ -1,5 +1,5 @@
 {
-  "state": "blocked",
-  "attemptedAt": "2026-12-26T12:09:18.476Z",
-  "code": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR"
+  "state": "failed",
+  "attemptedAt": "2026-12-26T12:41:07.944Z",
+  "code": "API_NETWORK_FAILURE"
 }
