@@ -1,0 +1,48 @@
+name: YESBID award source verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/yesbid-awards.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify official award API access
+        env:
+          ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
+        run: |
+          node <<'NODE'
+          async function main(){
+            const key=process.env.ONBID_SERVICE_KEY;if(!key)throw Error('MISSING_KEY');
+            const today=new Date(Date.now()+32400000),start=new Date(today);start.setUTCMonth(start.getUTCMonth()-1);
+            const fmt=d=>d.toISOString().slice(0,10).replaceAll('-','');
+            async function call(service,operation,params){
+              const u=new URL('https://apis.data.go.kr/B010003/'+service+'/'+operation);
+              for(const[k,v]of Object.entries({serviceKey:key.includes('%')?decodeURIComponent(key):key,resultType:'json',pageNo:1,numOfRows:100,...params}))u.searchParams.set(k,v);
+              const res=await fetch(u,{signal:AbortSignal.timeout(30000)}),text=await res.text();
+              if(!res.ok){console.log(service, 'HTTP',res.status, text.match(/SERVICE_[A-Z_]+ERROR|[A-Z_]+_ACCESS_ERROR/)?.[0]||'');return null;}
+              let data;try{data=JSON.parse(text)}catch{console.log(service,'NON_JSON',text.match(/SERVICE_[A-Z_]+ERROR|[A-Z_]+_ACCESS_ERROR/)?.[0]||'');return null;}
+              const r=data.response??data,items=r.body?.items?.item??r.body?.items;
+              console.log(service,JSON.stringify({code:r.header?.resultCode,total:r.body?.totalCount,keys:Array.isArray(items)?Object.keys(items[0]||{}):Object.keys(items||{})}));
+              return Array.isArray(items)?items:items?[items]:[];
+            }
+            const rows=await call('OnbidCltrBidRsltListSrvc2','getCltrBidRsltList2',{cltrTypeCd:'0003',prptDivCd:'0004,0002,0005,0013',dspsMthodCd:'0001',pbctStatCd:'0010',cltrUsgSclsCtgrNm:'컴퓨터및주변기기',opbdDtStart:fmt(start),opbdDtEnd:fmt(today)});
+            if(!rows)throw Error('AWARD_LIST_UNAVAILABLE');
+            const row=rows.find(r=>/i5.*9500/i.test(r.onbidCltrNm))||rows[0];
+            if(row){
+              console.log('LIST_SAMPLE',JSON.stringify(row));
+              const params={cltrMngNo:row.cltrMngNo,pbctCdtnNo:row.pbctCdtnNo};
+              for(const [s,o]of [['OnbidCltrBidRsltDtlSrvc2','getCltrBidRsltDtl2'],['OnbidMvastDtlSrvc2','getMvastDtlInf2']]){
+                const detail=await call(s,o,params);if(detail)console.log('DETAIL_SAMPLE',JSON.stringify(detail.map(d=>Object.fromEntries(Object.entries(d).filter(([k])=>/cltrMng|pbctCdtn|pbctStat|scfb|cncl|Cncl|opbd|cltrNm|onbidCltrNm|mvast|Mvast|mdl|Mdl|qty|Qty|qnt|Qnt|als|Als|unty|Unty|mnft|Mnft/i.test(k))))).slice(0,20000));
+              }
+            }
+          }
+          main().catch(e=>{console.error(e.message);process.exitCode=1});
+          NODE
