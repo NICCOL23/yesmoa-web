@@ -1,0 +1,42 @@
+name: YESBID domestic source collection
+'on':
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/yesbid-domestic-sales.yml']
+  schedule:
+    - cron: '10 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: yesbid-domestic-sales
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --prefix yesbid/domestic --ignore-scripts
+      - run: node --test yesbid/domestic/collector.test.cjs
+      - run: node yesbid/domestic/collector.cjs
+      - name: Publish current verified source state
+        run: |
+          git add yesbid/domestic/domestic-sales.json yesbid/domestic/domestic-status.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update verified domestic sale sources'
+            for attempt in 1 2 3; do
+              git fetch origin yesbid-notice-feed
+              git rebase origin/yesbid-notice-feed
+              if git push origin HEAD:yesbid-notice-feed; then break; fi
+              if [ "$attempt" -eq 3 ]; then exit 1; fi
+              sleep $((attempt * 2))
+            done
+          fi
+
