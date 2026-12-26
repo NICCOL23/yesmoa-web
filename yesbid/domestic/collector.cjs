@@ -15,7 +15,7 @@ function allowedURL(value,source){try{const u=new URL(value,source.url),base=new
 function eligible(n,now=Date.now()){
  if(!categories.includes(n.group)||n.disposition!=='sale'||n.cancelled||n.closed||cancel.test(n.title||'')||!relevant.test(n.title+' '+n.items))return false;
  if(!Number.isFinite(date(n.verifiedAt))||date(n.verifiedAt)>now+300000||now-date(n.verifiedAt)>2*3600000)return false;
- if(n.kind==='catalog')return n.group==='resale'&&n.availability==='InStock'&&Number(n.price)>0&&n.condition==='used'&&n.expiresAt>now;
+ if(n.kind!=='notice')return false;
  return !purchase.test(n.title||'')&&Number.isFinite(date(n.deadline))&&date(n.deadline)>now;
 }
 function rulePath(pattern,p){const escaped=pattern.replace(/[.+?^${}()|[\]\\]/g,'\\$&').replace(/\*/g,'.*').replace(/\$$/,'$');return new RegExp('^'+escaped).test(p);}

@@ -137,14 +137,14 @@
     "name": "리뉴올PC",
     "url": "https://www.renewallpc.co.kr/",
     "group": "resale",
-    "mode": "public-catalog"
+    "mode": "catalog-not-auction"
   },
   {
     "id": "resale-7",
     "name": "디테크몰",
     "url": "https://www.dtek.kr/",
     "group": "resale",
-    "mode": "public-catalog"
+    "mode": "catalog-not-auction"
   },
   {
     "id": "resale-8",
