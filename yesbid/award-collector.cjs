@@ -5,7 +5,7 @@ const API={list:'https://apis.data.go.kr/B010003/OnbidCltrBidRsltListSrvc2/getCl
 const format=d=>new Date(d+32400000).toISOString().slice(0,10).replaceAll('-','');
 function amount(v){const s=String(v??'').trim();if(!/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(s))return null;const n=Number(s.replaceAll(',',''));return Number.isSafeInteger(n)&&n>0&&n<=1e12?n:null}
 function iso(v){const s=String(v??'');if(!/^\d{12}$/.test(s))return null;const t=s.slice(0,4)+'-'+s.slice(4,6)+'-'+s.slice(6,8)+'T'+s.slice(8,10)+':'+s.slice(10,12)+':00+09:00';return Number.isFinite(Date.parse(t))?t:null}
-function rowsOf(raw){const r=raw.response??raw;if(!r.header)console.warn('Award API shape '+JSON.stringify(Object.fromEntries(Object.entries(raw).map(([k,v])=>[k,v&&typeof v==='object'?Object.keys(v).slice(0,15):typeof v]))));if(String(r.header?.resultCode)!=='00')throw Error('API_CODE_'+String(r.header?.resultCode??'MISSING'));const b=r.body,n=Number(b?.totalCount);if(!Number.isSafeInteger(n)||n<0)throw Error('INVALID_API_COUNT');const a=b.items?.item??b.items;const rows=Array.isArray(a)?a:a&&typeof a==='object'?[a]:[];if(n>0&&!rows.length)throw Error('INCOMPLETE_API_PAGE');return {rows,total:n}}
+function rowsOf(raw){const r=raw.response??raw;if(String(r.header?.resultCode)==='03'&&r.header?.resultMsg==='NODATA_ERROR')return {rows:[],total:0};if(!r.header)console.warn('Award API shape '+JSON.stringify(Object.fromEntries(Object.entries(raw).map(([k,v])=>[k,v&&typeof v==='object'?Object.keys(v).slice(0,15):typeof v]))));if(String(r.header?.resultCode)!=='00')throw Error('API_CODE_'+String(r.header?.resultCode??'MISSING'));const b=r.body,n=Number(b?.totalCount);if(!Number.isSafeInteger(n)||n<0)throw Error('INVALID_API_COUNT');const a=b.items?.item??b.items;const rows=Array.isArray(a)?a:a&&typeof a==='object'?[a]:[];if(n>0&&!rows.length)throw Error('INCOMPLETE_API_PAGE');return {rows,total:n}}
 function client(key,fetchImpl=fetch,max=120){let calls=0;return Object.assign(async(kind,params)=>{
  const u=new URL(API[kind]);for(const[k,v]of Object.entries({serviceKey:key.includes('%')?decodeURIComponent(key):key,resultType:'json',pageNo:1,numOfRows:100,...params}))u.searchParams.set(k,String(v));
  for(let attempt=0;attempt<3;attempt++){
@@ -19,7 +19,7 @@ function client(key,fetchImpl=fetch,max=120){let calls=0;return Object.assign(as
    if(r.status>=500&&attempt<2){await new Promise(resolve=>setTimeout(resolve,1000*(attempt+1)));continue}
    throw Error(code||'API_HTTP_'+r.status)}
   let raw;try{raw=JSON.parse(text)}catch{throw Error(text.match(/SERVICE_KEY_IS_NOT_REGISTERED_ERROR|SERVICE_ACCESS_DENIED_ERROR/)?.[0]||'NON_JSON_API_RESPONSE')}
-  if(raw.result&&!raw.header&&!raw.response){const message=String(raw.result.resultMsg||'').replaceAll(key,'[redacted]').replace(/[A-Za-z0-9%+/=]{32,}/g,'[redacted]').slice(0,250);console.warn('Award API result '+String(raw.result.resultCode).replace(/[^A-Za-z0-9_-]/g,'')+' '+message);throw Error('API_RESULT_'+String(raw.result.resultCode).replace(/[^A-Za-z0-9_-]/g,''));}
+  if(raw.result&&!raw.header&&!raw.response){if(String(raw.result.resultCode)==='03'&&raw.result.resultMsg==='NODATA_ERROR')return {rows:[],total:0};const message=String(raw.result.resultMsg||'').replaceAll(key,'[redacted]').replace(/[A-Za-z0-9%+/=]{32,}/g,'[redacted]').slice(0,250);console.warn('Award API result '+String(raw.result.resultCode).replace(/[^A-Za-z0-9_-]/g,'')+' '+message);throw Error('API_RESULT_'+String(raw.result.resultCode).replace(/[^A-Za-z0-9_-]/g,''));}
   return rowsOf(raw);
  }
  },{remaining:()=>max-calls})}
