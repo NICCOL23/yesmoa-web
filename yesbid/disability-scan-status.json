@@ -1,92 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T09:28:36.335Z",
+  "checkedAt": "2027-01-01T12:47:57.923Z",
   "feedCheckedAt": "2027-01-01 18:28",
-  "status": "partial",
+  "status": "stale-purchase-feed",
   "total": 67,
-  "processed": 3,
+  "processed": 0,
   "confirmed": 0,
-  "pending": 3,
-  "failures": 1,
-  "items": [
-    {
-      "noticeId": "R26BK01930518-000",
-      "status": "needs-review",
-      "error": "PDF_OCR_UNREADABLE",
-      "documents": [
-        {
-          "name": "0. 입찰공고문(R26BK01930518).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930518&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "6494921563b48c9be0dffc5b73a6aef05dcb3dc83bd30c6b3bc12d04a324a4cc",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "1. 규격서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930518&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "45e7e26d29fc75b80fa17b2683488fe22d4b4f6e5216155cdbac8b2c84f4576a",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "1. 규격서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930518&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "38977a450bf365d0dfe5ef83f17809e5c0f0fb3610ca2bd1205f40f07b65d1bc",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2. 제안요청서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930518&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "sha256": "aaaf07275d0c232d3bc6bcbba3c717f39cd1722eda6993781837f98de48aa258",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "20170829903-007",
-      "status": "needs-review",
-      "documents": [
-        {
-          "name": "공고서_레이저프린터외2종_20170829903-07.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20170829903&bidPbancOrd=007&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "32659e4c86108f7f5808992b5b3133763caff2fd399ed80084098fbe4295f1ae",
-          "status": "needs-review"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01927166-000",
-      "status": "needs-review",
-      "documents": [
-        {
-          "name": "부평공업고등학교 기자재(공정제어실험장치) 입찰 공고.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "850fcd3761b26565501bb198b62404adb8dc1d0b6b0bcba309712cf3a3c44620",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2026학년도 기자재 구매 제안요청서.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "db612475dc00db73913a4fb6ac4c3dbebb69f1375a7f4f0ba9b6fdb302f6b07a",
-          "status": "needs-review"
-        },
-        {
-          "name": "부평공업고등학교 기자재(공정제어실험장치) 입찰 공고.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "6586192c1c6d51065d7354c892cbb1cf66f9f943b3667a91726164e87c4c0f2d",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "기자재 규격서(공정제어실험장치).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "sha256": "3951f6e843d4b4c8eef8ba6c737ac8966dfe575986303f1ca0c9434d2ac5bd95",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "계약 특수조건.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
-          "sha256": "cca6f2d1bf8e6e3d8adf7bb707d116b3ce6b5a0a54d55d51d5ca32d20a8cd494",
-          "status": "no-direct-evidence"
-        }
-      ]
-    }
-  ]
+  "pending": 0,
+  "failures": 0,
+  "items": []
 }

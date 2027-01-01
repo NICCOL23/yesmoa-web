@@ -1,18 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01 18:28",
+  "checkedAt": "2027-01-01 21:47",
   "collection": {
-    "status": "completed",
-    "startedAt": "2027-01-01 18:27",
-    "checkedAt": "2027-01-01 18:28",
-    "searchCompleted": 30,
-    "searchTotal": 30,
-    "rechecked": 67,
-    "recheckTotal": 67,
-    "unverifiedCount": 0,
-    "apiCalls": 174,
-    "confirmedCount": 67,
-    "lastSuccessAt": "2027-01-01 18:28"
+    "status": "failed",
+    "lastSuccessAt": "2027-01-01 18:28",
+    "error": "API network failure (UND_ERR_CONNECT_TIMEOUT)"
   },
   "location": {
     "status": "partial",
