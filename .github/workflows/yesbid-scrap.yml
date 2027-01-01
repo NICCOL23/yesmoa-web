@@ -10,8 +10,14 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
-    runs-on: macos-latest
-    timeout-minutes: 25
+    name: collect (network attempt ${{ matrix.attempt }})
+    runs-on: windows-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        attempt: [1, 2, 3, 4]
     defaults:
       run:
         shell: bash
@@ -19,24 +25,38 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: yesbid-notice-feed
+      - name: Skip if this run already completed
+        id: existing
+        run: |
+          node -e "const fs=require('fs'),s=JSON.parse(fs.readFileSync('yesbid-scrap/status.json','utf8'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'already='+(s.runId===process.env.GITHUB_RUN_ID&&s.status==='completed')+'\n')"
       - uses: actions/setup-node@v4
+        if: steps.existing.outputs.already != 'true'
         with:
           node-version: '24'
       - uses: actions/cache/restore@v4
+        if: steps.existing.outputs.already != 'true'
         with:
           path: yesbid-scrap/cache.json
-          key: yesbid-scrap-cache-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          key: yesbid-scrap-cache-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.attempt }}
           restore-keys: yesbid-scrap-cache-${{ runner.os }}-
       - name: Test isolated scrap collector
+        if: steps.existing.outputs.already != 'true'
         run: node --test yesbid-scrap/collector.test.cjs
+      - name: Check official HTTPS connectivity without credentials
+        id: network
+        if: steps.existing.outputs.already != 'true'
+        continue-on-error: true
+        run: node yesbid-scrap/network-probe.cjs
       - name: Collect official scrap metal notices
         id: collect
+        if: steps.network.outcome == 'success'
         continue-on-error: true
         env:
           ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
           G2B_SERVICE_KEY: ${{ secrets.G2B_SERVICE_KEY }}
         run: node yesbid-scrap/collector.cjs
       - name: Publish scrap feed only
+        if: steps.collect.outcome == 'success' || steps.collect.outcome == 'failure'
         run: |
           git add -- yesbid-scrap/notices.json yesbid-scrap/status.json
           if ! git diff --cached --quiet; then
@@ -52,10 +72,20 @@ jobs:
             done
           fi
       - uses: actions/cache/save@v4
-        if: always()
+        if: always() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure')
         with:
           path: yesbid-scrap/cache.json
-          key: yesbid-scrap-cache-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Report collection failures
-        if: steps.collect.outcome == 'failure'
-        run: exit 1
+          key: yesbid-scrap-cache-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.attempt }}
+  verify:
+    name: Verify actual collection and publication
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - name: Require successful API collection from this run
+        run: |
+          node -e "const fs=require('fs'),s=JSON.parse(fs.readFileSync('yesbid-scrap/status.json','utf8')),f=JSON.parse(fs.readFileSync('yesbid-scrap/notices.json','utf8'));require('./yesbid-scrap/policy.cjs').validate(f);if(s.runId!==process.env.GITHUB_RUN_ID||s.status!=='completed'||!f.checkedAt||s.sources.onbid.status!=='completed'||s.sources.g2b.status!=='completed')throw Error('No complete API collection was published by this run');console.log('Verified '+f.notices.length+' active metal lots; '+f.checkedAt)"
