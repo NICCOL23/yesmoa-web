@@ -3,7 +3,7 @@
   "boards": [
     {
       "source": "onbid",
-      "checkedAt": "2027-01-01 17:49",
+      "checkedAt": "2027-01-01 20:59",
       "notices": [
         {
           "id": "202612-47369-00",
@@ -527,7 +527,7 @@
     },
     {
       "source": "g2b",
-      "checkedAt": "2027-01-01 17:49",
+      "checkedAt": "2027-01-01 20:59",
       "notices": []
     }
   ]
