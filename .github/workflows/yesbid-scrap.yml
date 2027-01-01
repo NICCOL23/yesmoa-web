@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
-    runs-on: windows-latest
+    runs-on: macos-latest
     timeout-minutes: 25
     defaults:
       run:
