@@ -3,8 +3,6 @@ name: YESBID official notice collection
   workflow_dispatch:
   schedule:
     - cron: '0 23,0-9 * * *'
-    # Temporary Jan 1 recovery check; remove after observing schedule execution.
-    - cron: '27 9 1 1 *'
 permissions:
   contents: write
 concurrency:
