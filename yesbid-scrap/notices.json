@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "domain": "scrap-metal",
-  "checkedAt": "2027-01-02 08:55",
+  "checkedAt": "2027-01-02 08:58",
   "sources": {
     "g2b": {
-      "checkedAt": "2027-01-02 08:55",
+      "checkedAt": "2027-01-02 08:58",
       "status": "completed",
       "count": 0
     },
     "onbid": {
-      "checkedAt": "2027-01-02 08:55",
+      "checkedAt": "2027-01-02 08:58",
       "status": "completed",
-      "count": 5
+      "count": 4
     }
   },
   "notices": [
@@ -52,25 +52,6 @@
       "disposition": "sale",
       "cancelled": false,
       "verifiedAt": "2027-01-02 08:40"
-    },
-    {
-      "id": "onbid:202612-47914-00:2026-1200-073192",
-      "domain": "scrap-metal",
-      "source": "onbid",
-      "noticeId": "202612-47914-00",
-      "itemNumber": "2026-1200-073192",
-      "title": " 황동, 고철(무기), 폐탄두 ",
-      "items": " 황동, 고철(무기), 폐탄두 ",
-      "organization": "해양경찰교육원",
-      "publishedAt": "2026-12-30",
-      "deadline": "2027-01-07 16:00",
-      "locationAddress": "전남광주통합특별시 여수시 오천동 940 해양경찰교육원",
-      "region": "",
-      "regionBasis": "asset-address",
-      "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921507&pbctNo=10136094",
-      "disposition": "sale",
-      "cancelled": false,
-      "verifiedAt": "2027-01-02 08:55"
     },
     {
       "id": "onbid:202612-47714-00:2026-1200-072844",
