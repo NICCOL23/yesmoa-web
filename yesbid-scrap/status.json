@@ -1,20 +1,20 @@
 {
   "domain": "scrap-metal",
-  "startedAt": "2027-01-02 08:15",
+  "startedAt": "2027-01-02 08:29",
   "event": "workflow_dispatch",
   "runId": "53213785767",
   "sources": {
     "onbid": {
       "status": "failed",
-      "attemptedAt": "2027-01-02 08:25",
+      "attemptedAt": "2027-01-02 08:31",
       "error": "API network API_CONNECT_DEADLINE"
     },
     "g2b": {
-      "checkedAt": "2027-01-02 08:26",
-      "status": "completed",
-      "count": 0
+      "status": "failed",
+      "attemptedAt": "2027-01-02 08:32",
+      "error": "API network API_CONNECT_DEADLINE"
     }
   },
   "status": "partial",
-  "finishedAt": "2027-01-02 08:26"
+  "finishedAt": "2027-01-02 08:32"
 }
