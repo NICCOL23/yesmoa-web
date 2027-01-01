@@ -18,6 +18,7 @@ test('official date conversion rejects invalid dates and missing deadlines',()=>
 });
 test('API error and incomplete pages cannot masquerade as no notices',()=>{
  assert.throws(()=>responseItems({header:{resultCode:'30'},body:{totalCount:0}}));
+ assert.throws(()=>responseItems({'nkoneps.com.response.ResponseError':{header:{resultCode:'07',resultMsg:'입력범위값 초과 에러'}}}),/^Error: API response code 07$/);
  assert.throws(()=>responseItems({header:{resultCode:'00'},body:{totalCount:2,items:''}}));
  assert.deepEqual(responseItems({response:{header:{resultCode:'00'},body:{totalCount:0,items:''}}}),{rows:[],total:0});
 });
