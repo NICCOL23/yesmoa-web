@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-02 00:47",
+  "checkedAt": "2027-01-02 00:51",
   "recheckCursor": 0,
   "recheckedCount": 67,
   "verification": {
@@ -9,8 +9,8 @@
   },
   "collection": {
     "status": "completed",
-    "startedAt": "2027-01-02 00:47",
-    "checkedAt": "2027-01-02 00:47",
+    "startedAt": "2027-01-02 00:50",
+    "checkedAt": "2027-01-02 00:51",
     "searchCompleted": 30,
     "searchTotal": 30,
     "rechecked": 67,
@@ -48,7 +48,7 @@
         "network"
       ],
       "institutionCode": "7002476",
-      "contactPhone": "",
+      "contactPhone": "070-4649-5207",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931498&bidPbancOrd=001",
       "documents": [
         {
@@ -87,7 +87,7 @@
         "software"
       ],
       "institutionCode": "1210000",
-      "contactPhone": "",
+      "contactPhone": "070-4056-6122",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931589&bidPbancOrd=000",
       "documents": [],
       "documentsPossiblyTruncated": false,
@@ -113,7 +113,7 @@
         "software"
       ],
       "institutionCode": "1210000",
-      "contactPhone": "",
+      "contactPhone": "070-4056-6122",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931582&bidPbancOrd=000",
       "documents": [],
       "documentsPossiblyTruncated": false,
@@ -139,7 +139,7 @@
         "pc"
       ],
       "institutionCode": "7002329",
-      "contactPhone": "",
+      "contactPhone": "041-540-5112",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931779&bidPbancOrd=000",
       "documents": [
         {
@@ -179,7 +179,7 @@
         "network"
       ],
       "institutionCode": "Z060088",
-      "contactPhone": "",
+      "contactPhone": "02-760-5547",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932450&bidPbancOrd=000",
       "documents": [
         {
@@ -218,7 +218,7 @@
         "software"
       ],
       "institutionCode": "Z017161",
-      "contactPhone": "",
+      "contactPhone": "053-320-1237",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931391&bidPbancOrd=000",
       "documents": [
         {
@@ -258,7 +258,7 @@
         "supplies"
       ],
       "institutionCode": "Z003969",
-      "contactPhone": "",
+      "contactPhone": "063-250-1026",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931974&bidPbancOrd=000",
       "documents": [
         {
@@ -298,7 +298,7 @@
         "network"
       ],
       "institutionCode": "7007813",
-      "contactPhone": "",
+      "contactPhone": "063-220-3625",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932234&bidPbancOrd=000",
       "documents": [
         {
@@ -338,7 +338,7 @@
         "network"
       ],
       "institutionCode": "Z010161",
-      "contactPhone": "",
+      "contactPhone": "031-720-2024",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931521&bidPbancOrd=000",
       "documents": [
         {
@@ -377,7 +377,7 @@
         "network"
       ],
       "institutionCode": "Z015413",
-      "contactPhone": "",
+      "contactPhone": "044-850-9166",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931756&bidPbancOrd=000",
       "documents": [
         {
@@ -416,7 +416,7 @@
         "network"
       ],
       "institutionCode": "Z010741",
-      "contactPhone": "",
+      "contactPhone": "02-970-9095",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926689&bidPbancOrd=001",
       "documents": [
         {
@@ -456,7 +456,7 @@
         "software"
       ],
       "institutionCode": "7000463",
-      "contactPhone": "",
+      "contactPhone": "051-510-3485",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932073&bidPbancOrd=000",
       "documents": [
         {
@@ -495,7 +495,7 @@
         "software"
       ],
       "institutionCode": "7003452",
-      "contactPhone": "",
+      "contactPhone": "053-600-4312",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930392&bidPbancOrd=000",
       "documents": [
         {
@@ -538,7 +538,7 @@
         "parts"
       ],
       "institutionCode": "C135546",
-      "contactPhone": "",
+      "contactPhone": "063-270-4244",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929648&bidPbancOrd=000",
       "documents": [
         {
@@ -582,7 +582,7 @@
         "network"
       ],
       "institutionCode": "C015580",
-      "contactPhone": "",
+      "contactPhone": "053-950-6025",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930518&bidPbancOrd=000",
       "documents": [
         {
@@ -633,7 +633,7 @@
         "network"
       ],
       "institutionCode": "Z017878",
-      "contactPhone": "",
+      "contactPhone": "02-880-2048",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930991&bidPbancOrd=000",
       "documents": [
         {
@@ -676,7 +676,7 @@
         "network"
       ],
       "institutionCode": "Z017878",
-      "contactPhone": "",
+      "contactPhone": "02-880-2048",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931008&bidPbancOrd=000",
       "documents": [
         {
@@ -719,7 +719,7 @@
         "network"
       ],
       "institutionCode": "Z017878",
-      "contactPhone": "",
+      "contactPhone": "02-880-2048",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931020&bidPbancOrd=000",
       "documents": [
         {
@@ -762,7 +762,7 @@
         "laptop"
       ],
       "institutionCode": "7002261",
-      "contactPhone": "",
+      "contactPhone": "054-260-1143",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929856&bidPbancOrd=000",
       "documents": [
         {
@@ -802,7 +802,7 @@
         "network"
       ],
       "institutionCode": "7002261",
-      "contactPhone": "",
+      "contactPhone": "054-260-1143",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929843&bidPbancOrd=000",
       "documents": [
         {
@@ -841,7 +841,7 @@
         "software"
       ],
       "institutionCode": "C100208",
-      "contactPhone": "",
+      "contactPhone": "02-880-5353",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929424&bidPbancOrd=000",
       "documents": [
         {
@@ -880,7 +880,7 @@
         "supplies"
       ],
       "institutionCode": "9740794",
-      "contactPhone": "",
+      "contactPhone": "063-259-5470",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929577&bidPbancOrd=000",
       "documents": [
         {
@@ -928,7 +928,7 @@
         "monitor"
       ],
       "institutionCode": "7008146",
-      "contactPhone": "",
+      "contactPhone": "02-399-0703",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930454&bidPbancOrd=000",
       "documents": [
         {
@@ -975,7 +975,7 @@
         "laptop"
       ],
       "institutionCode": "7008143",
-      "contactPhone": "",
+      "contactPhone": "031-750-5096",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929603&bidPbancOrd=000",
       "documents": [
         {
@@ -1015,7 +1015,7 @@
         "monitor"
       ],
       "institutionCode": "7002109",
-      "contactPhone": "",
+      "contactPhone": "055-320-3023",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931255&bidPbancOrd=000",
       "documents": [
         {
@@ -1054,7 +1054,7 @@
         "pc"
       ],
       "institutionCode": "7002109",
-      "contactPhone": "",
+      "contactPhone": "055-320-3023",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931244&bidPbancOrd=000",
       "documents": [
         {
@@ -1094,7 +1094,7 @@
         "supplies"
       ],
       "institutionCode": "ZZ99999",
-      "contactPhone": "",
+      "contactPhone": "070-4056-6139",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=20170829903&bidPbancOrd=007",
       "documents": [
         {
@@ -1125,7 +1125,7 @@
         "software"
       ],
       "institutionCode": "ZZ99999",
-      "contactPhone": "",
+      "contactPhone": "042-724-7464",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R25BK01244337&bidPbancOrd=003",
       "documents": [
         {
@@ -1157,7 +1157,7 @@
         "network"
       ],
       "institutionCode": "C697000",
-      "contactPhone": "",
+      "contactPhone": "02-760-1117",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929248&bidPbancOrd=000",
       "documents": [
         {
@@ -1209,7 +1209,7 @@
         "network"
       ],
       "institutionCode": "7007822",
-      "contactPhone": "",
+      "contactPhone": "02-820-6319",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929306&bidPbancOrd=000",
       "documents": [
         {
@@ -1252,7 +1252,7 @@
         "network"
       ],
       "institutionCode": "7008297",
-      "contactPhone": "",
+      "contactPhone": "055-213-2130",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925670&bidPbancOrd=000",
       "documents": [
         {
@@ -1291,7 +1291,7 @@
         "touch"
       ],
       "institutionCode": "7003481",
-      "contactPhone": "",
+      "contactPhone": "062-970-0025",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922478&bidPbancOrd=000",
       "documents": [
         {
@@ -1347,7 +1347,7 @@
         "network"
       ],
       "institutionCode": "9710000",
-      "contactPhone": "",
+      "contactPhone": "02-6788-2024",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928927&bidPbancOrd=000",
       "documents": [
         {
@@ -1399,7 +1399,7 @@
         "parts"
       ],
       "institutionCode": "7007822",
-      "contactPhone": "",
+      "contactPhone": "02-820-6319",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929386&bidPbancOrd=000",
       "documents": [
         {
@@ -1443,7 +1443,7 @@
         "supplies"
       ],
       "institutionCode": "9710000",
-      "contactPhone": "",
+      "contactPhone": "02-6788-2024",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929109&bidPbancOrd=000",
       "documents": [
         {
@@ -1491,7 +1491,7 @@
         "network"
       ],
       "institutionCode": "B350021",
-      "contactPhone": "",
+      "contactPhone": "042-350-2332",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927358&bidPbancOrd=000",
       "documents": [
         {
@@ -1535,7 +1535,7 @@
         "network"
       ],
       "institutionCode": "C015350",
-      "contactPhone": "",
+      "contactPhone": "053-950-8633",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929008&bidPbancOrd=000",
       "documents": [
         {
@@ -1575,7 +1575,7 @@
         "network"
       ],
       "institutionCode": "B550935",
-      "contactPhone": "",
+      "contactPhone": "062-715-2134",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927542&bidPbancOrd=000",
       "documents": [
         {
@@ -1614,7 +1614,7 @@
         "pc"
       ],
       "institutionCode": "Z028543",
-      "contactPhone": "",
+      "contactPhone": "02-2123-7591",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928341&bidPbancOrd=000",
       "documents": [
         {
@@ -1650,7 +1650,7 @@
         "parts"
       ],
       "institutionCode": "B550935",
-      "contactPhone": "",
+      "contactPhone": "062-715-2133",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928459&bidPbancOrd=000",
       "documents": [
         {
@@ -1689,7 +1689,7 @@
         "software"
       ],
       "institutionCode": "7004123",
-      "contactPhone": "",
+      "contactPhone": "070-4056-8328",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915598&bidPbancOrd=000",
       "documents": [
         {
@@ -1728,7 +1728,7 @@
         "software"
       ],
       "institutionCode": "7008143",
-      "contactPhone": "",
+      "contactPhone": "031-750-5811",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927989&bidPbancOrd=000",
       "documents": [
         {
@@ -1767,7 +1767,7 @@
         "network"
       ],
       "institutionCode": "Z010161",
-      "contactPhone": "",
+      "contactPhone": "031-720-2027",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927323&bidPbancOrd=000",
       "documents": [
         {
@@ -1806,7 +1806,7 @@
         "pc"
       ],
       "institutionCode": "7310093",
-      "contactPhone": "",
+      "contactPhone": "032-627-0103",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927166&bidPbancOrd=000",
       "documents": [
         {
@@ -1853,7 +1853,7 @@
         "software"
       ],
       "institutionCode": "B350021",
-      "contactPhone": "",
+      "contactPhone": "042-350-2332",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926074&bidPbancOrd=000",
       "documents": [
         {
@@ -1897,7 +1897,7 @@
         "software"
       ],
       "institutionCode": "9010151",
-      "contactPhone": "",
+      "contactPhone": "055-210-7141",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925570&bidPbancOrd=000",
       "documents": [
         {
@@ -1944,7 +1944,7 @@
         "software"
       ],
       "institutionCode": "7240144",
-      "contactPhone": "",
+      "contactPhone": "053-235-8608",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926369&bidPbancOrd=000",
       "documents": [
         {
@@ -1984,7 +1984,7 @@
         "software"
       ],
       "institutionCode": "7004123",
-      "contactPhone": "",
+      "contactPhone": "041-560-2558",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926879&bidPbancOrd=000",
       "documents": [
         {
@@ -2023,7 +2023,7 @@
         "network"
       ],
       "institutionCode": "7004123",
-      "contactPhone": "",
+      "contactPhone": "041-560-2558",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926661&bidPbancOrd=000",
       "documents": [
         {
@@ -2062,7 +2062,7 @@
         "network"
       ],
       "institutionCode": "Z062245",
-      "contactPhone": "",
+      "contactPhone": "02-6968-0608",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924869&bidPbancOrd=001",
       "documents": [
         {
@@ -2101,7 +2101,7 @@
         "supplies"
       ],
       "institutionCode": "9710000",
-      "contactPhone": "",
+      "contactPhone": "02-6788-2024",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927014&bidPbancOrd=000",
       "documents": [
         {
@@ -2148,7 +2148,7 @@
         "pc"
       ],
       "institutionCode": "Z001345",
-      "contactPhone": "",
+      "contactPhone": "***********",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926516&bidPbancOrd=000",
       "documents": [
         {
@@ -2191,7 +2191,7 @@
         "software"
       ],
       "institutionCode": "Z001337",
-      "contactPhone": "",
+      "contactPhone": "053-608-2011",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925985&bidPbancOrd=000",
       "documents": [
         {
@@ -2235,7 +2235,7 @@
         "network"
       ],
       "institutionCode": "C100208",
-      "contactPhone": "",
+      "contactPhone": "02-880-5353",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906388&bidPbancOrd=000",
       "documents": [
         {
@@ -2279,7 +2279,7 @@
         "network"
       ],
       "institutionCode": "ZT01938",
-      "contactPhone": "",
+      "contactPhone": "02-2228-0225",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925115&bidPbancOrd=000",
       "documents": [
         {
@@ -2361,7 +2361,7 @@
         "laptop"
       ],
       "institutionCode": "C661000",
-      "contactPhone": "",
+      "contactPhone": "02-490-7251",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923253&bidPbancOrd=000",
       "documents": [
         {
@@ -2404,7 +2404,7 @@
         "software"
       ],
       "institutionCode": "7000974",
-      "contactPhone": "",
+      "contactPhone": "070-4056-6964",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924022&bidPbancOrd=000",
       "documents": [
         {
@@ -2447,7 +2447,7 @@
         "software"
       ],
       "institutionCode": "7007844",
-      "contactPhone": "",
+      "contactPhone": "02-450-3050",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924495&bidPbancOrd=000",
       "documents": [
         {
@@ -2479,7 +2479,7 @@
         "network"
       ],
       "institutionCode": "C100208",
-      "contactPhone": "",
+      "contactPhone": "02-590-8744",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922092&bidPbancOrd=000",
       "documents": [
         {
@@ -2550,7 +2550,7 @@
         "pc"
       ],
       "institutionCode": "Z010622",
-      "contactPhone": "",
+      "contactPhone": "062-230-8083",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919393&bidPbancOrd=000",
       "documents": [
         {
@@ -2589,7 +2589,7 @@
         "software"
       ],
       "institutionCode": "C015350",
-      "contactPhone": "",
+      "contactPhone": "070-4056-7961",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917189&bidPbancOrd=000",
       "documents": [
         {
@@ -2628,7 +2628,7 @@
         "network"
       ],
       "institutionCode": "B550234",
-      "contactPhone": "",
+      "contactPhone": "042-821-0464",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922704&bidPbancOrd=000",
       "documents": [
         {
@@ -2663,7 +2663,7 @@
         "network"
       ],
       "institutionCode": "7007346",
-      "contactPhone": "",
+      "contactPhone": "053-580-6150",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920113&bidPbancOrd=000",
       "documents": [
         {
@@ -2698,7 +2698,7 @@
         "laptop"
       ],
       "institutionCode": "7006033",
-      "contactPhone": "",
+      "contactPhone": "070-4056-6758",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917049&bidPbancOrd=000",
       "documents": [
         {
@@ -2741,7 +2741,7 @@
         "network"
       ],
       "institutionCode": "7000463",
-      "contactPhone": "",
+      "contactPhone": "070-4056-6535",
       "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01912045&bidPbancOrd=000",
       "documents": [
         {
