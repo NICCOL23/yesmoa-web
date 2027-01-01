@@ -34,7 +34,7 @@ async function onbid(call,previous,now,cache){
   const fingerprint=JSON.stringify(n),old=cache[id],same=old?.fingerprint===fingerprint;let list,verified;
   // Current headers must still agree. Preserve the actual detail verification time.
   if(same&&now-old.checkedAt<(old.negative?6*3600000:30*60000)){list=old.items;verified=old.checkedAt}
-  else if(inspected>=12||Date.now()-started>150000){pending++;continue}
+  else if(inspected>=200||Date.now()-started>300000){pending++;continue}
   else{inspected++;cache.__cursor=id;try{list=await pages(call,'https://apis.data.go.kr/B010003/OnbidPbancCltrDtlSrvc2/getPbancCltrInf2',{resultType:'json',pbancMngNo:id});verified=Date.now();cache[id]={fingerprint,checkedAt:verified,negative:!list.some(i=>policy.related(i.onbidCltrNm)),items:list}}catch(e){errors++;pending++;console.warn('onbid detail '+id+' deferred: '+e.message);continue}}
   for(const i of list){const v=onbidRow(n,i,now);if(v){v.verifiedAt=kst(verified);out.push(v)}}
  }
