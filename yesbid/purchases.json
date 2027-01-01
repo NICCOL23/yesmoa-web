@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01 23:41",
+  "checkedAt": "2027-01-02 00:47",
   "recheckCursor": 0,
   "recheckedCount": 67,
   "verification": {
@@ -9,8 +9,8 @@
   },
   "collection": {
     "status": "completed",
-    "startedAt": "2027-01-01 21:45",
-    "checkedAt": "2027-01-01 23:41",
+    "startedAt": "2027-01-02 00:47",
+    "checkedAt": "2027-01-02 00:47",
     "searchCompleted": 30,
     "searchTotal": 30,
     "rechecked": 67,
@@ -48,6 +48,8 @@
         "network"
       ],
       "institutionCode": "7002476",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931498&bidPbancOrd=001",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -85,6 +87,8 @@
         "software"
       ],
       "institutionCode": "1210000",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931589&bidPbancOrd=000",
       "documents": [],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": true,
@@ -109,6 +113,8 @@
         "software"
       ],
       "institutionCode": "1210000",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931582&bidPbancOrd=000",
       "documents": [],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": true,
@@ -133,6 +139,8 @@
         "pc"
       ],
       "institutionCode": "7002329",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931779&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931779&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -171,6 +179,8 @@
         "network"
       ],
       "institutionCode": "Z060088",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932450&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932450&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -208,6 +218,8 @@
         "software"
       ],
       "institutionCode": "Z017161",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931391&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931391&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -246,6 +258,8 @@
         "supplies"
       ],
       "institutionCode": "Z003969",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931974&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931974&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -284,6 +298,8 @@
         "network"
       ],
       "institutionCode": "7007813",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932234&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932234&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -322,6 +338,8 @@
         "network"
       ],
       "institutionCode": "Z010161",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931521&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931521&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -359,6 +377,8 @@
         "network"
       ],
       "institutionCode": "Z015413",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931756&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931756&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -396,6 +416,8 @@
         "network"
       ],
       "institutionCode": "Z010741",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926689&bidPbancOrd=001",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -434,6 +456,8 @@
         "software"
       ],
       "institutionCode": "7000463",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01932073&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932073&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -471,6 +495,8 @@
         "software"
       ],
       "institutionCode": "7003452",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930392&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930392&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -512,6 +538,8 @@
         "parts"
       ],
       "institutionCode": "C135546",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929648&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929648&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -554,6 +582,8 @@
         "network"
       ],
       "institutionCode": "C015580",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930518&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930518&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -603,6 +633,8 @@
         "network"
       ],
       "institutionCode": "Z017878",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930991&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930991&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -644,6 +676,8 @@
         "network"
       ],
       "institutionCode": "Z017878",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931008&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931008&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -685,6 +719,8 @@
         "network"
       ],
       "institutionCode": "Z017878",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931020&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931020&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -726,6 +762,8 @@
         "laptop"
       ],
       "institutionCode": "7002261",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929856&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929856&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -764,6 +802,8 @@
         "network"
       ],
       "institutionCode": "7002261",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929843&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929843&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -801,6 +841,8 @@
         "software"
       ],
       "institutionCode": "C100208",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929424&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929424&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
@@ -838,6 +880,8 @@
         "supplies"
       ],
       "institutionCode": "9740794",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929577&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929577&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -884,6 +928,8 @@
         "monitor"
       ],
       "institutionCode": "7008146",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930454&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930454&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -929,6 +975,8 @@
         "laptop"
       ],
       "institutionCode": "7008143",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929603&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929603&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -967,6 +1015,8 @@
         "monitor"
       ],
       "institutionCode": "7002109",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931255&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931255&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1004,6 +1054,8 @@
         "pc"
       ],
       "institutionCode": "7002109",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931244&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931244&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
@@ -1042,6 +1094,8 @@
         "supplies"
       ],
       "institutionCode": "ZZ99999",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=20170829903&bidPbancOrd=007",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20170829903&bidPbancOrd=007&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1071,6 +1125,8 @@
         "software"
       ],
       "institutionCode": "ZZ99999",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R25BK01244337&bidPbancOrd=003",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R25BK01244337&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1101,6 +1157,8 @@
         "network"
       ],
       "institutionCode": "C697000",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929248&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929248&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1151,6 +1209,8 @@
         "network"
       ],
       "institutionCode": "7007822",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929306&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929306&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1192,6 +1252,8 @@
         "network"
       ],
       "institutionCode": "7008297",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925670&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925670&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1229,6 +1291,8 @@
         "touch"
       ],
       "institutionCode": "7003481",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922478&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922478&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1283,6 +1347,8 @@
         "network"
       ],
       "institutionCode": "9710000",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928927&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928927&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1333,6 +1399,8 @@
         "parts"
       ],
       "institutionCode": "7007822",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929386&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929386&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1375,6 +1443,8 @@
         "supplies"
       ],
       "institutionCode": "9710000",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929109&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929109&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1421,6 +1491,8 @@
         "network"
       ],
       "institutionCode": "B350021",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927358&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927358&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1463,6 +1535,8 @@
         "network"
       ],
       "institutionCode": "C015350",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929008&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929008&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1501,6 +1575,8 @@
         "network"
       ],
       "institutionCode": "B550935",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927542&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927542&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1538,6 +1614,8 @@
         "pc"
       ],
       "institutionCode": "Z028543",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928341&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928341&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1572,6 +1650,8 @@
         "parts"
       ],
       "institutionCode": "B550935",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928459&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928459&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1609,6 +1689,8 @@
         "software"
       ],
       "institutionCode": "7004123",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915598&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915598&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1646,6 +1728,8 @@
         "software"
       ],
       "institutionCode": "7008143",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927989&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927989&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1683,6 +1767,8 @@
         "network"
       ],
       "institutionCode": "Z010161",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927323&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927323&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1720,6 +1806,8 @@
         "pc"
       ],
       "institutionCode": "7310093",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927166&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1765,6 +1853,8 @@
         "software"
       ],
       "institutionCode": "B350021",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926074&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926074&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1807,6 +1897,8 @@
         "software"
       ],
       "institutionCode": "9010151",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925570&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925570&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1852,6 +1944,8 @@
         "software"
       ],
       "institutionCode": "7240144",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926369&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926369&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1890,6 +1984,8 @@
         "software"
       ],
       "institutionCode": "7004123",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926879&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926879&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1927,6 +2023,8 @@
         "network"
       ],
       "institutionCode": "7004123",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926661&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926661&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -1964,6 +2062,8 @@
         "network"
       ],
       "institutionCode": "Z062245",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924869&bidPbancOrd=001",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2001,6 +2101,8 @@
         "supplies"
       ],
       "institutionCode": "9710000",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927014&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927014&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2046,6 +2148,8 @@
         "pc"
       ],
       "institutionCode": "Z001345",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926516&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926516&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2087,6 +2191,8 @@
         "software"
       ],
       "institutionCode": "Z001337",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925985&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925985&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2129,6 +2235,8 @@
         "network"
       ],
       "institutionCode": "C100208",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906388&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906388&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2171,6 +2279,8 @@
         "network"
       ],
       "institutionCode": "ZT01938",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925115&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925115&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2204,6 +2314,8 @@
         "network"
       ],
       "institutionCode": "Z010652",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923927&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923927&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2249,6 +2361,8 @@
         "laptop"
       ],
       "institutionCode": "C661000",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01923253&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923253&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2290,6 +2404,8 @@
         "software"
       ],
       "institutionCode": "7000974",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924022&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924022&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2331,6 +2447,8 @@
         "software"
       ],
       "institutionCode": "7007844",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924495&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924495&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2361,6 +2479,8 @@
         "network"
       ],
       "institutionCode": "C100208",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922092&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922092&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2395,6 +2515,8 @@
         "network"
       ],
       "institutionCode": "Z009998",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920138&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920138&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2428,6 +2550,8 @@
         "pc"
       ],
       "institutionCode": "Z010622",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919393&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919393&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2465,6 +2589,8 @@
         "software"
       ],
       "institutionCode": "C015350",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917189&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917189&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2502,6 +2628,8 @@
         "network"
       ],
       "institutionCode": "B550234",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922704&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922704&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2535,6 +2663,8 @@
         "network"
       ],
       "institutionCode": "7007346",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920113&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920113&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2568,6 +2698,8 @@
         "laptop"
       ],
       "institutionCode": "7006033",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917049&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917049&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
@@ -2609,6 +2741,8 @@
         "network"
       ],
       "institutionCode": "7000463",
+      "contactPhone": "",
+      "contactPhoneSource": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01912045&bidPbancOrd=000",
       "documents": [
         {
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912045&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",

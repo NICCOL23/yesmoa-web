@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01 23:41",
+  "checkedAt": "2027-01-02 00:47",
   "collection": {
     "status": "completed",
-    "startedAt": "2027-01-01 21:45",
-    "checkedAt": "2027-01-01 23:41",
+    "startedAt": "2027-01-02 00:47",
+    "checkedAt": "2027-01-02 00:47",
     "searchCompleted": 30,
     "searchTotal": 30,
     "rechecked": 67,
@@ -12,7 +12,7 @@
     "unverifiedCount": 0,
     "apiCalls": 97,
     "confirmedCount": 67,
-    "lastSuccessAt": "2027-01-01 23:41"
+    "lastSuccessAt": "2027-01-02 00:47"
   },
   "location": {
     "status": "partial",
