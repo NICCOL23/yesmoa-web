@@ -4,11 +4,77 @@
   "checkedAt": null,
   "sources": {
     "g2b": {
-      "checkedAt": "2027-01-02 08:26",
+      "checkedAt": "2027-01-02 08:41",
       "status": "completed",
       "count": 0
+    },
+    "onbid": {
+      "status": "partial",
+      "attemptedAt": "2027-01-02 08:40",
+      "confirmed": 3,
+      "pending": 175,
+      "errors": 0,
+      "detailRequests": 12
     }
   },
-  "notices": [],
+  "notices": [
+    {
+      "id": "onbid:202612-47292-00:2026-1200-072287",
+      "domain": "scrap-metal",
+      "source": "onbid",
+      "noticeId": "202612-47292-00",
+      "itemNumber": "2026-1200-072287",
+      "title": "부산영락공원 제3영락원 리모델링 공사 발생 고재(알루미늄 샤시 및 기계철)",
+      "items": "부산영락공원 제3영락원 리모델링 공사 발생 고재(알루미늄 샤시 및 기계철)",
+      "organization": "부산시설공단",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-04 16:00",
+      "locationAddress": "부산광역시 금정구 두구동 1494-1",
+      "region": "부산",
+      "regionBasis": "asset-address",
+      "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920929&pbctNo=10134670",
+      "disposition": "sale",
+      "cancelled": false,
+      "verifiedAt": "2027-01-02 08:40"
+    },
+    {
+      "id": "onbid:202612-47844-00:2026-1200-072160",
+      "domain": "scrap-metal",
+      "source": "onbid",
+      "noticeId": "202612-47844-00",
+      "itemNumber": "2026-1200-072160",
+      "title": " 비철금속(잡철) ",
+      "items": " 비철금속(잡철) ",
+      "organization": "춘천도시공사",
+      "publishedAt": "2026-12-30",
+      "deadline": "2027-01-04 16:00",
+      "locationAddress": "강원특별자치도 춘천시 신동면 혈동리 548-7 춘천시환경공원 내 춘천도시공사 환경사업부",
+      "region": "강원",
+      "regionBasis": "asset-address",
+      "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921437&pbctNo=10135871",
+      "disposition": "sale",
+      "cancelled": false,
+      "verifiedAt": "2027-01-02 08:40"
+    },
+    {
+      "id": "onbid:202612-47714-00:2026-1200-072844",
+      "domain": "scrap-metal",
+      "source": "onbid",
+      "noticeId": "202612-47714-00",
+      "itemNumber": "2026-1200-072844",
+      "title": "상주시 폐기물매립시설 확장공사 막구조물 철거 관련 고재",
+      "items": "상주시 폐기물매립시설 확장공사 막구조물 철거 관련 고재",
+      "organization": "상주시",
+      "publishedAt": "2026-12-30",
+      "deadline": "2027-01-08 17:00",
+      "locationAddress": "경상북도 상주시 중동면 죽암리 189",
+      "region": "경북",
+      "regionBasis": "asset-address",
+      "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921307&pbctNo=10135471",
+      "disposition": "sale",
+      "cancelled": false,
+      "verifiedAt": "2027-01-02 08:40"
+    }
+  ],
   "collectionStatus": "partial"
 }
