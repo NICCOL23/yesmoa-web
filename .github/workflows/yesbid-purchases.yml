@@ -3,6 +3,8 @@ name: YESBID purchase notice collection
   workflow_dispatch:
   schedule:
     - cron: '15 23,0-9 * * *'
+    # Temporary Jan 1 recovery check; remove after observing schedule execution.
+    - cron: '25 9 1 1 *'
 permissions:
   contents: write
 concurrency:
