@@ -1,0 +1,58 @@
+name: YESBID scrap metal collection
+'on':
+  workflow_dispatch:
+  schedule:
+    - cron: '20 23,0-9 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: yesbid-scrap-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/cache/restore@v4
+        with:
+          path: yesbid-scrap/cache.json
+          key: yesbid-scrap-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: yesbid-scrap-cache-
+      - name: Test isolated scrap collector
+        run: node --test yesbid-scrap/collector.test.cjs
+      - name: Collect official scrap metal notices
+        id: collect
+        continue-on-error: true
+        env:
+          ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
+          G2B_SERVICE_KEY: ${{ secrets.G2B_SERVICE_KEY }}
+        run: node yesbid-scrap/collector.cjs
+      - name: Publish scrap feed only
+        run: |
+          git add -- yesbid-scrap/notices.json yesbid-scrap/status.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update isolated scrap metal feed'
+            for attempt in 1 2 3; do
+              git fetch origin yesbid-notice-feed
+              git rebase origin/yesbid-notice-feed
+              if git push origin HEAD:yesbid-notice-feed; then break; fi
+              if [ "$attempt" -eq 3 ]; then exit 1; fi
+              sleep $((attempt * 2))
+            done
+          fi
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: yesbid-scrap/cache.json
+          key: yesbid-scrap-cache-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Report collection failures
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
