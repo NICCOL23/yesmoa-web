@@ -21,7 +21,7 @@ function apiDate(v,dayOnly=false){
   s=s.slice(0,dayOnly?10:16);date(s,dayOnly);return s;
 }
 function responseItems(raw){
-  const r=raw.response??raw;
+  const r=raw.response??raw['nkoneps.com.response.ResponseError']??raw;
   if(String(r.header?.resultCode)!=='00')throw Error('API response code '+String(r.header?.resultCode??'missing'));
   const b=r.body;
   if(!b||!Number.isSafeInteger(Number(b.totalCount))||Number(b.totalCount)<0)throw Error('Missing count');
@@ -166,4 +166,3 @@ async function run(){
 }
 if(require.main===module)run().catch(()=>{console.error('Collector failed; existing feed retained');process.exitCode=1;});
 module.exports={apiDate,responseItems,client,mergeBoard,onbid,g2b,run,computerItem};
-
