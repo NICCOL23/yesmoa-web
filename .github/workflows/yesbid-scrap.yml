@@ -28,7 +28,7 @@ jobs:
       - name: Skip if this run already completed
         id: existing
         run: |
-          node -e "const fs=require('fs'),s=JSON.parse(fs.readFileSync('yesbid-scrap/status.json','utf8'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'already='+(s.runId===process.env.GITHUB_RUN_ID&&s.status==='completed')+'\n')"
+          node -e "const fs=require('fs'),s=JSON.parse(fs.readFileSync('yesbid-scrap/status.json','utf8'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'already='+(s.runId===process.env.GITHUB_RUN_ID&&s.runAttempt===process.env.GITHUB_RUN_ATTEMPT&&s.status==='completed')+'\n')"
       - uses: actions/setup-node@v4
         if: steps.existing.outputs.already != 'true'
         with:
@@ -88,4 +88,4 @@ jobs:
           ref: yesbid-notice-feed
       - name: Require successful API collection from this run
         run: |
-          node -e "const fs=require('fs'),s=JSON.parse(fs.readFileSync('yesbid-scrap/status.json','utf8')),f=JSON.parse(fs.readFileSync('yesbid-scrap/notices.json','utf8'));require('./yesbid-scrap/policy.cjs').validate(f);if(s.runId!==process.env.GITHUB_RUN_ID||s.status!=='completed'||!f.checkedAt||s.sources.onbid.status!=='completed'||s.sources.g2b.status!=='completed')throw Error('No complete API collection was published by this run');console.log('Verified '+f.notices.length+' active metal lots; '+f.checkedAt)"
+          node -e "const fs=require('fs'),s=JSON.parse(fs.readFileSync('yesbid-scrap/status.json','utf8')),f=JSON.parse(fs.readFileSync('yesbid-scrap/notices.json','utf8'));require('./yesbid-scrap/policy.cjs').validate(f);if(s.runId!==process.env.GITHUB_RUN_ID||s.runAttempt!==process.env.GITHUB_RUN_ATTEMPT||s.status!=='completed'||!f.checkedAt||s.sources.onbid.status!=='completed'||s.sources.g2b.status!=='completed')throw Error('No complete API collection was published by this run');console.log('Verified '+f.notices.length+' active metal lots; '+f.checkedAt)"
