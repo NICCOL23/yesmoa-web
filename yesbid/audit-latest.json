@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T10:30:36.357Z",
+  "checkedAt": "2027-01-01T13:05:34.287Z",
   "trigger": "schedule",
   "checks": [
     {
@@ -7,8 +7,7 @@
       "width": 1280,
       "pageCounts": [
         10,
-        10,
-        7
+        9
       ],
       "duplicates": 0,
       "refreshPagePreserved": true
@@ -18,53 +17,52 @@
       "width": 390,
       "pageCounts": [
         10,
-        10,
-        7
+        9
       ],
       "duplicates": 0,
       "refreshPagePreserved": true
     }
   ],
   "errors": [
-    "location: blocked",
+    "schedule: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'failure'\n- 'success'\n",
+    "collection: failed",
+    "location: partial",
     "website: live 1280: page.waitForFunction: Timeout 75000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
   ],
   "collectionRun": {
-    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51930737939",
+    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/53140363029",
     "status": "completed",
-    "conclusion": "success",
-    "createdAt": "2026-12-26T09:51:37Z"
+    "conclusion": "failure",
+    "createdAt": "2027-01-01T12:45:28Z"
   },
-  "feedCheckedAt": "2026-12-26 18:52",
+  "feedCheckedAt": "2027-01-01 18:28",
   "sections": {
     "schedule": {
-      "status": "completed",
-      "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/51930737939",
-      "conclusion": "success",
-      "createdAt": "2026-12-26T09:51:37Z"
+      "status": "failed",
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'failure'\n- 'success'\n"
     },
     "collection": {
-      "status": "completed",
-      "checkedAt": "2026-12-26 18:52",
-      "lastSuccessAt": "2026-12-26 18:52",
-      "feedCheckedAt": "2026-12-26 18:52",
-      "count": 75,
+      "status": "failed",
+      "checkedAt": "2027-01-01 21:47",
+      "lastSuccessAt": "2027-01-01 18:28",
+      "feedCheckedAt": "2027-01-01 18:28",
+      "count": 67,
       "unverifiedCount": 0
     },
     "location": {
-      "status": "blocked",
-      "checkedAt": "2026-12-26 18:52",
-      "lastSuccessAt": null,
-      "lookups": 1,
-      "unavailable": true,
-      "errorCode": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
-      "verified": 0,
-      "total": 75
+      "status": "partial",
+      "checkedAt": "2027-01-01 18:28",
+      "lastSuccessAt": "2027-01-01 18:28",
+      "lookups": 77,
+      "unavailable": false,
+      "errorCode": null,
+      "verified": 65,
+      "total": 67
     },
     "website": {
       "status": "failed",
       "error": "live 1280: page.waitForFunction: Timeout 75000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
     }
   },
-  "status": "partial"
+  "status": "failed"
 }
