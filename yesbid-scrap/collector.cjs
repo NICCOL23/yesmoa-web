@@ -29,12 +29,13 @@ async function onbid(call,previous,now,cache){
  const out=[],known=new Set(previous.filter(n=>policy.active(n,now)).map(n=>n.noticeId));let inspected=0,errors=0,pending=0;const started=Date.now();
  const candidates=rows.filter(n=>String(n.pbancKindCd)!=='0005'&&(policy.related(n.onbidPbancNm)||/불용|폐자재|폐자원|잡품|재활용|폐기물|철거|발생품/.test(String(n.onbidPbancNm||''))||known.has(String(n.pbancMngNo))));
  candidates.sort((a,b)=>Number(policy.related(b.onbidPbancNm))-Number(policy.related(a.onbidPbancNm))||String(a.pbancMngNo).localeCompare(String(b.pbancMngNo)));
+ const cursor=candidates.findIndex(n=>String(n.pbancMngNo)===cache.__cursor);if(cursor>=0)candidates.push(...candidates.splice(0,cursor+1));
  for(const n of candidates){const id=String(n.pbancMngNo||'');if(!id)throw Error('Onbid notice ID missing');
   const fingerprint=JSON.stringify(n),old=cache[id],same=old?.fingerprint===fingerprint;let list,verified;
   // Current headers must still agree. Preserve the actual detail verification time.
   if(same&&now-old.checkedAt<(old.negative?6*3600000:30*60000)){list=old.items;verified=old.checkedAt}
   else if(inspected>=12||Date.now()-started>150000){pending++;continue}
-  else{inspected++;try{list=await pages(call,'https://apis.data.go.kr/B010003/OnbidPbancCltrDtlSrvc2/getPbancCltrInf2',{resultType:'json',pbancMngNo:id});verified=Date.now();cache[id]={fingerprint,checkedAt:verified,negative:!list.some(i=>policy.related(i.onbidCltrNm)),items:list}}catch(e){errors++;pending++;console.warn('onbid detail '+id+' deferred: '+e.message);continue}}
+  else{inspected++;cache.__cursor=id;try{list=await pages(call,'https://apis.data.go.kr/B010003/OnbidPbancCltrDtlSrvc2/getPbancCltrInf2',{resultType:'json',pbancMngNo:id});verified=Date.now();cache[id]={fingerprint,checkedAt:verified,negative:!list.some(i=>policy.related(i.onbidCltrNm)),items:list}}catch(e){errors++;pending++;console.warn('onbid detail '+id+' deferred: '+e.message);continue}}
   for(const i of list){const v=onbidRow(n,i,now);if(v){v.verifiedAt=kst(verified);out.push(v)}}
  }
  console.log('onbid: '+rows.length+' headers; '+inspected+' detail requests; '+out.length+' active metal lots; '+pending+' pending');
