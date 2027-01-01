@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26 18:52",
+  "checkedAt": "2027-01-01 17:48",
   "collection": {
     "status": "completed",
-    "startedAt": "2026-12-26 18:51",
-    "checkedAt": "2026-12-26 18:52",
+    "startedAt": "2027-01-01 17:48",
+    "checkedAt": "2027-01-01 17:48",
     "searchCompleted": 30,
     "searchTotal": 30,
-    "rechecked": 75,
-    "recheckTotal": 75,
+    "rechecked": 13,
+    "recheckTotal": 13,
     "unverifiedCount": 0,
-    "apiCalls": 106,
-    "confirmedCount": 75,
-    "lastSuccessAt": "2026-12-26 18:52"
+    "apiCalls": 44,
+    "confirmedCount": 67,
+    "lastSuccessAt": "2027-01-01 17:48"
   },
   "location": {
     "status": "blocked",
-    "checkedAt": "2026-12-26 18:52",
+    "checkedAt": "2027-01-01 17:48",
     "lastSuccessAt": null,
     "lookups": 1,
     "unavailable": true,
     "errorCode": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR",
     "verified": 0,
-    "total": 75
+    "total": 67
   }
 }
