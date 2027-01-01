@@ -2,6 +2,13 @@
   "schemaVersion": 1,
   "domain": "scrap-metal",
   "checkedAt": null,
-  "sources": {},
-  "notices": []
+  "sources": {
+    "g2b": {
+      "checkedAt": "2027-01-02 08:10",
+      "status": "completed",
+      "count": 0
+    }
+  },
+  "notices": [],
+  "collectionStatus": "partial"
 }
