@@ -118,7 +118,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -262,7 +262,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -301,7 +301,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "89e44618502938aed1e04ba79b0089f3e2a52d4c5eda85c7c4de7ef5ef874514",
         "version": "seafood-conditions-v1"
       }
@@ -385,7 +385,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -471,7 +471,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -504,7 +504,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "d45ba2b56adf98a0d523e6880ae6e21e999e0b3bc69a9be6e8fd112201cc466f",
         "version": "seafood-conditions-v1"
       }
@@ -577,7 +577,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -617,7 +617,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 3,
         "read": 3,
         "status": "all-readable-text",
@@ -644,7 +644,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "83554f07875789906128b59ded53ac7320761f1c54c102034c9da5da1dfa2704",
         "version": "seafood-conditions-v1"
       }
@@ -736,7 +736,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 2,
         "disability": [],
@@ -798,7 +798,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -837,7 +837,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "3833119d100f25007aea8350a33733b4f28aa8d3239ab685fe4fe74a586463f8",
         "version": "seafood-conditions-v1"
       }
@@ -930,7 +930,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -1050,7 +1050,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -1089,7 +1089,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "426406e1e03cedea3ad3228f5d6406c25296bea25f242f2a767572b157f1651b",
         "version": "seafood-conditions-v1"
       }
@@ -1182,7 +1182,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -1262,7 +1262,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -1301,7 +1301,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "f9a7976207689a497855faf7cdfdcd063ac91e505550641eda828defa453ab86",
         "version": "seafood-conditions-v1"
       }
@@ -1384,7 +1384,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -1536,7 +1536,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -1569,7 +1569,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "07162dd1690053f8d24ccc2712bcf62cfaea66af4b5b1498962d7c013dbc8476",
         "version": "seafood-conditions-v1"
       }
@@ -1642,7 +1642,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 2,
         "disability": [],
@@ -1738,7 +1738,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 3,
         "read": 3,
         "status": "all-readable-text",
@@ -1765,7 +1765,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "7d375fd6b96d0c790d6f8447d3cdf7d20a0921d2ecfb363185ae76dc8822c8a2",
         "version": "seafood-conditions-v1"
       }
@@ -1868,7 +1868,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -1948,7 +1948,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 6,
         "read": 6,
         "status": "all-readable-text",
@@ -1993,7 +1993,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "6b26067df916ea18ecaffe98e5fb059ad6018e081306d0c0839d226fee4fcbd7",
         "version": "seafood-conditions-v1"
       }
@@ -2072,7 +2072,7 @@
       "institutionRegion": "경기",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -2185,7 +2185,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 3,
         "read": 2,
         "status": "partial",
@@ -2211,10 +2211,37 @@
         ]
       },
       "conditionCollection": {
-        "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "status": "partial",
+        "attemptedAt": "2027-01-02T09:04:39.560Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "920e93d432842153fc16af47e5a5fbd962e6faab2605cf353b87929e2b7f4fe0",
         "version": "seafood-conditions-v1"
+      },
+      "attachmentReviewAttempt": {
+        "checkedAt": "2027-01-02T09:04:39.560Z",
+        "total": 3,
+        "read": 2,
+        "status": "partial",
+        "files": [
+          {
+            "name": "안성시장애인복지관 2027 단가 견적표 (1).xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920972&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "안성시장애인복지관 2027년 식자재 납품업체 선정 입찰 공고 (1).hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920972&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "안성시장애인복지관 2027년 식자재 납품업체 선정 입찰 공고 (1).pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920972&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "unreadable",
+            "scope": "school-condition"
+          }
+        ]
       }
     },
     {
@@ -2304,7 +2331,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [
@@ -2433,7 +2460,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 5,
         "read": 4,
         "status": "partial",
@@ -2471,10 +2498,49 @@
         ]
       },
       "conditionCollection": {
-        "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "status": "partial",
+        "attemptedAt": "2027-01-02T09:04:39.560Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "df4089e8adf37d008019add4c62a72b0e491a9aada07df4ec0815f78ef2cba6f",
         "version": "seafood-conditions-v1"
+      },
+      "attachmentReviewAttempt": {
+        "checkedAt": "2027-01-02T09:04:39.560Z",
+        "total": 5,
+        "read": 4,
+        "status": "partial",
+        "files": [
+          {
+            "name": "2027년 제주소년원 학생급식 부식류 구매 입찰 공고(변환용).pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925997&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "unreadable",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 제주소년원 학생급식 부식류 구매 입찰 공고.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925997&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 제주소년원 학생급식 부식류 구매계약 특수조건.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925997&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 제주소년원 학생급식 부식류 납품기준.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925997&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "2027년 제주소년원 학생식당 부식류 입찰 식품규격서 및 기초단가금액(공고용).xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925997&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
       }
     },
     {
@@ -2555,7 +2621,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -2659,7 +2725,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -2692,7 +2758,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "0d155b7f18c2d9a6d5fb7fbc40ec4ba9e3b244948289f93570fed088e4f55e49",
         "version": "seafood-conditions-v1"
       }
@@ -2785,7 +2851,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -2880,7 +2946,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 5,
         "read": 4,
         "status": "partial",
@@ -2918,10 +2984,49 @@
         ]
       },
       "conditionCollection": {
-        "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "status": "partial",
+        "attemptedAt": "2027-01-02T09:04:39.560Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "1ffe790876e69362b5fd30446d547cb26ea48667ababf30132d8a1a9949f3a3b",
         "version": "seafood-conditions-v1"
+      },
+      "attachmentReviewAttempt": {
+        "checkedAt": "2027-01-02T09:04:39.560Z",
+        "total": 5,
+        "read": 4,
+        "status": "partial",
+        "files": [
+          {
+            "name": "01. 2027 서울경찰청어린이집 식자재 납품업체 선정 공고.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925965&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "02. 2027 서울경찰청어린이집 식자재 납품업체 선정입찰 참가신청서 및 심사기준표.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925965&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "03. 2027 서울경찰청어린이집 물품구매 특수조건.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925965&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "04. 2027 서울경찰청어린이집 식자재 규격서.xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925965&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "unreadable",
+            "scope": "other"
+          },
+          {
+            "name": "01. 2027 서울경찰청어린이집 식자재 납품업체 선정 공고.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925965&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
       }
     },
     {
@@ -3012,7 +3117,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -3106,7 +3211,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -3145,7 +3250,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "01df7c1acf569989d691105745a49f43460f5a9c50a5cf4fd77c4a19075cdb0f",
         "version": "seafood-conditions-v1"
       }
@@ -3228,7 +3333,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 2,
         "disability": [],
@@ -3340,7 +3445,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -3373,7 +3478,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "86cf34f0214601f5a25eb878d32b3cd710d53fea5788e6a7bbecae0a9a767f18",
         "version": "seafood-conditions-v1"
       }
@@ -3446,7 +3551,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 2,
         "disability": [],
@@ -3550,7 +3655,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "total": 3,
         "read": 3,
         "status": "all-readable-text",
@@ -3577,7 +3682,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
+        "checkedAt": "2027-01-02T09:04:39.560Z",
         "fingerprint": "7a91271eff7e61b996e69d2ac6f4b586ebad3c2f04da2b467df95e64414ea367",
         "version": "seafood-conditions-v1"
       }
@@ -6694,5 +6799,18 @@
         "version": "seafood-conditions-v1"
       }
     }
-  ]
+  ],
+  "conditionsCheckedAt": "2027-01-02T09:04:39.560Z",
+  "conditionCollection": {
+    "at": "2027-01-02T09:04:39.560Z",
+    "run": {
+      "id": "53275953104",
+      "event": "workflow_run"
+    },
+    "reviewed": 16,
+    "failed": 0,
+    "pending": 46,
+    "reused": 32,
+    "partial": 3
+  }
 }
