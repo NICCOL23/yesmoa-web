@@ -27,87 +27,67 @@
     "candidates": 71,
     "documentsProcessed": 60,
     "pending": 11,
-    "unconfirmedScope": 18
+    "unconfirmedScope": 18,
+    "postCollectionExclusions": [
+      {
+        "id": "R26BK01914783-000",
+        "title": "2027. 1학기 오송초등학교 위탁급식(도시락)납품업체 선정 입찰 공고(규격가격동시입찰)",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01925531-001",
+        "title": "2027년 홍성교도소서산지소 식자재(김치류) 구매",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01929142-000",
+        "title": "2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01929150-000",
+        "title": "2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01928217-000",
+        "title": "2026년 수산식품 가공설비 지원사업(새우탈각기)(계약대행)",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01909215-000",
+        "title": "금천초등학교 위탁급식(도시락) 납품업체 선정 입찰 공고[2단계(규격.가격 동시)]",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01908783-000",
+        "title": "2027학년도 대전중앙초등학교 위탁급식(도시락) 납품업체 선정 공고",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01915537-000",
+        "title": "2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정을 위한 2단계(규격·가격 동시) 입찰 공고",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01916594-000",
+        "title": "2027학년도 금양중학교 운반위탁급식(벌크식) 납품업체 선정 입찰 공고",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01925496-001",
+        "title": "2027학년도 진해중앙고등학교 위탁급식(도시락)납품업체선정 2단계(규격,가격동시)입찰 변경공고",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      },
+      {
+        "id": "R26BK01925173-000",
+        "title": "한솔초등학교 급식실 현대화에 따른 위탁급식(도시락) 납품업체 선정",
+        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
+      }
+    ],
+    "policy": "raw-food-v2"
   },
   "notices": [
-    {
-      "id": "R26BK01914783-000",
-      "number": "R26BK01914783",
-      "order": "000",
-      "title": "2027. 1학기 오송초등학교 위탁급식(도시락)납품업체 선정 입찰 공고(규격가격동시입찰)",
-      "organization": "충청북도교육청 충청북도청주교육지원청 오송초등학교",
-      "institutionCode": "8011337",
-      "publishedAt": "2026-12-22",
-      "deadline": "2027-01-04 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914783&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "supplier",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914783&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "2027. 1학기 오송초 위탁급식 납품업체선정 입찰 공고문.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914783&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "2027. 1학기 위탁급식 납품업체선정 제안요청서(오송초).hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914783&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "2027. 위탁 급식 구매계약 특수조건(오송초, 1학기).hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914783&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "2027. 1학기 오송초 위탁급식 납품업체선정 입찰 공고문.pdf"
-        }
-      ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "",
-      "items": "[1^5019270101^신선도시락] · 신선도시락",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "재료를 사용하여야 한다. 라. “본교 학교급식 식재료의 품질관리기준”에 근거하여 납품 - 농산물: 국내산 사용 원칙(시기에 따라 국내산 품목이 생산되지 않을 경우 수입산 사용) - 수산물: 국내산 사용 원칙(국내산 불가한 제품은 수입산을 사용하되, 일본산은 사용 금지) - 축산물: 소고기(한우2등급이상), 돼지(국내산2등급이상), 닭고기(국내산, HACCP인증, 1등급",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914783&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
-        "reports": [
-          {
-            "name": "2027. 1학기 오송초 위탁급식 납품업체선정 입찰 공고문.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914783&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 12410
-          },
-          {
-            "name": "2027. 1학기 위탁급식 납품업체선정 제안요청서(오송초).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914783&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 27023
-          },
-          {
-            "name": "2027. 위탁 급식 구매계약 특수조건(오송초, 1학기).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914783&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 12807
-          },
-          {
-            "name": "2027. 1학기 오송초 위탁급식 납품업체선정 입찰 공고문.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914783&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 12075
-          }
-        ],
-        "complete": true
-      }
-    },
     {
       "id": "R26BK01916036-000",
       "number": "R26BK01916036",
@@ -743,93 +723,6 @@
       }
     },
     {
-      "id": "R26BK01925531-001",
-      "number": "R26BK01925531",
-      "order": "001",
-      "title": "2027년 홍성교도소서산지소 식자재(김치류) 구매",
-      "organization": "법무부 대전지방교정청 홍성교도소 서산지소",
-      "institutionCode": "1271507",
-      "publishedAt": "2026-12-28",
-      "deadline": "2027-01-05 12:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925531&bidPbancOrd=001",
-      "source": "g2b",
-      "kind": "bid",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "2027년 식자재(김치류) 구매 입찰 공고.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "2027년 식자재(김치류) 구매 입찰 공고.pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "2027년 식자재(김치류) 구매 입찰  규격서 및 기초가.xlsx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "2027년 식자재(김치류) 구매 입찰 식품 단가계약 특수조건.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=5&prcmBsneSeCd=01",
-          "name": "2027년 식자재(김치류) 구매 입찰 식품별 납품 기준.hwpx"
-        }
-      ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "",
-      "items": "[1^5046700101^배추김치] · 배추김치",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "견적을 받은 평균 가격을 기준으로 상호 협의하여 결정한다. ③ 양파 껍질 및 마른고추 꼭지 제거 등 추가로 전 처리가 필요한 품목은 25% 범위 내에서 상호 협의하여 가산할 수 있다. 나. 수산물 ① 식품은 물기, 포장 등을 제거한 실 중량을 납품하여야 하며, 냉동은 규격상 중량과 해동 시의 중량이 동일하여야 한다. ② 생선 손질법 중 '배갈라 토막'과 '토막'는 생선의 가운데 뼈는",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=5&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
-        "reports": [
-          {
-            "name": "2027년 식자재(김치류) 구매 입찰 공고.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 9637
-          },
-          {
-            "name": "2027년 식자재(김치류) 구매 입찰 공고.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 9948
-          },
-          {
-            "name": "2027년 식자재(김치류) 구매 입찰  규격서 및 기초가.xlsx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "unreadable"
-          },
-          {
-            "name": "2027년 식자재(김치류) 구매 입찰 식품 단가계약 특수조건.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 6633
-          },
-          {
-            "name": "2027년 식자재(김치류) 구매 입찰 식품별 납품 기준.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925531&bidPbancOrd=001&fileType=&fileSeq=5&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 4588
-          }
-        ],
-        "complete": false
-      }
-    },
-    {
       "id": "R26BK01925997-000",
       "number": "R26BK01925997",
       "order": "000",
@@ -916,236 +809,6 @@
       }
     },
     {
-      "id": "R26BK01929142-000",
-      "number": "R26BK01929142",
-      "order": "000",
-      "title": "2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행",
-      "organization": "전남광주통합특별시 영광군",
-      "institutionCode": "5890000",
-      "publishedAt": "2026-12-29",
-      "deadline": "2027-01-05 17:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929142&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "quote",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929142&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929142&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행.pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929142&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "2026년 시방서 및 규격서(해림참바다) .hwpx"
-        }
-      ],
-      "locationAddress": "전남광주통합특별시 영광군 영광읍 중앙로",
-      "regionBasis": "institution-address",
-      "disability": {
-        "status": "source-text-found",
-        "clauses": [
-          {
-            "text": "방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 같은법 시행규칙 제14조에 의한 자격업체로 나. 국가종합전자조달시스템 입찰참가자격등록규정에 의하여 어패류세척기(세부품명번호 10자리 : 2111169701)로 입찰참가등록하고 물픔 제조업체로 규격서상 제시한 납품이 가능한 업체이어야 합니다. 다.「중소기업기본법」제2조에 따른 소기업자 및 「소상공인 보호 및 지원에 관한 법률」 제2조에 따른 소기업 또는 소상공인으로서 「중·소기업·소상공인 및 장애인기업 확인요령」에 따라 발급된 소기업·소상공인확인서(입찰마감일 전일까지 발급된 것으로 유효기간 내에 있어야 함)를 소지한 업체 ※ 소기업․소상공인 확인서는 중소기업제품공공구매 종합정보망(0http\\://www.smpp.go.kr;1;0;0;http://www.smpp.go.krHWPHYPERLINK_TYPE_URLHWPHYPERLINK_TARGET_BOOKMARKHWPHYPERLINK_JUMP_CURRENTTABhttp://www.smpp.go.kr)에",
-            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929142&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행.hwpx",
-            "review": "automatic-excerpt-not-eligibility-decision"
-          },
-          {
-            "text": "법률 시행령 제13조 및 같은법 시행규칙 제14조에 의한 자격업체로 나. 국가종합전자조달시스템 입찰참가자격등록규정에 의하여 어패류세척기(세부품명번호 10자리 : 2111169701)로 입찰참가등록하고 물픔 제조업체로 규격서상 제시한 납품이 가능한 업체이어야 합니다. 다.「중소기업기본법」제2조에 따른 소기업자 및 「소상공인 보호 및 지원에 관한 법률」 제2조에 따 른 소기업 또는 소상공인으로서 「중·소기업·소상공인 및 장애인기업 확인요령」에 따 라 발급된 소기업·소상공인확인서(입찰마감일 전일까지 발급된 것으로 유효기간 내 에 있어야 함)를 소지한 업체 ※ 소기업 ․ 소상공인 확인서는 중소기업제품공공구매 종합정보망(http://www.smpp.go.kr)에서 확 인하며, 확인이 되지 않을 경우 입찰참가 자격이 없습니다. 라. 지방자치단체를 당사자로 하는 계약에 관한 법률 제33조에 규정된 자는 영리를 목적으 로 하는 계약을 할 수 없으므로 입찰참가 자격이 제",
-            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929142&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행.pdf",
-            "review": "automatic-excerpt-not-eligibility-decision"
-          }
-        ]
-      },
-      "region": "전남 광주",
-      "items": "[1^2111169701^어패류세척기] · 어패류세척기",
-      "scope": "title-confirmed",
-      "scopeEvidence": {
-        "text": "2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행",
-        "source": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929142&bidPbancOrd=000"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "수의계약",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
-        "reports": [
-          {
-            "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929142&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 3296
-          },
-          {
-            "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929142&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 3242
-          },
-          {
-            "name": "2026년 시방서 및 규격서(해림참바다) .hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929142&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 3598
-          }
-        ],
-        "complete": true
-      }
-    },
-    {
-      "id": "R26BK01929150-000",
-      "number": "R26BK01929150",
-      "order": "000",
-      "title": "2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행",
-      "organization": "전남광주통합특별시 영광군",
-      "institutionCode": "5890000",
-      "publishedAt": "2026-12-29",
-      "deadline": "2027-01-05 17:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929150&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "quote",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929150&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929150&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행.pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929150&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "2026년 시방서 및 규격서(성광수산).hwpx"
-        }
-      ],
-      "locationAddress": "전남광주통합특별시 영광군 영광읍 중앙로",
-      "regionBasis": "institution-address",
-      "disability": {
-        "status": "source-text-found",
-        "clauses": [
-          {
-            "text": "방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 같은법 시행규칙 제14조에 의한 자격업체로 나. 국가종합전자조달시스템 입찰참가자격등록규정에 의하여 어패류세척기(세부품명번호 10자리 : 2111169701)로 입찰참가등록하고 물픔 제조업체로 규격서상 제시한 납품이 가능한 업체이어야 합니다. 다.「중소기업기본법」제2조에 따른 소기업자 및 「소상공인 보호 및 지원에 관한 법률」 제2조에 따른 소기업 또는 소상공인으로서 「중·소기업·소상공인 및 장애인기업 확인요령」에 따라 발급된 소기업·소상공인확인서(입찰마감일 전일까지 발급된 것으로 유효기간 내에 있어야 함)를 소지한 업체 ※ 소기업․소상공인 확인서는 중소기업제품공공구매 종합정보망(0http\\://www.smpp.go.kr;1;0;0;http://www.smpp.go.krHWPHYPERLINK_TYPE_URLHWPHYPERLINK_TARGET_BOOKMARKHWPHYPERLINK_JUMP_CURRENTTABhttp://www.smpp.go.kr)에",
-            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929150&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행.hwpx",
-            "review": "automatic-excerpt-not-eligibility-decision"
-          },
-          {
-            "text": "법률 시행령 제13조 및 같은법 시행규칙 제14조에 의한 자격업체로 나. 국가종합전자조달시스템 입찰참가자격등록규정에 의하여 어패류세척기(세부품명번호 10자리 : 2111169701)로 입찰참가등록하고 물픔 제조업체로 규격서상 제시한 납품이 가능한 업체이어야 합니다. 다.「중소기업기본법」제2조에 따른 소기업자 및 「소상공인 보호 및 지원에 관한 법률」 제2조에 따 른 소기업 또는 소상공인으로서 「중·소기업·소상공인 및 장애인기업 확인요령」에 따 라 발급된 소기업·소상공인확인서(입찰마감일 전일까지 발급된 것으로 유효기간 내 에 있어야 함)를 소지한 업체 ※ 소기업 ․ 소상공인 확인서는 중소기업제품공공구매 종합정보망(http://www.smpp.go.kr)에서 확 인하며, 확인이 되지 않을 경우 입찰참가 자격이 없습니다. 라. 지방자치단체를 당사자로 하는 계약에 관한 법률 제33조에 규정된 자는 영리를 목적으 로 하는 계약을 할 수 없으므로 입찰참가 자격이 제",
-            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929150&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행.pdf",
-            "review": "automatic-excerpt-not-eligibility-decision"
-          }
-        ]
-      },
-      "region": "전남 광주",
-      "items": "[1^2111169701^어패류세척기] · 어패류세척기",
-      "scope": "title-confirmed",
-      "scopeEvidence": {
-        "text": "2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행",
-        "source": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929150&bidPbancOrd=000"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "수의계약",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
-        "reports": [
-          {
-            "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929150&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 3295
-          },
-          {
-            "name": "공고문_물품_추정가격 1억원 미만_2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929150&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 3239
-          },
-          {
-            "name": "2026년 시방서 및 규격서(성광수산).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929150&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 3588
-          }
-        ],
-        "complete": true
-      }
-    },
-    {
-      "id": "R26BK01928217-000",
-      "number": "R26BK01928217",
-      "order": "000",
-      "title": "2026년 수산식품 가공설비 지원사업(새우탈각기)(계약대행)",
-      "organization": "전남광주통합특별시 신안군",
-      "institutionCode": "5910000",
-      "publishedAt": "2026-12-29",
-      "deadline": "2027-01-06 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928217&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "bid",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928217&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "(공고)2026년 수산식품 가공설비 지원사업(새우탈각기)(계약대행).hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928217&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "(공고)2026년 수산식품 가공설비 지원사업(새우탈각기)(계약대행).pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928217&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "시방서.pdf"
-        }
-      ],
-      "locationAddress": "전라남도 신안군 압해읍 천사로",
-      "regionBasis": "institution-address",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "전남",
-      "items": "[1^2318152201^음식물껍질분리기] · 음식물껍질분리기",
-      "scope": "title-confirmed",
-      "scopeEvidence": {
-        "text": "2026년 수산식품 가공설비 지원사업(새우탈각기)(계약대행)",
-        "source": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928217&bidPbancOrd=000"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
-        "reports": [
-          {
-            "name": "(공고)2026년 수산식품 가공설비 지원사업(새우탈각기)(계약대행).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928217&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 5943
-          },
-          {
-            "name": "(공고)2026년 수산식품 가공설비 지원사업(새우탈각기)(계약대행).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928217&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 5768
-          },
-          {
-            "name": "시방서.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928217&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 10621
-          }
-        ],
-        "complete": true
-      }
-    },
-    {
       "id": "R26BK01929852-000",
       "number": "R26BK01929852",
       "order": "000",
@@ -1220,84 +883,6 @@
           }
         ],
         "complete": false
-      }
-    },
-    {
-      "id": "R26BK01909215-000",
-      "number": "R26BK01909215",
-      "order": "000",
-      "title": "금천초등학교 위탁급식(도시락) 납품업체 선정 입찰 공고[2단계(규격.가격 동시)]",
-      "organization": "충청북도교육청 충청북도청주교육지원청 금천초등학교",
-      "institutionCode": "8011168",
-      "publishedAt": "2026-12-17",
-      "deadline": "2027-01-08 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909215&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "supplier",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909215&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "위탁급식(도시락) 납품업체 선정 입찰 공고.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909215&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "위탁급식(도시락) 납품업체 선정 입찰 공고.pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909215&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "(제안요청서)금천초 위탁급식 제안요청서.hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909215&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "(특수조건)금천초등학교 위탁급식(도시락) 납품업체 계약 특수조건.hwp"
-        }
-      ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "",
-      "items": "[1^5019270101^신선도시락] · 신선도시락",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "점관리기준을 적용하는 업소에서 생산된 국산 제품을 제공한다. 라. 해당 급식일 마다 축산물등급판정서 및 도축증명서 또는 축산물거래정보통합증명서 사본을 제출하여야 한다. 마. 식재료(특히 수산물)의 방사능 안전성 여부 확인을 위해 방사능 검사결과서 등을 요청할경우 제출하여야 한다. 바. 일반급식에 무리가 있는 학생을 위해 대체식(죽 또는 누룽지 등)을 준비한다. 사. 가열・살균",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909215&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
-        "reports": [
-          {
-            "name": "위탁급식(도시락) 납품업체 선정 입찰 공고.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909215&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 11915
-          },
-          {
-            "name": "위탁급식(도시락) 납품업체 선정 입찰 공고.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909215&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 12038
-          },
-          {
-            "name": "(제안요청서)금천초 위탁급식 제안요청서.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909215&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 26539
-          },
-          {
-            "name": "(특수조건)금천초등학교 위탁급식(도시락) 납품업체 계약 특수조건.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909215&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 13418
-          }
-        ],
-        "complete": true
       }
     },
     {
@@ -1927,84 +1512,6 @@
       }
     },
     {
-      "id": "R26BK01908783-000",
-      "number": "R26BK01908783",
-      "order": "000",
-      "title": "2027학년도 대전중앙초등학교 위탁급식(도시락) 납품업체 선정 공고",
-      "organization": "대전광역시동부교육청 대전중앙초등학교",
-      "institutionCode": "7440076",
-      "publishedAt": "2026-12-18",
-      "deadline": "2027-01-11 15:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908783&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "supplier",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908783&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "2027학년도 대전중앙초 위탁급식(도시락) 납품업체 선정 공고문.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908783&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "2027학년도 대전중앙초 위탁급식(도시락) 납품 업체 선정 규격제안요청서.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908783&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "2027학년도 대전중앙초 위탁급식(도시락) 구매 계약 특수조건.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908783&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "2027학년도 대전중앙초 위탁급식(도시락) 납품업체 선정 공고문.pdf"
-        }
-      ],
-      "locationAddress": "대전광역시 중구 선화로43번길",
-      "regionBasis": "institution-address",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "대전",
-      "items": "[1^5019270101^신선도시락] · 신선도시락",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "환경 돼지고기 육질등급 1등급 이상, 친환경 닭고기 품질등급 1등급 이상, 친환경 계란 품질등급 1등급 이상, 친환경 수입축산물 대외무역법, 식품위생법, 축산물가공처리법 등 관련법령에 적합 수산물 일반사항 원산지 표시 품질인증품, 지리적표시품, 상품가치가 “상” 이상 전처리 수산물 위해요소 중점관리기준을 이행하는 작업장 또는 적용하는 업소(의무시행 전까지 권장사항) 표시사항(제품명,",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908783&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
-        "reports": [
-          {
-            "name": "2027학년도 대전중앙초 위탁급식(도시락) 납품업체 선정 공고문.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908783&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 22797
-          },
-          {
-            "name": "2027학년도 대전중앙초 위탁급식(도시락) 납품 업체 선정 규격제안요청서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908783&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 4749
-          },
-          {
-            "name": "2027학년도 대전중앙초 위탁급식(도시락) 구매 계약 특수조건.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908783&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 3910
-          },
-          {
-            "name": "2027학년도 대전중앙초 위탁급식(도시락) 납품업체 선정 공고문.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908783&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 21890
-          }
-        ],
-        "complete": true
-      }
-    },
-    {
       "id": "R26BK01916212-000",
       "number": "R26BK01916212",
       "order": "000",
@@ -2067,84 +1574,6 @@
             "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
             "status": "read",
             "characters": 11314
-          }
-        ],
-        "complete": true
-      }
-    },
-    {
-      "id": "R26BK01915537-000",
-      "number": "R26BK01915537",
-      "order": "000",
-      "title": "2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정을 위한 2단계(규격·가격 동시) 입찰 공고",
-      "organization": "전북특별자치도교육청 전북특별자치도익산교육지원청 이리송학초등학교",
-      "institutionCode": "8352100",
-      "publishedAt": "2026-12-21",
-      "deadline": "2027-01-11 16:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915537&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "supplier",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915537&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "1. 2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정 입찰 공고문(공고용).hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915537&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "1. 2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정 입찰 공고문(공고용).pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915537&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "3. 2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정 입찰 특수조건(공고용).hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915537&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
-          "name": "2. 2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정 입찰 제안서(공고용).hwpx"
-        }
-      ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "",
-      "items": "[1^5019270101^신선도시락],[1^5019270101^신선도시락] · 신선도시락",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "- 국내산 2등급 이상 닭· 오리고기 - 국내산 1등급 이상 계란 - 국내산 위생란 1등급 이상(HACCP 제품) 수입 축산물 - 대외무역법, 식품위생법, 축산물 가공처리법 등 관련 법령에 적합 수산물 일반사항 - 원산지 표시, HACCP 인증 제품 - 품질인증품, 지리적표시품, 상품 가치가 “상”이상 - 가급적 순살생선 사용 전처리 수산물 - 위해요소중점관리기준을 이행하는 작업장 또는 적용하는",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915537&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "일반경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
-        "reports": [
-          {
-            "name": "1. 2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정 입찰 공고문(공고용).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915537&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 11874
-          },
-          {
-            "name": "1. 2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정 입찰 공고문(공고용).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915537&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 11655
-          },
-          {
-            "name": "3. 2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정 입찰 특수조건(공고용).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915537&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 6858
-          },
-          {
-            "name": "2. 2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정 입찰 제안서(공고용).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915537&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 8804
           }
         ],
         "complete": true
@@ -2222,82 +1651,6 @@
             "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
             "status": "read",
             "characters": 2901
-          }
-        ],
-        "complete": false
-      }
-    },
-    {
-      "id": "R26BK01916594-000",
-      "number": "R26BK01916594",
-      "order": "000",
-      "title": "2027학년도 금양중학교 운반위탁급식(벌크식) 납품업체 선정 입찰 공고",
-      "organization": "부산광역시동래교육청 금양중학교",
-      "institutionCode": "7190229",
-      "publishedAt": "2026-12-22",
-      "deadline": "2027-01-13 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916594&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "supplier",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916594&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "2027학년도 금양중학교 운반위탁급식 납품 계약 특수조건.pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916594&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "2027학년도 금양중학교 운반위탁급식(벌크식) 납품업체 선정(규격-가격 동시입찰) 입찰 공고문.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916594&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "2027학년도 금양중학교 운반위탁급식(벌크식) 납품업체 선정(규격-가격 동시입찰) 입찰 공고문.pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916594&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "금양중학교 운반위탁급식 납품업체 선정 제안요청서.pdf"
-        }
-      ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "",
-      "items": "[1^5019270101^신선도시락] · 신선도시락",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "의 「학교급식 위생관리 지침서(제5차 개정판)」에 정한 기준을 적용하며, 학교급식 위생 및 영양관리 실명제, 식재료 공급업체 실명제를 실시함. 곡류 등 상온에서 보관 가능한 것을 제외한 육류, 어패류, 야채류 등의 신선식품 및 냉장 ․ 냉동식품은 당일 구매하여 당일 사용을 원칙으로 함 제7조(위탁 운영 대금 지급 및 정산 방법) ① 위탁 운영대금의 계산 가. 운영대금 계산 기준 : 단가×급식",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916594&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
-        "reports": [
-          {
-            "name": "2027학년도 금양중학교 운반위탁급식 납품 계약 특수조건.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916594&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 6672
-          },
-          {
-            "name": "2027학년도 금양중학교 운반위탁급식(벌크식) 납품업체 선정(규격-가격 동시입찰) 입찰 공고문.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916594&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 7921
-          },
-          {
-            "name": "2027학년도 금양중학교 운반위탁급식(벌크식) 납품업체 선정(규격-가격 동시입찰) 입찰 공고문.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916594&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "unreadable"
-          },
-          {
-            "name": "금양중학교 운반위탁급식 납품업체 선정 제안요청서.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916594&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "unreadable"
           }
         ],
         "complete": false
@@ -3189,162 +2542,6 @@
             "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
             "status": "read",
             "characters": 3922
-          }
-        ],
-        "complete": true
-      }
-    },
-    {
-      "id": "R26BK01925496-001",
-      "number": "R26BK01925496",
-      "order": "001",
-      "title": "2027학년도 진해중앙고등학교 위탁급식(도시락)납품업체선정 2단계(규격,가격동시)입찰 변경공고",
-      "organization": "경상남도교육청 진해중앙고등학교",
-      "institutionCode": "9010252",
-      "publishedAt": "2026-12-30",
-      "deadline": "2027-01-18 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925496&bidPbancOrd=001",
-      "source": "g2b",
-      "kind": "supplier",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925496&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "0.2027학년도 위탁급식(도시락) 업체선정 입찰공고.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925496&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "0.2027학년도 위탁급식(도시락) 업체선정 입찰공고.pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925496&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "1.위탁급식 공급업체 선정 과업지시서.hwpx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925496&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "2.위탁급식 납품업체 계약 특수조건.hwpx"
-        }
-      ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "",
-      "items": "[1^5019270101^신선도시락],[1^5019270101^신선도시락] · 신선도시락",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "5) MSG 등 화학조미료 사용 금지. 6) 김치는 국내산 식재료를 사용하여 가공한 제품(배추, 무: 국내산, 고춧가루: 국내산) 7) 식단표에 식단별 영양량, 원산지 표시할 것 - 농수산물의 원산지 표시에 관한 법률에 의거하여 쇠고기, 돼지고기, 닭고기, 오리고기, 쌀, 배추김치(고춧가루포함), 넙치(광어), 조피볼락(우럭), 참돔, 미꾸라지, 뱀장어, 낙지, 양고기(염소포함), 명",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925496&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:55",
-        "reports": [
-          {
-            "name": "0.2027학년도 위탁급식(도시락) 업체선정 입찰공고.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925496&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 19621
-          },
-          {
-            "name": "0.2027학년도 위탁급식(도시락) 업체선정 입찰공고.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925496&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 18219
-          },
-          {
-            "name": "1.위탁급식 공급업체 선정 과업지시서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925496&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 25741
-          },
-          {
-            "name": "2.위탁급식 납품업체 계약 특수조건.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925496&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 8447
-          }
-        ],
-        "complete": true
-      }
-    },
-    {
-      "id": "R26BK01925173-000",
-      "number": "R26BK01925173",
-      "order": "000",
-      "title": "한솔초등학교 급식실 현대화에 따른 위탁급식(도시락) 납품업체 선정",
-      "organization": "세종특별자치시교육청 한솔초등학교",
-      "institutionCode": "9300087",
-      "publishedAt": "2026-12-28",
-      "deadline": "2027-01-19 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925173&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "supplier",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925173&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "(제안요청서) 한솔초등학교 위탁급식(도시락) 납품 업체 선정.hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925173&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "(특수조건) 한솔초등학교 위탁급식(도시락) 납품 업체 선정.hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925173&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
-          "name": "(공고문) 한솔초등학교 위탁급식(도시락) 납품 업체 선정.hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925173&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01",
-          "name": "(공고문) 한솔초등학교 위탁급식(도시락) 납품 업체 선정(변환본).pdf"
-        }
-      ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "",
-      "items": "[1^5019270101^신선도시락],[1^5019270101^신선도시락] · 신선도시락",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "플라빈 (mg) 비타민C (mg) 칼슘 (mg) 철분 (mg) 영양 분석표 나) 식단표에 원산지를 표시하며, 식재료의 원산지는 본교의 식재료 사용에 준하여 공급 - 농수산물의 원산지 표시에 관한 법률에 의거하여 쇠고기, 돼지고기, 닭고기, 오리고기, 양고기 및 그 가공품, 쌀, 죽, 누룽지에 들어가는 쌀, 배추김치(고춧가루포함), 콩, 두부, 수산물(넙치,조피볼락,참",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925173&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:55",
-        "reports": [
-          {
-            "name": "(제안요청서) 한솔초등학교 위탁급식(도시락) 납품 업체 선정.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925173&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 27144
-          },
-          {
-            "name": "(특수조건) 한솔초등학교 위탁급식(도시락) 납품 업체 선정.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925173&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 7408
-          },
-          {
-            "name": "(공고문) 한솔초등학교 위탁급식(도시락) 납품 업체 선정.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925173&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 8607
-          },
-          {
-            "name": "(공고문) 한솔초등학교 위탁급식(도시락) 납품 업체 선정(변환본).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925173&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 8442
           }
         ],
         "complete": true
