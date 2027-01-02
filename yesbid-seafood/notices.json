@@ -6174,7 +6174,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -6276,7 +6276,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -6315,7 +6315,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "dea1a19593fc96e5bde25689a338e7ec84815227f7da54d7a6edaca6a829f520",
         "version": "seafood-conditions-v1"
       }
@@ -6408,7 +6408,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 2,
         "disability": [],
@@ -6512,7 +6512,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -6551,7 +6551,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "0779ce47a2fcb4cb5a29c89d848f2b08d51cb15cb52b7bad40ae6e54b67c881e",
         "version": "seafood-conditions-v1"
       }
@@ -6624,7 +6624,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 2,
         "disability": [],
@@ -6768,7 +6768,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 3,
         "read": 3,
         "status": "all-readable-text",
@@ -6795,7 +6795,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "c2176a0f07ea4bb073c73cd0daaed4d500ce87fa1e080b6f8dab99181533b157",
         "version": "seafood-conditions-v1"
       }
@@ -6888,7 +6888,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -6990,7 +6990,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -7029,7 +7029,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "dd67464e7b9277d018d096ad4619acdcbb534a28ca125fa2b78426e823cd7745",
         "version": "seafood-conditions-v1"
       }
@@ -7122,7 +7122,7 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 3,
         "disability": [],
@@ -7208,7 +7208,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -7247,23 +7247,22 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "f310944cd6a7fe461aa84f3bcc5c402f10136f55948e49c217116dde2b18e19f",
         "version": "seafood-conditions-v1"
       }
     }
   ],
-  "conditionsCheckedAt": "2027-01-02T11:48:01.939Z",
+  "conditionsCheckedAt": "2027-01-02T14:06:02.346Z",
   "conditionCollection": {
-    "at": "2027-01-02T11:48:01.939Z",
+    "at": "2027-01-02T14:06:02.346Z",
     "run": {
-      "id": "53292991624",
-      "event": "schedule"
+      "id": "53307914976",
+      "event": "workflow_dispatch"
     },
-    "reviewed": 8,
+    "reviewed": 16,
     "failed": 0,
-    "pending": 73,
-    "reused": 13,
-    "partial": 8
+    "pending": 78,
+    "reused": 0
   }
 }

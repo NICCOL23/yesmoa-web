@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "domain": "busan-seafood-open-quotes",
-  "checkedAt": "2027-01-02T07:44:25.944Z",
+  "checkedAt": "2027-01-02T14:05:08.551Z",
   "run": {
-    "id": "53267835925",
+    "id": "53307914976",
     "attempt": "1",
     "event": "workflow_dispatch"
   },
@@ -14,7 +14,7 @@
     "queryDays": 30,
     "previousActiveExactRecheck": true,
     "candidates": 82,
-    "detailed": 0,
+    "detailed": 82,
     "pending": 0,
     "errors": 0,
     "limitations": [
@@ -67,10 +67,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -208,7 +208,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -247,7 +247,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "69cc022c47973ae0ae8dd80eac9904a4ae6c797f5a62f6a6ead53688dc588538",
         "version": "seafood-conditions-v1"
       }
@@ -295,7 +295,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -395,7 +395,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -604,7 +604,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -824,10 +824,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -957,7 +957,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -996,7 +996,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "f98093e688830c815ccd9ca3653c3053c447c72d1509e1fce8cfdbe82f84661d",
         "version": "seafood-conditions-v1"
       }
@@ -1044,7 +1044,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -1341,7 +1341,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -1550,7 +1550,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -1661,7 +1661,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -1881,10 +1881,10 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 2,
         "disability": [],
@@ -2002,7 +2002,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -2041,7 +2041,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "df51b73c0a8fcb799094dccc192f4c4df0068e3ef9832cb775244df9a9a42b1a",
         "version": "seafood-conditions-v1"
       }
@@ -2089,7 +2089,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -2291,7 +2291,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -2500,7 +2500,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -2745,7 +2745,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -2930,7 +2930,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -3041,7 +3041,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -3250,7 +3250,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -3435,7 +3435,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -3636,7 +3636,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -3850,7 +3850,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -4070,7 +4070,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -4296,7 +4296,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -4505,7 +4505,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -4605,7 +4605,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -4814,7 +4814,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -5029,7 +5029,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -5215,7 +5215,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -5424,7 +5424,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:09:29.624Z",
@@ -5664,7 +5664,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -5890,7 +5890,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -6099,7 +6099,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -6308,7 +6308,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -6516,10 +6516,10 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -6612,7 +6612,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -6651,7 +6651,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "ea72006ad6d7fa77a24ff6251c2f1bc98f38633e92a8b5dc865a2b002a94499f",
         "version": "seafood-conditions-v1"
       }
@@ -6698,10 +6698,10 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -6840,7 +6840,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 6,
         "read": 6,
         "status": "all-readable-text",
@@ -6885,7 +6885,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "62356f72488b25c11be6d43b4e741531de385836dc953300a3528b6808b23a3a",
         "version": "seafood-conditions-v1"
       }
@@ -6933,7 +6933,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -7159,7 +7159,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -7270,7 +7270,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -7370,7 +7370,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -7634,7 +7634,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -7838,7 +7838,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -8058,7 +8058,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -8284,7 +8284,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -8548,10 +8548,10 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -8676,7 +8676,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -8715,7 +8715,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "7675fe8042f1c931ca169796c0103a126fd6f62a5620f19b5352a595b7b2fe87",
         "version": "seafood-conditions-v1"
       }
@@ -8763,7 +8763,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -8983,7 +8983,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -9083,7 +9083,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:44:38.086Z",
@@ -9355,7 +9355,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:13:07.584Z",
@@ -9643,7 +9643,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:44:38.086Z",
@@ -9852,7 +9852,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:44:38.086Z",
@@ -10069,7 +10069,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:44:38.086Z",
@@ -10168,10 +10168,10 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -10216,7 +10216,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -10255,7 +10255,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "387fb671ef11213931ca5bd233db95d0d5b144f9a47a6c37f48b8e143d8036aa",
         "version": "seafood-conditions-v1"
       }
@@ -10302,10 +10302,10 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-unavailable",
         "specialDocumentCount": 0,
         "disability": [],
@@ -10327,7 +10327,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -10360,7 +10360,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "4bc81802c4f578ee6850f222f9142597d1742a35d58924f7c6859168f9368b23",
         "version": "seafood-conditions-v1"
       }
@@ -10407,10 +10407,10 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 2,
         "disability": [],
@@ -10512,7 +10512,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 7,
         "read": 7,
         "status": "all-readable-text",
@@ -10563,7 +10563,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "12612d29d5376602ed5e7ed6eb62a3ac607c0a2c4fc424a1c23f05245f9c9e71",
         "version": "seafood-conditions-v1"
       }
@@ -10610,10 +10610,10 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -10763,7 +10763,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -10796,7 +10796,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "1a35175218bbfa65bfc0a54bfb4c3ea73ac5bf47a1d66bc5d62e7ac13a4ea1b2",
         "version": "seafood-conditions-v1"
       }
@@ -10843,7 +10843,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T07:44:38.086Z",
@@ -11163,10 +11163,10 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -11297,7 +11297,7 @@
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "total": 7,
         "read": 7,
         "status": "all-readable-text",
@@ -11348,7 +11348,7 @@
       },
       "conditionCollection": {
         "status": "completed",
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T14:06:02.346Z",
         "fingerprint": "4c1106b384b9dd7f2e0aaa2a54ff64c36e62b7672d0a96bc8e915e8d0166578f",
         "version": "seafood-conditions-v1"
       }
@@ -11395,7 +11395,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -11608,7 +11608,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -11719,7 +11719,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -11824,7 +11824,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -12025,7 +12025,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -12233,7 +12233,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -12376,7 +12376,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -12487,7 +12487,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T07:08:43.135Z",
+      "verifiedAt": "2027-01-02T14:05:08.551Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T05:01:48.476Z",
@@ -12545,17 +12545,16 @@
       }
     }
   ],
-  "conditionsCheckedAt": "2027-01-02T11:48:01.939Z",
+  "conditionsCheckedAt": "2027-01-02T14:06:02.346Z",
   "conditionCollection": {
-    "at": "2027-01-02T11:48:01.939Z",
+    "at": "2027-01-02T14:06:02.346Z",
     "run": {
-      "id": "53292991624",
-      "event": "schedule"
+      "id": "53307914976",
+      "event": "workflow_dispatch"
     },
-    "reviewed": 8,
+    "reviewed": 16,
     "failed": 0,
-    "pending": 73,
-    "reused": 13,
-    "partial": 8
+    "pending": 78,
+    "reused": 0
   }
 }

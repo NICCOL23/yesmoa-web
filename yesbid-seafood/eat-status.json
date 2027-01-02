@@ -1,12 +1,12 @@
 {
-  "at": "2027-01-02T07:44:25.944Z",
+  "at": "2027-01-02T14:05:08.551Z",
   "run": {
-    "id": "53267835925",
+    "id": "53307914976",
     "event": "workflow_dispatch"
   },
   "status": "completed",
-  "lastSuccessAt": "2027-01-02T07:12:55.116Z",
-  "checkedAt": "2027-01-02T07:44:25.944Z",
+  "lastSuccessAt": "2027-01-02T07:44:25.944Z",
+  "checkedAt": "2027-01-02T14:05:08.551Z",
   "count": 64,
   "coverage": {
     "source": "eaT 비회원 공식 공개 입찰공고",
@@ -15,7 +15,7 @@
     "queryDays": 30,
     "previousActiveExactRecheck": true,
     "candidates": 82,
-    "detailed": 0,
+    "detailed": 82,
     "pending": 0,
     "errors": 0,
     "limitations": [
