@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T03:37:40.718Z",
+  "checkedAt": "2027-01-02T11:42:28.060Z",
   "trigger": "schedule",
   "checks": [
     {
@@ -29,12 +29,12 @@
     "website: live 1280: page.waitForFunction: Timeout 75000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
   ],
   "collectionRun": {
-    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/53140363029",
+    "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/53271207476",
     "status": "completed",
     "conclusion": "success",
-    "createdAt": "2027-01-01T12:45:28Z"
+    "createdAt": "2027-01-02T08:17:49Z"
   },
-  "feedCheckedAt": "2027-01-02 09:51",
+  "feedCheckedAt": "2027-01-02 17:18",
   "sections": {
     "schedule": {
       "status": "failed",
@@ -42,17 +42,17 @@
     },
     "collection": {
       "status": "completed",
-      "checkedAt": "2027-01-02 09:51",
-      "lastSuccessAt": "2027-01-02 09:51",
-      "feedCheckedAt": "2027-01-02 09:51",
+      "checkedAt": "2027-01-02 17:18",
+      "lastSuccessAt": "2027-01-02 17:18",
+      "feedCheckedAt": "2027-01-02 17:18",
       "count": 67,
       "unverifiedCount": 0
     },
     "location": {
       "status": "partial",
-      "checkedAt": "2027-01-02 09:51",
+      "checkedAt": null,
       "lastSuccessAt": "2027-01-02 09:51",
-      "lookups": 77,
+      "lookups": 0,
       "unavailable": false,
       "errorCode": null,
       "verified": 65,

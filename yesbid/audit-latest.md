@@ -1,6 +1,6 @@
 # 예스비드 서버 점검
 
-- 확인 시각: 2027-01-02T03:37:40.718Z
+- 확인 시각: 2027-01-02T11:42:28.060Z
 - 전체 결과: partial
 - 예약: failed (Scheduled collection is stale)
 - 구매 수집: completed
