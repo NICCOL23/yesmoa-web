@@ -14,8 +14,8 @@ async function enrichFeeds(feeds,cache={},options={}){const now=options.now||Dat
   try{const manifest=options.manifest?await options.manifest(n):n.source==='eat'?await eatManifest(n,now):(n.documents||[]).map(d=>({name:d.name,source:d.url}));const result=await review(manifest,cache,{now,...options.readerOptions});
    // Transient re-read failure does not erase previously verified clauses.
    if(n.conditions&&result.attachmentReview.files.some(f=>f.status!=='read')){n.attachmentReviewAttempt=result.attachmentReview;n.conditions={...n.conditions,unknown:[...new Set([...(n.conditions.unknown||[]),...result.conditions.unknown.filter(x=>x.startsWith('판독 미완료'))]) ]};n.conditionCollection={status:'partial',attemptedAt:at,version:VERSION};}
-   else{Object.assign(n,result);n.conditionCollection={status:'completed',checkedAt:at,fingerprint,version:VERSION};}
-   stats.reviewed++;
+   else{Object.assign(n,result);n.conditionCollection={status:result.attachmentReview.status==='all-readable-text'?'completed':'partial',checkedAt:at,fingerprint,version:VERSION};}
+   if(result.attachmentReview.status!=='all-readable-text')stats.partial=(stats.partial||0)+1;stats.reviewed++;
   }catch{failState(n,at);stats.failed++;}
  }
  for(const feed of feeds){feed.conditionsCheckedAt=at;feed.conditionCollection=stats;}return stats;
