@@ -1,0 +1,27 @@
+{
+  "at": "2027-01-02T04:57:32.534Z",
+  "run": {
+    "id": "53250866403",
+    "event": "workflow_dispatch"
+  },
+  "status": "completed",
+  "lastSuccessAt": "2027-01-02T04:03:16.785Z",
+  "checkedAt": "2027-01-02T04:57:32.535Z",
+  "count": 64,
+  "coverage": {
+    "source": "eaT 비회원 공식 공개 입찰공고",
+    "regions": "부산·울산·경남 우선, 전국 공개 수산물 포함 공고",
+    "officialOngoingRows": 2198,
+    "queryDays": 30,
+    "previousActiveExactRecheck": true,
+    "candidates": 82,
+    "detailed": 0,
+    "pending": 0,
+    "errors": 0,
+    "limitations": [
+      "비공개·초청·로그인 전용은 수집하지 않음",
+      "미처리 상세는 다음 회차로 이어 처리",
+      "첨부 참가조건은 별도 조건 조사 단계에서 출처·미확인 구분"
+    ]
+  }
+}
