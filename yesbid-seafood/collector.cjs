@@ -46,6 +46,7 @@ async function inspect(row,cache,readDoc,fetchImpl=fetch){
  const result={scope,scopeEvidence:evidence,...(delivery?{deliveryLocation:delivery}:{}),documentReview:{checkedAt:stamp(Date.now()),reports,complete:reports.length>0&&reports.every(r=>r.status==='read')&&!row.documentsPossiblyTruncated},disability:{status:clauses.length?'source-text-found':'unverified',clauses}};
  cache[row.id]={fingerprint,checkedAt:Date.now(),result};return {...row,...result};
 }
+function carryConditions(notices,previous){const byId=new Map((previous.notices||[]).map(n=>[n.id,n]));for(const n of notices){const old=byId.get(n.id);if(old?.conditions&&JSON.stringify([n.title,n.deadline,n.documents])===JSON.stringify([old.title,old.deadline,old.documents]))for(const k of ['conditions','attachmentReview','attachmentReviewAttempt','conditionCollection'])if(old[k]!==undefined)n[k]=old[k];}return notices;}
 async function collect(key,previous,cache={},now=Date.now(),options={}){
  const call=options.call||client(key,apiFetch),raw=[];
  async function pages(op,params){const rows=[];let total;for(let pageNo=1;pageNo<=50;pageNo++){const r=await call(base+op,{...params,type:'json',numOfRows:100,pageNo});if(total!==undefined&&total!==r.total)throw Error('Changing API result');total=r.total;rows.push(...r.rows);if(rows.length===total)return rows;if(rows.length>total)throw Error('Invalid count')}throw Error('Pagination limit')}
@@ -69,6 +70,7 @@ async function collect(key,previous,cache={},now=Date.now(),options={}){
  const notices=checked.filter(n=>n.scope!=='attachment-required'&&valid(n,Date.now()));
  const location=await enrichRegions(notices,call,cache.regions||(cache.regions={}),now,Math.min(80,call.remaining?.()??80));
  for(const n of notices)if(n.deliveryLocation?.region){n.institutionAddress=n.locationAddress;n.institutionRegion=n.region;n.locationAddress=n.deliveryLocation.address;n.region=n.deliveryLocation.region;n.regionBasis='delivery-address';}
+ carryConditions(notices,previous);
  notices.sort((a,b)=>Number(!['부산','울산','경남'].includes(a.region))-Number(!['부산','울산','경남'].includes(b.region))||a.deadline.localeCompare(b.deadline));
  return {schemaVersion:1,domain:'seafood-supply-notices',checkedAt:stamp(Date.now()),run:{id:process.env.GITHUB_RUN_ID||null,attempt:process.env.GITHUB_RUN_ATTEMPT||null,event:process.env.GITHUB_EVENT_NAME||'local'},coverage:{g2b:'completed',eat:'not-integrated',s2b:'not-integrated',regionalBoards:'route-links-only'},location,review:{candidates:normalized.length,documentsProcessed:processed,pending,unconfirmedScope:checked.filter(n=>n.scope==='attachment-required').length},notices};
 }
@@ -78,4 +80,4 @@ async function main(){const dir=__dirname,read=async(name,fallback)=>{try{return
  catch(e){status.error=String(e.message).replace(/https?:\S+/g,'[endpoint]').slice(0,160);console.error('Seafood collection failed; previous feed retained');process.exitCode=1;}
  finally{await fs.writeFile(path.join(dir,'cache.json'),JSON.stringify(cache));await fs.writeFile(path.join(dir,'status.json'),JSON.stringify(status,null,2)+'\n');}
 }
-if(require.main===module)main();module.exports={normalize,valid,kind,excerpts,inspect,collect,unrelated};
+if(require.main===module)main();module.exports={carryConditions,normalize,valid,kind,excerpts,inspect,collect,unrelated};
