@@ -31,7 +31,7 @@ async function collect(previous,cache={},options={}){const now=options.now||Date
   else{processed++;try{const d=await call('/nm/ep/600/selectBidDtl.do','ds_searchParam',{ELCTRN_BID_ID:r.ETN_BID_ID,ACT_TYPE:'',SUCBID_RSN:''});n=normalize(d,r,now);cache.details[id]={fingerprint:fp,at:now,record:n};}catch{errors.push(id);if(old&&deadline(old)>now)result.push(old);continue;}}
   if(!n)continue;
   if(old){const kept={...old};for(const k of ['title','organization','startsAt','deadline','openingAt','method','contractType','qualification','regionalRestriction','awardMethod','singleBid','rebid','remarks'])if(n[k]!==undefined)kept[k]=n[k];if(n.locationAddress)kept.locationAddress=n.locationAddress;if(n.region)kept.region=n.region;kept.verifiedAt=n.verifiedAt;
-   if(old.budget.amount!==n.budget.amount||old.budget.vat!==n.budget.vat)kept.budget=n.budget;
+   if(old.budget.amount!==n.budget.amount||old.budget.vat!==n.budget.vat||old.budget.scope!==n.budget.scope||old.budget.label!==n.budget.label)kept.budget=n.budget;
    if(old.title!==n.title||old.deadline!==n.deadline){kept.conditionCollection={status:'changed-needs-review'};}
    n=kept;
   }else{Object.assign(n,extract([],new Date(now).toISOString()));n.conditions.unknown.push('자동 첨부 조사 순환 대기');}
