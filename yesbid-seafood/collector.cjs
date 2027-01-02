@@ -9,11 +9,12 @@ const keywords=['수산물','수산품','어패류','수산식품','식자재','
 const stamp=n=>new Date(n+32400000).toISOString().slice(0,16).replace('T',' ');
 const compact=s=>s.replace(/[- :]/g,'');
 const seafood=/수산물|수산품|수산식품|어패류|생선류|냉동어류/;
-const rejected=/사료|먹이생물|동물원|수족관|수조|수질|분석기|연구장비|수산물\s*(?:검사|검역|운송|배송|가공)\s*용역|폐기물|매각|매도|불하/;
+const rejected=/사료|먹이생물|동물원|수족관|수조|수질|분석기|연구장비|가공설비|비늘제거기|탈각기|어패류세척기|건조기|도시락|위탁급식|운반위탁|급식\s*위탁|수산물\s*(?:검사|검역|운송|배송|가공)\s*용역|폐기물|매각|매도|불하/;
+function unrelated(title){return rejected.test(title)||(!seafood.test(title)&&/김치류|축산물류|육류\s*구매|가금류\s*구매|양곡\s*구매|쌀\s*구매/.test(title));}
 function valid(n,now=Date.now()){return n&&!n.cancelled&&!/취소|철회/.test(n.title||'')&&Date.parse(n.deadline.replace(' ','T')+':00+09:00')>now;}
 function kind(n){const t=n.bidNtceNm||'';if(/(?:납품|공급|식자재).{0,24}(?:업체|업자).{0,12}(?:모집|선정|선발)|(?:납품|공급)\s*업체\s*등록/.test(t))return 'supplier';return /수의|견적/.test([t,n.cntrctCnclsMthdNm,n.bidMethdNm,n.sucsfbidMthdNm].join(' '))?'quote':'bid';}
 function normalize(n,now){
- if(!n.bidNtceNo||!n.bidClseDt||/취소|철회/.test(n.ntceKindNm||'')||rejected.test(n.bidNtceNm||''))return null;
+ if(!n.bidNtceNo||!n.bidClseDt||/취소|철회/.test(n.ntceKindNm||'')||unrelated(n.bidNtceNm||''))return null;
  let u;try{u=new URL(n.bidNtceDtlUrl||n.bidNtceUrl)}catch{return null}if(u.protocol!=='https:'||u.hostname!=='www.g2b.go.kr'||u.username||u.password)return null;
  const row={id:String(n.bidNtceNo)+'-'+String(n.bidNtceOrd||'000'),number:String(n.bidNtceNo),order:String(n.bidNtceOrd||'000'),title:String(n.bidNtceNm||''),organization:String(n.dminsttNm||n.ntceInsttNm||''),institutionCode:String(n.dminsttCd||n.ntceInsttCd||''),publishedAt:apiDate(n.bidNtceDt,true),deadline:apiDate(n.bidClseDt),url:u.href,source:'g2b',kind:kind(n),cancelled:false,documents:[],locationAddress:String(n.dminsttAddr||n.dminsttAdrs||''),regionBasis:'unknown',disability:{status:'unverified',clauses:[]}};
  row.region=regionFromAddress(row.locationAddress);if(row.region)row.regionBasis='institution-address';
@@ -27,18 +28,21 @@ function normalize(n,now){
 }
 function excerpts(text,term,radius=180){const out=[];let p=0;while(out.length<4&&(p=text.indexOf(term,p))>=0){out.push(text.slice(Math.max(0,p-radius),p+term.length+radius).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,' ').replace(/\s+/g,' ').trim());p+=term.length}return out;}
 async function inspect(row,cache,readDoc,fetchImpl=fetch){
- const fingerprint=JSON.stringify([row.title,row.deadline,row.documents]);const old=cache[row.id];
+ const fingerprint=JSON.stringify(['raw-food-v2',row.title,row.deadline,row.documents]);const old=cache[row.id];
  if(old?.fingerprint===fingerprint&&Date.now()-old.checkedAt<4*3600000)return {...row,...old.result};
- const reports=[],clauses=[];let scope=row.scope,evidence=row.scopeEvidence;
+ const reports=[],clauses=[];let scope=row.scope,evidence=row.scopeEvidence;let delivery=null;
  for(const d of row.documents){try{
   const response=await fetchImpl(d.url,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw Error('Document HTTP');const b=Buffer.from(await response.arrayBuffer());if(b.length>16e6)throw Error('Document size');
   const text=await readDoc(b,d.name,{ocr:false});if(text.trim().length<80)throw Error('Unreadable document');
   reports.push({name:d.name,url:d.url,status:'read',characters:text.length});
   const proof=excerpts(text,'수산물',110).concat(excerpts(text,'어패류',110));
   if(scope==='attachment-required'&&proof.length){scope='attachment-confirmed';evidence={text:proof[0],source:d.url};}
-  for(const quote of excerpts(text,'장애인기업',260))clauses.push({text:quote,source:d.url,name:d.name,review:'automatic-excerpt-not-eligibility-decision'});
+  const conditionText=text.replace(/중[·ㆍ․\s]*소기업[·ㆍ․\s]*소상공인\s*및\s*장애인기업\s*확인요령/g,'중소기업 확인요령');
+  for(const quote of excerpts(conditionText,'장애인기업',260))clauses.push({text:quote,source:d.url,name:d.name,review:'automatic-excerpt-not-eligibility-decision'});
+  const address=text.replace(/[\x00-\x1f]/g,' ').match(/납\s*품\s*장\s*소\s*[:：\-]?\s*(?:[①-⑳\d.)\s]*)(부산광역시|울산광역시|경상남도|서울특별시|경기도|대구광역시|경상북도|전라남도|전라북도|충청남도|충청북도|인천광역시|대전광역시|광주광역시|강원특별자치도|제주특별자치도)[^\n\r]{0,120}/);
+  if(address&&!delivery){const value=address[0].replace(/^납\s*품\s*장\s*소\s*[:：\-]?\s*/,'').replace(/\s+/g,' ').trim();delivery={address:value,region:regionFromAddress(address[1]),source:d.url};}
  }catch{reports.push({name:d.name,url:d.url,status:'unreadable'})}}
- const result={scope,scopeEvidence:evidence,documentReview:{checkedAt:stamp(Date.now()),reports,complete:reports.length>0&&reports.every(r=>r.status==='read')&&!row.documentsPossiblyTruncated},disability:{status:clauses.length?'source-text-found':'unverified',clauses}};
+ const result={scope,scopeEvidence:evidence,...(delivery?{deliveryLocation:delivery}:{}),documentReview:{checkedAt:stamp(Date.now()),reports,complete:reports.length>0&&reports.every(r=>r.status==='read')&&!row.documentsPossiblyTruncated},disability:{status:clauses.length?'source-text-found':'unverified',clauses}};
  cache[row.id]={fingerprint,checkedAt:Date.now(),result};return {...row,...result};
 }
 async function collect(key,previous,cache={},now=Date.now(),options={}){
@@ -56,13 +60,14 @@ async function collect(key,previous,cache={},now=Date.now(),options={}){
  // Resume least recently reviewed candidates first, rather than starving rows beyond the batch.
  normalized.sort((a,b)=>(docs[a.id]?.checkedAt||0)-(docs[b.id]?.checkedAt||0));
  const reviewStart=Date.now();for(const n of normalized){if(missing.has(n.number))continue;
-  const fresh=docs[n.id]?.fingerprint===JSON.stringify([n.title,n.deadline,n.documents])&&Date.now()-docs[n.id].checkedAt<4*3600000;
+  const fresh=docs[n.id]?.fingerprint===JSON.stringify(['raw-food-v2',n.title,n.deadline,n.documents])&&Date.now()-docs[n.id].checkedAt<4*3600000;
   if(!fresh&&(processed>=60||Date.now()-reviewStart>360000)){pending++;if(n.scope!=='attachment-required')checked.push(n);continue}
   checked.push(await inspect(n,docs,readDocument,options.documentFetch));if(!fresh)processed++;
  }
  console.log('Seafood original attachments: '+processed+' candidates reviewed; '+pending+' pending');
  const notices=checked.filter(n=>n.scope!=='attachment-required'&&valid(n,Date.now()));
  const location=await enrichRegions(notices,call,cache.regions||(cache.regions={}),now,Math.min(80,call.remaining?.()??80));
+ for(const n of notices)if(n.deliveryLocation?.region){n.institutionAddress=n.locationAddress;n.institutionRegion=n.region;n.locationAddress=n.deliveryLocation.address;n.region=n.deliveryLocation.region;n.regionBasis='delivery-address';}
  notices.sort((a,b)=>Number(!['부산','울산','경남'].includes(a.region))-Number(!['부산','울산','경남'].includes(b.region))||a.deadline.localeCompare(b.deadline));
  return {schemaVersion:1,domain:'seafood-supply-notices',checkedAt:stamp(Date.now()),run:{id:process.env.GITHUB_RUN_ID||null,attempt:process.env.GITHUB_RUN_ATTEMPT||null,event:process.env.GITHUB_EVENT_NAME||'local'},coverage:{g2b:'completed',eat:'not-integrated',s2b:'not-integrated',regionalBoards:'route-links-only'},location,review:{candidates:normalized.length,documentsProcessed:processed,pending,unconfirmedScope:checked.filter(n=>n.scope==='attachment-required').length},notices};
 }
@@ -72,4 +77,4 @@ async function main(){const dir=__dirname,read=async(name,fallback)=>{try{return
  catch(e){status.error=String(e.message).replace(/https?:\S+/g,'[endpoint]').slice(0,160);console.error('Seafood collection failed; previous feed retained');process.exitCode=1;}
  finally{await fs.writeFile(path.join(dir,'cache.json'),JSON.stringify(cache));await fs.writeFile(path.join(dir,'status.json'),JSON.stringify(status,null,2)+'\n');}
 }
-if(require.main===module)main();module.exports={normalize,valid,kind,excerpts,inspect,collect};
+if(require.main===module)main();module.exports={normalize,valid,kind,excerpts,inspect,collect,unrelated};
