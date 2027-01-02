@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "domain": "seafood-supply-notices",
-  "checkedAt": "2027-01-02 10:55",
+  "checkedAt": "2027-01-02 11:00",
   "run": {
-    "id": "53232058059",
+    "id": "53232689091",
     "attempt": "1",
     "event": "workflow_dispatch"
   },
@@ -14,80 +14,187 @@
     "regionalBoards": "route-links-only"
   },
   "location": {
-    "status": "pending",
-    "checkedAt": "2027-01-02 10:52",
-    "lastSuccessAt": "2027-01-02 10:52",
-    "lookups": 80,
+    "status": "complete",
+    "checkedAt": "2027-01-02 10:58",
+    "lastSuccessAt": "2027-01-02 10:58",
+    "lookups": 71,
     "unavailable": false,
     "errorCode": null,
-    "verified": 12,
-    "total": 42
+    "verified": 31,
+    "total": 31
   },
   "review": {
-    "candidates": 71,
-    "documentsProcessed": 60,
-    "pending": 11,
-    "unconfirmedScope": 18,
-    "postCollectionExclusions": [
-      {
-        "id": "R26BK01914783-000",
-        "title": "2027. 1학기 오송초등학교 위탁급식(도시락)납품업체 선정 입찰 공고(규격가격동시입찰)",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01925531-001",
-        "title": "2027년 홍성교도소서산지소 식자재(김치류) 구매",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01929142-000",
-        "title": "2026년 수산식품 가공설비 지원사업(해림참바다) 수압식 생선 비늘제거기 구입-민간대행",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01929150-000",
-        "title": "2026년 수산식품 가공설비 지원사업(성광수산) 수압식 생선 비늘제거기 구입-민간대행",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01928217-000",
-        "title": "2026년 수산식품 가공설비 지원사업(새우탈각기)(계약대행)",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01909215-000",
-        "title": "금천초등학교 위탁급식(도시락) 납품업체 선정 입찰 공고[2단계(규격.가격 동시)]",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01908783-000",
-        "title": "2027학년도 대전중앙초등학교 위탁급식(도시락) 납품업체 선정 공고",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01915537-000",
-        "title": "2027학년도 이리송학초등학교 위탁급식(도시락) 납품업체 선정을 위한 2단계(규격·가격 동시) 입찰 공고",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01916594-000",
-        "title": "2027학년도 금양중학교 운반위탁급식(벌크식) 납품업체 선정 입찰 공고",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01925496-001",
-        "title": "2027학년도 진해중앙고등학교 위탁급식(도시락)납품업체선정 2단계(규격,가격동시)입찰 변경공고",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      },
-      {
-        "id": "R26BK01925173-000",
-        "title": "한솔초등학교 급식실 현대화에 따른 위탁급식(도시락) 납품업체 선정",
-        "reason": "Food ingredient scope excludes processing equipment/prepared meals/unrelated lots"
-      }
-    ],
-    "policy": "raw-food-v2"
+    "candidates": 44,
+    "documentsProcessed": 44,
+    "pending": 0,
+    "unconfirmedScope": 13
   },
   "notices": [
+    {
+      "id": "R26BK01929476-000",
+      "number": "R26BK01929476",
+      "order": "000",
+      "title": "2027년 장애인거주시설 이레마을 식자재 납품업체 입찰 공고",
+      "organization": "장애인거주시설 이레마을",
+      "institutionCode": "Z031831",
+      "publishedAt": "2026-12-30",
+      "deadline": "2027-01-08 10:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929476&bidPbancOrd=000",
+      "source": "g2b",
+      "kind": "bid",
+      "cancelled": false,
+      "documents": [
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+          "name": "2027 식자재 납품업체 입찰 공고문.hwp"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+          "name": "2027 식자재 납품업체 입찰 공고문.pdf"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+          "name": "(별지 1호)~(별지 10호).hwp"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+          "name": "(별지 11호) 식자재 단가 목록표.xlsx"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+          "name": "식자재 납품계약 특수조건.hwp"
+        }
+      ],
+      "locationAddress": "경상남도 산청군 산청읍 동의보감로312번길",
+      "regionBasis": "institution-address",
+      "disability": {
+        "status": "unverified",
+        "clauses": []
+      },
+      "region": "경남",
+      "items": "[1^5011159801^식육류] · 식육류",
+      "scope": "attachment-confirmed",
+      "scopeEvidence": {
+        "text": "0,000,000원 (금 일억오천만원정, 부가가치세 포함) ※ 2027년 예산서를 기준으로 산정했으며, 기관 운영 사정에 따라 가감될 수 있음. ○ 납품품목 : 농산물류, 두부류, 수산물류, 축산물류, 가금류, 잡곡류, 공산품류 등 ○ 기초금액 : 금2,823,053원(품목별 단가 합계액, 부가가치세 포함) ○ 입찰방법 : 전자입찰, 일반단가계약(품목별 단가합계), 적격",
+        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+      },
+      "documentsPossiblyTruncated": false,
+      "contractMethod": "일반경쟁",
+      "bidMethod": "전자입찰",
+      "documentReview": {
+        "checkedAt": "2027-01-02 11:00",
+        "reports": [
+          {
+            "name": "2027 식자재 납품업체 입찰 공고문.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "characters": 6783
+          },
+          {
+            "name": "2027 식자재 납품업체 입찰 공고문.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "characters": 6228
+          },
+          {
+            "name": "(별지 1호)~(별지 10호).hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "characters": 9113
+          },
+          {
+            "name": "(별지 11호) 식자재 단가 목록표.xlsx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "unreadable"
+          },
+          {
+            "name": "식자재 납품계약 특수조건.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "characters": 6025
+          }
+        ],
+        "complete": false
+      }
+    },
+    {
+      "id": "R26BK01927110-000",
+      "number": "R26BK01927110",
+      "order": "000",
+      "title": "경남경찰청 어린이집 2027학년도 식자재업체 선정입찰 공고",
+      "organization": "경남경찰청 어린이집",
+      "institutionCode": "Z036455",
+      "publishedAt": "2026-12-28",
+      "deadline": "2027-01-15 18:00",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927110&bidPbancOrd=000",
+      "source": "g2b",
+      "kind": "supplier",
+      "cancelled": false,
+      "documents": [
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+          "name": "2027 물품구매특수조건.hwp"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+          "name": "2027 식자재 납품 신청서.hwp"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+          "name": "2027 식자재납품 선정 공고.hwp"
+        },
+        {
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+          "name": "2027 식자재납품 선정 공고.pdf"
+        }
+      ],
+      "locationAddress": "경상남도 창원시 성산구 비음로55번길",
+      "regionBasis": "institution-address",
+      "disability": {
+        "status": "unverified",
+        "clauses": []
+      },
+      "region": "경남",
+      "items": "[1^5022110101^곡류] · 곡류",
+      "scope": "attachment-confirmed",
+      "scopeEvidence": {
+        "text": "현황 보관창고( ㎡),냉동고( ㎡),냉장고( ㎡), 숙성실( ㎡), 전처리 작업공간( ㎡) 농약검사실( ㎡),기타( ㎡) 필수 3 축ㆍ수산물 작업 동물복지인증서.HACCP 적용인증서 1부 ※최근서류 사본 첨부 1. 최근 인증일자 : 2. 인증확인서류 제출 해당 업체 4 냉동ㆍ냉장 탑차 현황 ※전 차량등록증 사",
+        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+      },
+      "documentsPossiblyTruncated": false,
+      "contractMethod": "제한경쟁",
+      "bidMethod": "전자입찰",
+      "documentReview": {
+        "checkedAt": "2027-01-02 10:59",
+        "reports": [
+          {
+            "name": "2027 물품구매특수조건.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "characters": 1626
+          },
+          {
+            "name": "2027 식자재 납품 신청서.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "characters": 10875
+          },
+          {
+            "name": "2027 식자재납품 선정 공고.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "characters": 4102
+          },
+          {
+            "name": "2027 식자재납품 선정 공고.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "characters": 3922
+          }
+        ],
+        "complete": true
+      }
+    },
     {
       "id": "R26BK01916036-000",
       "number": "R26BK01916036",
@@ -115,13 +222,13 @@
           "name": "첨부2.식자재 납품 단가견적서.xlsx"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "충청남도 서천군 종천면 충서로302번길",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "충남",
       "items": "[1^5011159801^식육류] · 식육류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -132,7 +239,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:52",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "서천군노인복지관_입찰공고_제2026-8호_재공고.pdf",
@@ -190,13 +297,13 @@
           "name": "1. 2027년 입찰 모집공고.pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경상북도 안동시 경동로 342 ",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경북",
       "items": "[1^5310270402^단체급식준비또는제공용의상] · 단체급식준비또는제공용의상",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -207,7 +314,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "1. 2027년 입찰 모집공고.hwp",
@@ -276,13 +383,13 @@
           "name": "1.보현요양원 입찰 공고문 26.12.24.pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경상북도 경산시 와촌면 상암길37길",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경북",
       "items": "[1^5040990101^채소류] · 채소류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -293,7 +400,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "1.보현요양원 입찰 공고문 26.12.24.hwp",
@@ -380,7 +487,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "2027년 식자재 납품업체 선정 입찰 (유의사항 및 관련서식).hwp",
@@ -463,7 +570,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "2027년 그린환경센터 구내식당 식재료 품목내역서.xlsx",
@@ -536,7 +643,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "계약특수조건_2027_재공고.docx",
@@ -598,13 +705,13 @@
           "name": "각종 규정.zip"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "제주특별자치도 서귀포시 서호남로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "제주",
       "items": "[1^5011159801^식육류] · 식육류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -615,7 +722,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:55",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "전자입찰 안내 공고(2027년도 경비함정 주부식 공급 단가계약).pdf",
@@ -683,13 +790,13 @@
           "name": "안성시장애인복지관 2027년 식자재 납품업체 선정 입찰 공고 (1).pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경기도 안성시 배티로 1097, 2층 식당 입찰 및 계약방법 제한일반경쟁(지역제한) 및 협상(제안서 평가 및 제안 설명) 입찰서류 제출기간 2026.12.22.(화) ~ 2027.1.1.(금) 18:00까지",
+      "regionBasis": "delivery-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경기",
       "items": "[1^5046700101^배추김치] · 배추김치",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -699,8 +806,13 @@
       "documentsPossiblyTruncated": false,
       "contractMethod": "일반경쟁",
       "bidMethod": "전자입찰",
+      "deliveryLocation": {
+        "address": "경기도 안성시 배티로 1097, 2층 식당 입찰 및 계약방법 제한일반경쟁(지역제한) 및 협상(제안서 평가 및 제안 설명) 입찰서류 제출기간 2026.12.22.(화) ~ 2027.1.1.(금) 18:00까지",
+        "region": "경기",
+        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920972&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+      },
       "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "안성시장애인복지관 2027 단가 견적표 (1).xlsx",
@@ -720,7 +832,9 @@
           }
         ],
         "complete": false
-      }
+      },
+      "institutionAddress": "경기도 안성시 배티로",
+      "institutionRegion": "경기"
     },
     {
       "id": "R26BK01925997-000",
@@ -757,13 +871,13 @@
           "name": "2027년 제주소년원 학생식당 부식류 입찰 식품규격서 및 기초단가금액(공고용).xlsx"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "제주특별자치도 제주시 애월읍 장소로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "제주",
       "items": "[1^1015150801^가지종자또는종묘] · 가지종자또는종묘",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -774,7 +888,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:55",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "2027년 제주소년원 학생급식 부식류 구매 입찰 공고(변환용).pdf",
@@ -839,13 +953,13 @@
           "name": "행복재활원 식자재납품 공고.pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경상북도 상주시 개운1길",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경북",
       "items": "[1^5046700101^배추김치] · 배추김치",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -856,7 +970,7 @@
       "contractMethod": "일반경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "행복재활원 식자재단가리스트 및 산출내역서 양식.xlsx",
@@ -880,93 +994,6 @@
             "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929852&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
             "status": "read",
             "characters": 4322
-          }
-        ],
-        "complete": false
-      }
-    },
-    {
-      "id": "R26BK01929476-000",
-      "number": "R26BK01929476",
-      "order": "000",
-      "title": "2027년 장애인거주시설 이레마을 식자재 납품업체 입찰 공고",
-      "organization": "장애인거주시설 이레마을",
-      "institutionCode": "Z031831",
-      "publishedAt": "2026-12-30",
-      "deadline": "2027-01-08 10:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929476&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "bid",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "2027 식자재 납품업체 입찰 공고문.hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "2027 식자재 납품업체 입찰 공고문.pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "(별지 1호)~(별지 10호).hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "(별지 11호) 식자재 단가 목록표.xlsx"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
-          "name": "식자재 납품계약 특수조건.hwp"
-        }
-      ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "",
-      "items": "[1^5011159801^식육류] · 식육류",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "0,000,000원 (금 일억오천만원정, 부가가치세 포함) ※ 2027년 예산서를 기준으로 산정했으며, 기관 운영 사정에 따라 가감될 수 있음. ○ 납품품목 : 농산물류, 두부류, 수산물류, 축산물류, 가금류, 잡곡류, 공산품류 등 ○ 기초금액 : 금2,823,053원(품목별 단가 합계액, 부가가치세 포함) ○ 입찰방법 : 전자입찰, 일반단가계약(품목별 단가합계), 적격",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "일반경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
-        "reports": [
-          {
-            "name": "2027 식자재 납품업체 입찰 공고문.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 6783
-          },
-          {
-            "name": "2027 식자재 납품업체 입찰 공고문.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 6228
-          },
-          {
-            "name": "(별지 1호)~(별지 10호).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 9113
-          },
-          {
-            "name": "(별지 11호) 식자재 단가 목록표.xlsx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "unreadable"
-          },
-          {
-            "name": "식자재 납품계약 특수조건.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929476&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 6025
           }
         ],
         "complete": false
@@ -1007,13 +1034,13 @@
           "name": "01. 2027 서울경찰청어린이집 식자재 납품업체 선정 공고.pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "서울특별시 종로구 사직로8길",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "서울",
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1024,7 +1051,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "01. 2027 서울경찰청어린이집 식자재 납품업체 선정 공고.hwp",
@@ -1111,7 +1138,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "1. 관악경찰서경찰서어린이집식자재납품업체 선정 공고(2027).hwpx",
@@ -1177,13 +1204,13 @@
           "name": "4. 27년 상반기 식자재 입찰 견적서 2차.xlsx"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경상북도 경산시 와촌면 상암길37길",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경북",
       "items": "[1^5040990101^채소류] · 채소류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1194,7 +1221,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:55",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "1.2027년 상반기 식자재 입찰공고 2차 (1).pdf",
@@ -1250,13 +1277,13 @@
           "name": "2027년 주몽재활원 단가견적서 및 식품규격서.xlsx"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "서울특별시 강동구 상암로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "서울",
       "items": "[1^1015152701^감자종자또는종묘] · 감자종자또는종묘",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1267,7 +1294,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "2027년 주몽재활원 식자재납품업체 선정 공고서.hwp",
@@ -1325,13 +1352,13 @@
           "name": "2027년 식자재 입찰 품목 리스트.xlsx"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경기도 포천시 신북면 청신로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경기",
       "items": "[1^5017200101^간장] · 간장",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1342,7 +1369,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "1. 2027년 노아의집 식자재 납품입찰 공고문(긴급공고).pdf",
@@ -1404,13 +1431,13 @@
           "name": "2027년 로뎀나무 공고문.pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "전북특별자치도 순창군 금과면 방계로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "전북",
       "items": "[1^5011159801^식육류] · 식육류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1421,7 +1448,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "로뎀나무_규격서.xlsx",
@@ -1471,13 +1498,13 @@
           "name": "2027년 식자재 규격 및 기초단가표_부송종합사회복지관.xlsx"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "전북특별자치도 익산시 무왕로22길",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "전북",
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1488,7 +1515,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "2027년 식자재 구매 전자입찰 공고문_부송종합사회복지관.pdf",
@@ -1538,13 +1565,13 @@
           "name": "2027년 경로식당 식자재납품업체선정 입찰공고.pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경상북도 포항시 북구 창포동",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경북",
       "items": "[1^5040990101^채소류] · 채소류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1555,7 +1582,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:52",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
@@ -1610,13 +1637,13 @@
           "name": "2027년 입찰 재공고문.pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "충청북도 제천시 의림대로33길",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "충북",
       "items": "[1^5011209908^식육함유가공품] · 식육함유가공품",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1627,7 +1654,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "2027년 입찰 재공고문.hwp",
@@ -1691,13 +1718,13 @@
           "name": "2027년 경북경찰청어린이집식자재납품업체_선정_공고_.hwp"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경상북도 안동시 풍천면 검무로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경북",
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1708,7 +1735,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "경북경찰청어린이집식자재납품업체_선정입찰참가신청서.hwp",
@@ -1770,13 +1797,13 @@
           "name": "첨부3. 강릉경찰서폴키즈어린이집_입찰참가신청서2026.hwp"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "강원특별자치도 강릉시 강릉대로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "강원",
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1787,7 +1814,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
@@ -1842,13 +1869,13 @@
           "name": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "강원특별자치도 삼척시 정상로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "강원",
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -1859,7 +1886,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
@@ -1937,7 +1964,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
@@ -2019,7 +2046,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:55",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "1. 입찰공고.hwpx",
@@ -2106,7 +2133,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:55",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "1. 입찰공고.hwpx",
@@ -2193,7 +2220,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 11:00",
         "reports": [
           {
             "name": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
@@ -2255,13 +2282,13 @@
           "name": "공고문 및 자료.hwp"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "광주광역시 서구 유덕로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "광주",
       "items": "[1^5040990101^채소류] · 채소류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -2272,7 +2299,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:53",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "2026. 12월 규격서22수정.xlsx",
@@ -2330,13 +2357,13 @@
           "name": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경기도 평택시 죽백6로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경기",
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -2347,7 +2374,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
@@ -2417,13 +2444,13 @@
           "name": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.pdf"
         }
       ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
+      "locationAddress": "경기도 수원시 장안구 금당로",
+      "regionBasis": "institution-address",
       "disability": {
         "status": "unverified",
         "clauses": []
       },
-      "region": "",
+      "region": "경기",
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
@@ -2434,7 +2461,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
+        "checkedAt": "2027-01-02 10:59",
         "reports": [
           {
             "name": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
@@ -2467,84 +2494,6 @@
           }
         ],
         "complete": false
-      }
-    },
-    {
-      "id": "R26BK01927110-000",
-      "number": "R26BK01927110",
-      "order": "000",
-      "title": "경남경찰청 어린이집 2027학년도 식자재업체 선정입찰 공고",
-      "organization": "경남경찰청 어린이집",
-      "institutionCode": "Z036455",
-      "publishedAt": "2026-12-28",
-      "deadline": "2027-01-15 18:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927110&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "supplier",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "2027 물품구매특수조건.hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "2027 식자재 납품 신청서.hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "2027 식자재납품 선정 공고.hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "name": "2027 식자재납품 선정 공고.pdf"
-        }
-      ],
-      "locationAddress": "",
-      "regionBasis": "unknown",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "",
-      "items": "[1^5022110101^곡류] · 곡류",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "현황 보관창고( ㎡),냉동고( ㎡),냉장고( ㎡), 숙성실( ㎡), 전처리 작업공간( ㎡) 농약검사실( ㎡),기타( ㎡) 필수 3 축ㆍ수산물 작업 동물복지인증서.HACCP 적용인증서 1부 ※최근서류 사본 첨부 1. 최근 인증일자 : 2. 인증확인서류 제출 해당 업체 4 냉동ㆍ냉장 탑차 현황 ※전 차량등록증 사",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:54",
-        "reports": [
-          {
-            "name": "2027 물품구매특수조건.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 1626
-          },
-          {
-            "name": "2027 식자재 납품 신청서.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 10875
-          },
-          {
-            "name": "2027 식자재납품 선정 공고.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 4102
-          },
-          {
-            "name": "2027 식자재납품 선정 공고.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 3922
-          }
-        ],
-        "complete": true
       }
     }
   ]
