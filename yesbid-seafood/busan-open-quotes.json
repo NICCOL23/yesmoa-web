@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "domain": "busan-seafood-open-quotes",
-  "checkedAt": "2027-01-02T04:57:32.535Z",
+  "checkedAt": "2027-01-02T05:00:59.379Z",
   "run": {
-    "id": "53250866403",
-    "attempt": "2",
+    "id": "53251432762",
+    "attempt": "1",
     "event": "workflow_dispatch"
   },
   "coverage": {
@@ -14,7 +14,7 @@
     "queryDays": 30,
     "previousActiveExactRecheck": true,
     "candidates": 82,
-    "detailed": 0,
+    "detailed": 82,
     "pending": 0,
     "errors": 0,
     "limitations": [
@@ -67,7 +67,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:41:11.001Z",
@@ -295,9 +295,10 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:25.026Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-unavailable",
         "specialDocumentCount": 0,
         "disability": [],
@@ -312,14 +313,14 @@
           }
         ],
         "unknown": [
-          "학교별 특수조건 첨부 미확인",
-          "학교별 필수서류·제출시점 미확인",
+          "개별 특수조건·공고문 판독 미확인",
+          "필수서류·제출시점 미확인",
           "첨부의 추가 납품조건 미확인",
           "장애인기업 첨부 참가조건 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:25.026Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 3,
         "read": 3,
         "status": "all-readable-text",
@@ -334,15 +335,21 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "42e9ddfa9151a5be30b766a31ba94c2b5c521af75e4a7e72a112f395d05076e5",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -388,9 +395,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:24.634Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -401,49 +409,56 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 9,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제6조(계약금액의 조정) ① 학교장은 급식 학생 수의 증감, 식단 변경 등 학교의 사정에 따라 계약된 식재료의 물량을 증감 조절할 수 있으며, 단가는 계약 시 제출한 산출내역서에 의한다. 이로 인한 계약금액은 조정된 것으로 간주한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 14,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제5조(계약보증금) 계약을 체결하고자 하는 자는 계약체결일까지 시행령 제51조에 따라 시행령 제37조 제2항에 규정된 현금 또는 보증서 등으로 계약보증금을 납부하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 13,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "11. 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 54,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "□ 위생관련 법정 서류 미제출 (건강진단 결과서 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 151,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "12. 구비서류 제출 이행 여부",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 55,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "② 배송차량 고장 및 수리, 교통사고 등 부득이한 사유로 사유서 및 증빙서류 제출 시 사후 배송차량 변경 신청을 예외적으로 인정할 수 있다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 61,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "delivery": [
@@ -452,42 +467,48 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 30,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 19,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제7조(납품방법) ① 계약상대자는 품질이 우수하고 안전한 식재료(검사에 필요한 서류 등을 포함한다)를 계약체결 후 학교장이 제시하는 “납품 요구서(발주서)”에 따라 지정된 시간까지 지정된 장소에 정돈하여 납품해야 하며 신선도를 유지하기 위해 항상 냉동·냉장차량을 이용하여야 하고 대면검수를 원칙으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 16,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑤ 식재료는 신선한 상태를 유지하여야 하며, 냉동차 또는 냉동․냉장차량을 이용하여 건강진단을 필한 자가 위생적이고 청결하게 운송하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 29,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제12조(배송차량 전수등록제 준수) ① 계약상대자는 NeaT(공공급식전자조달시스템)에 등록한 차량 이외의 수단으로 계약을 이행할 경우에 NeaT 시스템으로 사전 배송차량 변경을 요청하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 60,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 학교장은 검수 결과 신선도, 품질, 규격 등에 이상이 있을 때에는 반품 등 필요한 조치를 할 수 있으며(반품 시에는 반품확인서를 발급), 계약상대자는 즉시 이에 필요한 조치를 취하여 학교급식에 차질 없도록 하여야 한다. 이 때 반품 등으로 발생하는 일체의 비용은 계약상대자의 부담으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%98%A4%EB%A5%99%EB%8F%84%EC%B4%88%29.hwp&svrFileName=20261228090959440.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
             "line": 58,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "providedForms": [
@@ -498,11 +519,11 @@
           }
         ],
         "unknown": [
-          "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:24.634Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -517,13 +538,13 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "학교급식 식재료 구매계약 특수조건(오륙도초).hwp",
@@ -532,6 +553,12 @@
             "scope": "school-condition"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "708f9b6064e219da272deeb98c3346998cabd7763a3428846f6c9f0f0ea72bfe",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -577,9 +604,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:24.222Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -590,49 +618,56 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 9,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제6조(계약금액의 조정) ① 학교장은 급식 학생 수의 증감, 식단 변경 등 학교의 사정에 따라 계약된 식재료의 물량을 증감 조절할 수 있으며, 단가는 계약 시 제출한 산출내역서에 의한다. 이로 인한 계약금액은 조정된 것으로 간주한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 14,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제5조(계약보증금) 계약을 체결하고자 하는 자는 계약체결일까지 시행령 제51조에 따라 시행령 제37조 제2항에 규정된 현금 또는 보증서 등으로 계약보증금을 납부하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 13,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "11. 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 54,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "□ 위생관련 법정 서류 미제출 (건강진단 결과서 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 151,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "12. 구비서류 제출 이행 여부",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 55,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "② 배송차량 고장 및 수리, 교통사고 등 부득이한 사유로 사유서 및 증빙서류 제출 시 사후 배송차량 변경 신청을 예외적으로 인정할 수 있다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 61,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "delivery": [
@@ -641,42 +676,48 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 30,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 19,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제7조(납품방법) ① 계약상대자는 품질이 우수하고 안전한 식재료(검사에 필요한 서류 등을 포함한다)를 계약체결 후 학교장이 제시하는 “납품 요구서(발주서)”에 따라 지정된 시간까지 지정된 장소에 정돈하여 납품해야 하며 신선도를 유지하기 위해 항상 냉동·냉장차량을 이용하여야 하고 대면검수를 원칙으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 16,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑤ 식재료는 신선한 상태를 유지하여야 하며, 냉동차 또는 냉동․냉장차량을 이용하여 건강진단을 필한 자가 위생적이고 청결하게 운송하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 29,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제12조(배송차량 전수등록제 준수) ① 계약상대자는 NeaT(공공급식전자조달시스템)에 등록한 차량 이외의 수단으로 계약을 이행할 경우에 NeaT 시스템으로 사전 배송차량 변경을 요청하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 60,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 학교장은 검수 결과 신선도, 품질, 규격 등에 이상이 있을 때에는 반품 등 필요한 조치를 할 수 있으며(반품 시에는 반품확인서를 발급), 계약상대자는 즉시 이에 필요한 조치를 취하여 학교급식에 차질 없도록 하여야 한다. 이 때 반품 등으로 발생하는 일체의 비용은 계약상대자의 부담으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%5B%EB%B6%99%EC%9E%84%5D%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228082453580.hwp",
             "file": "[붙임]학교급식식재료구매계약특수조건.hwp",
             "line": 58,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "providedForms": [
@@ -692,11 +733,11 @@
           }
         ],
         "unknown": [
-          "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:24.222Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -705,7 +746,7 @@
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "청렴서약서(2021.3.1시행).hwp",
@@ -717,7 +758,7 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "개인정보이용제공 동의서(2027년).hwp",
@@ -732,6 +773,12 @@
             "scope": "school-condition"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "bde280b8f4b83ea8939f0127fa961d9f76cc4bbd74145e89eee4d838384703e0",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -777,7 +824,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:41:11.001Z",
@@ -997,9 +1044,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:23.674Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 4,
         "disability": [],
@@ -1009,14 +1057,16 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%EB%86%8D%EC%88%98%EA%B3%B5%EC%82%B0%ED%92%88+%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD.hwp&svrFileName=20261223091240244.hwp",
             "file": "농수공산품 입찰유의사항.hwp",
             "line": 3,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "농수공산품 입찰 업체는「중소기업기본법」 제2조제2항에 따른 소기업 또는 「소상공인 보호 및 지원에 관한 법률」 제2조에 따른 소상공인으로서 「중소기업 범위 및 확인에 관한 규정」에 따라 발급된 ‘소기업·소상공인 확인서’ 소지 업체이어야 합니다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 105,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "requiredDocuments": [
@@ -1025,56 +1075,64 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%EB%86%8D%EC%88%98%EA%B3%B5%EC%82%B0%ED%92%88+%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD.hwp&svrFileName=20261223091240244.hwp",
             "file": "농수공산품 입찰유의사항.hwp",
             "line": 3,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "농수공산품 입찰 업체는「중소기업기본법」 제2조제2항에 따른 소기업 또는 「소상공인 보호 및 지원에 관한 법률」 제2조에 따른 소상공인으로서 「중소기업 범위 및 확인에 관한 규정」에 따라 발급된 ‘소기업·소상공인 확인서’ 소지 업체이어야 합니다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 105,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제3조(계약문서) ① 계약문서는 계약서, 유의서, 물품 구매계약 일반조건, 식재료 구매계약 특수조건, 계약당사자가 계약체결시 제출한 계약금액 산출내역서(이하“산출내역서”라 한다) 등으로 구성하며, 산출내역서 상의 품목별 단가는 대금의 지급시 적용 기준이 된다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 9,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제6조(수량조절) 학교장은 급식 학생수의 증감 등 학교의 사정에 따라 계약된 식재료의 수량을 증감 조절할 수 있으며, 단가는 계약시 제출한 산출내역서에 의한다. 이로 인한 계약금액은 조정된 것으로 간주한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 14,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제5조(계약보증금) 계약을 체결하고자 하는 자는 계약체결일까지 시행령 제51조에 따라 시행령 제37조제2항에 규정된 현금 또는 보증서 등으로 계약보증금을 납부하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 13,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "11. 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 49,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "(건강진단 결과서 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B2%AD%ED%95%99%EC%B4%88%29.hwp&svrFileName=20261223135421692.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(청학초).hwp",
             "line": 132,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "□ 농수공산품 입찰(발주) 시 ‘제출서류’ 명시 □",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%EB%86%8D%EC%88%98%EA%B3%B5%EC%82%B0%ED%92%88+%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD.hwp&svrFileName=20261223091240244.hwp",
             "file": "농수공산품 입찰유의사항.hwp",
             "line": 2,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "delivery": [
@@ -1083,49 +1141,64 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 31,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑥ 운반차량은 냉장의 경우 10℃ 이하, 냉동의 경우 –18℃를 유지하여야 하고, 외부에서 온도변화를 확인할 수 있도록 임의조작이 방지된 온도기록 장치를 부착하여야 한다.",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B2%AD%ED%95%99%EC%B4%88%29.hwp&svrFileName=20261223135421692.hwp",
+            "file": "학교급식 식재료 구매계약 특수조건(청학초).hwp",
+            "line": 32,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정할 것",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 19,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B2%AD%ED%95%99%EC%B4%88%29.hwp&svrFileName=20261223135421692.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(청학초).hwp",
             "line": 18,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제8조(납품방법) ① 계약상대자는 품질이 우수하고 안전한 양질의 식재료(검사에 필요한 서류 등을 포함한다)를 계약체결 후 학교장이“매주 단위로 제시하는 납품 요구서”에 따라 매일 아침 지정된 시간까지 지정된 장소에 정돈하여 납품해야 하며 신선도를 유지하기 위해 항상 냉동․냉장차량을 이용하여야 하고 대면검수를 원칙으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 16,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑨ 냉동 및 냉장이 요구되는 제품은 납품시각까지 콜드체인시스템(Cold Chain System)을 유지하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 34,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 학교장은 검수 결과 신선도, 품질, 규격 등에 이상이 있을 때에는 반품 등 필요한 조치를 할 수 있으며(반품시에는 반품확인서를 발급), 계약상대자는 즉시 이에 필요한 조치를 취하여 학교급식에 차질 없도록 하여야 한다. 이 때 반품 등으로 발생하는 일체의 비용은 계약상대자의 부담으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%A4%91%EB%A6%AC%EC%B4%88%29.hwp&svrFileName=20261223091240270.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(중리초).hwp",
             "line": 53,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제8조(납품방법) ① 계약상대자는 품질이 우수하고 안전한 양질의 식재료(검사에 필요한 서류 등을 포함한다)를 계약체결 후 학교장이 “매주 단위로 제시하는 납품 요구서”에 따라 지정된 시간까지 지정된 장소에 정돈하여 납품해야 하며 신선도를 유지하기 위해 항상 냉동․냉장차량을 이용하여야 하고 대면검수를 원칙으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F23&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B2%AD%ED%95%99%EC%B4%88%29.hwp&svrFileName=20261223135421692.hwp",
             "file": "학교급식 식재료 구매계약 특수조건(청학초).hwp",
             "line": 15,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "providedForms": [
@@ -1141,11 +1214,11 @@
           }
         ],
         "unknown": [
-          "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:23.674Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 11,
         "read": 11,
         "status": "all-readable-text",
@@ -1196,13 +1269,13 @@
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "청렴서약서(2021.3.1시행).hwp",
@@ -1217,6 +1290,12 @@
             "scope": "school-condition"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "0eec7d0318aaffb0478cc792660f7ab8c15f189df980e64cb68338270c618673",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -1262,9 +1341,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:26.205Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -1275,49 +1355,56 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 9,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제6조(계약금액의 조정) ① 학교장은 급식 학생 수의 증감, 식단 변경 등 학교의 사정에 따라 계약된 식재료의 물량을 증감 조절할 수 있으며, 단가는 계약 시 제출한 산출내역서에 의한다. 이로 인한 계약금액은 조정된 것으로 간주한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 14,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제5조(계약보증금) 계약을 체결하고자 하는 자는 계약체결일까지 시행령 제51조에 따라 시행령 제37조 제2항에 규정된 현금 또는 보증서 등으로 계약보증금을 납부하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 13,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "11. 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 54,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "□ 위생관련 법정 서류 미제출 (건강진단 결과서 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 151,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "12. 구비서류 제출 이행 여부",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 55,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "② 배송차량 고장 및 수리, 교통사고 등 부득이한 사유로 사유서 및 증빙서류 제출 시 사후 배송차량 변경 신청을 예외적으로 인정할 수 있다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 61,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "delivery": [
@@ -1326,42 +1413,48 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 30,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 19,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제7조(납품방법) ① 계약상대자는 품질이 우수하고 안전한 식재료(검사에 필요한 서류 등을 포함한다)를 계약체결 후 학교장이 제시하는 “납품 요구서(발주서)”에 따라 지정된 시간까지 지정된 장소에 정돈하여 납품해야 하며 신선도를 유지하기 위해 항상 냉동·냉장차량을 이용하여야 하고 대면검수를 원칙으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 16,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑤ 식재료는 신선한 상태를 유지하여야 하며, 냉동차 또는 냉동․냉장차량을 이용하여 건강진단을 필한 자가 위생적이고 청결하게 운송하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 29,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제12조(배송차량 전수등록제 준수) ① 계약상대자는 NeaT(공공급식전자조달시스템)에 등록한 차량 이외의 수단으로 계약을 이행할 경우에 NeaT 시스템으로 사전 배송차량 변경을 요청하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 60,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 학교장은 검수 결과 신선도, 품질, 규격 등에 이상이 있을 때에는 반품 등 필요한 조치를 할 수 있으며(반품 시에는 반품확인서를 발급), 계약상대자는 즉시 이에 필요한 조치를 취하여 학교급식에 차질 없도록 하여야 한다. 이 때 반품 등으로 발생하는 일체의 비용은 계약상대자의 부담으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228140955718.hwp",
             "file": "학교급식 식재료 구매계약 특수조건.hwp",
             "line": 58,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "providedForms": [
@@ -1372,11 +1465,11 @@
           }
         ],
         "unknown": [
-          "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:26.205Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -1391,7 +1484,7 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "학교급식 식재료 구매계약 특수조건.hwp",
@@ -1403,9 +1496,15 @@
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "d73d6ce4de137c21d2036264a22be935622df5aa0eaebe16b4032165fd5a3a12",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -1451,9 +1550,10 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:26.590Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-unavailable",
         "specialDocumentCount": 0,
         "disability": [],
@@ -1473,14 +1573,14 @@
           }
         ],
         "unknown": [
-          "학교별 특수조건 첨부 미확인",
-          "학교별 필수서류·제출시점 미확인",
+          "개별 특수조건·공고문 판독 미확인",
+          "필수서류·제출시점 미확인",
           "첨부의 추가 납품조건 미확인",
           "장애인기업 첨부 참가조건 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:26.590Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -1495,7 +1595,7 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "(서식)청렴개인정보제공동의서.hwp",
@@ -1507,9 +1607,15 @@
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "fdf6a95760c6168874d62d6b9065af8e32ee37a421513e74e1fef1250f21955d",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -1518,7 +1624,7 @@
       "title": "2027년 1~2월 금명초등학교 농수공산품 소액수의",
       "organization": "금명초등학교",
       "region": "부산",
-      "locationAddress": "부산광역시 북구 금곡동 금명초등학교 급식실 ",
+      "locationAddress": "부산광역시 북구 금곡동 금명초등학교 급식실",
       "locationBasis": "official-delivery-address",
       "source": "eat",
       "url": "https://ns.eat.co.kr/NeaT/eats/index.html",
@@ -1555,9 +1661,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:25.765Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -1568,49 +1675,56 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 9,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제6조(계약금액의 조정) ① 학교장은 급식 학생 수의 증감, 식단 변경 등 학교의 사정에 따라 계약된 식재료의 물량을 증감 조절할 수 있으며, 단가는 계약 시 제출한 산출내역서에 의한다. 이로 인한 계약금액은 조정된 것으로 간주한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 14,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제5조(계약보증금) 계약을 체결하고자 하는 자는 계약체결일까지 시행령 제51조에 따라 시행령 제37조 제2항에 규정된 현금 또는 보증서 등으로 계약보증금을 납부하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 13,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "11. 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 54,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "□ 위생관련 법정 서류 미제출 (건강진단 결과서 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 151,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "12. 구비서류 제출 이행 여부",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 55,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "② 배송차량 고장 및 수리, 교통사고 등 부득이한 사유로 사유서 및 증빙서류 제출 시 사후 배송차량 변경 신청을 예외적으로 인정할 수 있다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 61,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "delivery": [
@@ -1619,42 +1733,48 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 30,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 19,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제7조(납품방법) ① 계약상대자는 품질이 우수하고 안전한 식재료(검사에 필요한 서류 등을 포함한다)를 계약체결 후 학교장이 제시하는 “납품 요구서(발주서)”에 따라 지정된 시간까지 지정된 장소에 정돈하여 납품해야 하며 신선도를 유지하기 위해 항상 냉동·냉장차량을 이용하여야 하고 대면검수를 원칙으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 16,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑤ 식재료는 신선한 상태를 유지하여야 하며, 냉동차 또는 냉동․냉장차량을 이용하여 건강진단을 필한 자가 위생적이고 청결하게 운송하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 29,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제12조(배송차량 전수등록제 준수) ① 계약상대자는 NeaT(공공급식전자조달시스템)에 등록한 차량 이외의 수단으로 계약을 이행할 경우에 NeaT 시스템으로 사전 배송차량 변경을 요청하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 60,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 학교장은 검수 결과 신선도, 품질, 규격 등에 이상이 있을 때에는 반품 등 필요한 조치를 할 수 있으며(반품 시에는 반품확인서를 발급), 계약상대자는 즉시 이에 필요한 조치를 취하여 학교급식에 차질 없도록 하여야 한다. 이 때 반품 등으로 발생하는 일체의 비용은 계약상대자의 부담으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%88%EB%AA%85%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%282026%29.hwp&svrFileName=20261228120300921.hwp",
             "file": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
             "line": 58,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "providedForms": [
@@ -1665,11 +1785,11 @@
           }
         ],
         "unknown": [
-          "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:25.765Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 6,
         "read": 6,
         "status": "all-readable-text",
@@ -1696,13 +1816,13 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "금명초등학교 급식식재료구매계약특수조건(2026).hwp",
@@ -1711,6 +1831,12 @@
             "scope": "school-condition"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "f93e1ee2703bb1b8dbc68ae08f40fd0309c692f47acc9acc1135d3b1a1243e4b",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -1755,7 +1881,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -1963,9 +2089,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:25.383Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -1975,7 +2102,8 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 20,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "requiredDocuments": [
@@ -1984,42 +2112,48 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 7,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제5조(계약보증금) 계약을 체결하고자 하는 자는 계약체결일까지 시행령 제51조에 따라 시행령 제37조 제2항에 규정된 현금 또는 보증서 등으로 계약보증금을 납부하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 11,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "11. 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 49,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "(건강진단 결과서 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 132,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "12. 구비서류 제출 이행 여부",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 50,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "위생관련 법정 서류 미제출",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 131,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "delivery": [
@@ -2028,35 +2162,40 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 31,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 17,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제8조(납품방법) ① 계약상대자는 품질이 우수하고 안전한 양질의 식재료(검사에 필요한 서류 등을 포함한다)를 계약체결 후 학교장이 “매주 단위로 제시하는 납품 요구서”에 따라 지정된 시간까지 지정된 장소에 정돈하여 납품해야 하며 신선도를 유지하기 위해 항상 냉동․냉장차량을 이용하여야 하고 대면검수를 원칙으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 14,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑤ 식재료는 신선한 상태를 유지하여야 하며, 냉동차 또는 냉동․냉장차량을 이용하여 건강진단을 필한 자가 위생적이고 청결하게 운송하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 30,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 학교장은 검수 결과 신선도, 품질, 규격 등에 이상이 있을 때에는 반품 등 필요한 조치를 할 수 있으며(반품 시에는 반품확인서를 발급), 계약상대자는 즉시 이에 필요한 조치를 취하여 학교급식에 차질 없도록 하여야 한다. 이 때 반품 등으로 발생하는 일체의 비용은 계약상대자의 부담으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85+%ED%95%B4%EC%9A%B4%EB%8C%80+%EC%86%A1%EC%A0%95%EC%B4%88+%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261224115526088.hwp",
             "file": "★ 해운대 송정초 급식식재료특수조건.hwp",
             "line": 53,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "providedForms": [
@@ -2067,11 +2206,11 @@
           }
         ],
         "unknown": [
-          "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:25.383Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -2080,7 +2219,7 @@
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "청렴서약서(2021.3.1시행).hwp",
@@ -2092,7 +2231,7 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "★ 해운대 송정초 급식식재료특수조건.hwp",
@@ -2101,6 +2240,12 @@
             "scope": "school-condition"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "e64e065d1fdbea44e5962c551443167acc282e29852428c9f5f2fbf44bcccf07",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -2146,9 +2291,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:26.969Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -2159,49 +2305,56 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 9,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제6조(계약금액의 조정) ① 학교장은 급식 학생 수의 증감, 식단 변경 등 학교의 사정에 따라 계약된 식재료의 물량을 증감 조절할 수 있으며, 단가는 계약 시 제출한 산출내역서에 의한다. 이로 인한 계약금액은 조정된 것으로 간주한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 14,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제5조(계약보증금) 계약을 체결하고자 하는 자는 계약체결일까지 시행령 제51조에 따라 시행령 제37조 제2항에 규정된 현금 또는 보증서 등으로 계약보증금을 납부하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 13,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "11. 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 54,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "□ 위생관련 법정 서류 미제출 (건강진단 결과서 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 151,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "12. 구비서류 제출 이행 여부",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 55,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "② 배송차량 고장 및 수리, 교통사고 등 부득이한 사유로 사유서 및 증빙서류 제출 시 사후 배송차량 변경 신청을 예외적으로 인정할 수 있다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 61,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "delivery": [
@@ -2210,42 +2363,48 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 30,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 19,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제7조(납품방법) ① 계약상대자는 품질이 우수하고 안전한 식재료(검사에 필요한 서류 등을 포함한다)를 계약체결 후 학교장이 제시하는 “납품 요구서(발주서)”에 따라 지정된 시간까지 지정된 장소에 정돈하여 납품해야 하며 신선도를 유지하기 위해 항상 냉동·냉장차량을 이용하여야 하고 대면검수를 원칙으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 16,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑤ 식재료는 신선한 상태를 유지하여야 하며, 냉동차 또는 냉동․냉장차량을 이용하여 건강진단을 필한 자가 위생적이고 청결하게 운송하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 29,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제12조(배송차량 전수등록제 준수) ① 계약상대자는 NeaT(공공급식전자조달시스템)에 등록한 차량 이외의 수단으로 계약을 이행할 경우에 NeaT 시스템으로 사전 배송차량 변경을 요청하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 60,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 학교장은 검수 결과 신선도, 품질, 규격 등에 이상이 있을 때에는 반품 등 필요한 조치를 할 수 있으며(반품 시에는 반품확인서를 발급), 계약상대자는 즉시 이에 필요한 조치를 취하여 학교급식에 차질 없도록 하여야 한다. 이 때 반품 등으로 발생하는 일체의 비용은 계약상대자의 부담으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.hwp&svrFileName=20261228092157569.hwp",
             "file": "학교급식식재료구매계약특수조건.hwp",
             "line": 58,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "providedForms": [
@@ -2256,11 +2415,11 @@
           }
         ],
         "unknown": [
-          "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:26.969Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -2281,15 +2440,21 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "b8d39d3c2fb5def090c46f8ca42a06f56f001cfc243a4cd8c3f30956b4a151a0",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -2335,9 +2500,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:27.356Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -2347,14 +2513,16 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 75,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑫ 농․수․공․잡곡은「식품위생법 시행령」에 의거 “집단급식소 식품판매업” 영업신고를 필한 업체를 말한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 39,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "requiredDocuments": [
@@ -2363,56 +2531,64 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 75,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제3조(계약문서) ① 계약문서는 계약서, 입찰 유의서, 계약 일반조건, 식재료 구매계약 특수조건, 계약당사자가 계약 체결 시 제출한 계약금액 산출내역서(이하 “산출내역서”라 한다) 등으로 구성하며, 산출내역서 상의 품목별 단가는 대금의 지급 시 적용 기준이 된다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 9,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제6조(계약금액의 조정) ① 학교장은 급식 학생 수의 증감, 식단 변경 등 학교의 사정에 따라 계약된 식재료의 물량을 증감 조절할 수 있으며, 단가는 계약 시 제출한 산출내역서에 의한다. 이로 인한 계약금액은 조정된 것으로 간주한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 14,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제5조(계약보증금) 계약을 체결하고자 하는 자는 계약체결일까지 시행령 제51조에 따라 시행령 제37조 제2항에 규정된 현금 또는 보증서 등으로 계약보증금을 납부하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 13,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "11. 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 58,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "□ 위생관련 법정 서류 미제출 (건강진단 결과서 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 157,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "12. 구비서류 제출 이행 여부",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 59,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "② 배송차량 고장 및 수리, 교통사고 등 부득이한 사유로 사유서 및 증빙서류 제출 시 사후 배송차량 변경 신청을 예외적으로 인정할 수 있다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 66,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "delivery": [
@@ -2421,42 +2597,48 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 30,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 19,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제7조(납품방법) ① 계약상대자는 품질이 우수하고 안전한 식재료(검사에 필요한 서류 등을 포함한다)를 계약체결 후 학교장이 제시하는 “납품 요구서(발주서)”에 따라 지정된 시간까지 지정된 장소에 정돈하여 납품해야 하며 신선도를 유지하기 위해 항상 냉동·냉장차량을 이용하여야 하고 대면검수를 원칙으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 16,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑤ 식재료는 신선한 상태를 유지하여야 하며, 냉동차 또는 냉동․냉장차량을 이용하여 건강진단을 필한 자가 위생적이고 청결하게 운송하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 29,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제12조(배송차량 전수등록제 준수) ① 계약상대자는 NeaT(공공급식전자조달시스템)에 등록한 차량 이외의 수단으로 계약을 이행할 경우에 NeaT 시스템으로 사전 배송차량 변경을 요청하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 65,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 학교장은 검수 결과 신선도, 품질, 규격 등에 이상이 있을 때에는 반품 등 필요한 조치를 할 수 있으며(반품 시에는 반품확인서를 발급), 계약상대자는 즉시 이에 필요한 조치를 취하여 학교급식에 차질 없도록 하여야 한다. 이 때 반품 등으로 발생하는 일체의 비용은 계약상대자의 부담으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F24&downFileName=%E2%98%85%EC%83%81%EB%8B%B9%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90+%EA%B8%89%EC%8B%9D+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EA%B5%AC%EB%A7%A4%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EC%B5%9C%EC%A2%85%29.hwp&svrFileName=20261224113957721.hwp",
             "file": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
             "line": 62,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "providedForms": [
@@ -2472,11 +2654,11 @@
           }
         ],
         "unknown": [
-          "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:27.356Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 5,
         "read": 5,
         "status": "all-readable-text",
@@ -2485,7 +2667,7 @@
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "청렴서약서(2021.3.1시행).hwp",
@@ -2497,7 +2679,7 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "★상당초등학교 급식 식재료 구매계약 특수조건(최종).hwp",
@@ -2512,6 +2694,12 @@
             "scope": "form"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "341152eab575aebf983158bf98ede2603738182b3c3468ac34cdb047ed04bc55",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -2557,9 +2745,10 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
-        "checkedAt": "2027-01-02T04:00:27.754Z",
+        "version": "seafood-conditions-v1",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-read",
         "specialDocumentCount": 1,
         "disability": [],
@@ -2570,35 +2759,40 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 16,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "제5조(계약보증금)   계약을 체결하고자 하는 자는 계약체결일까지 지방계약법 시행령 제 51조, 제52조에 따라 현금 또는 시행령 제37조제2항에 규정된 보증서 등으로 계약보증 금을 납부하여야 하나 시행령 제53조에 따라 계약보증금을 면제할 수 있다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 26,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "11. 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 109,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "③ 계약상대자는 제1항 및 제2항의 규정에 의한 분쟁기간 중이라도 식재료 구매계약의 수행을 중지하여서는 아니된다. [표 1] 식재료 납품업체 평가지표 구   분   평가항목   세 부 항 목   비고 ➊   품질 (Quality) 일반 품질 불량 사양 및 규격 미준수 수량 및 중량 부족 품질 등급 불량 미납, 미배송분 발생 포장 및 외관 불량 오염 및 신선도 불량 교차오염, 이물질 혼입 식품온도 불량 상품 변질 법적표시사항   법적 표시사항 준수 여부 원산지 표시사항 준수 여부 ➋   납기 (Delivery) 일반 납기   납품시각 준수 여부 반품 및 미배송 납기 미배송분 납품시각 준수 여부 반품 후 재배송(교환) 납품시각 준수 여부 ➌   위생 및 안전 (Safety) 배송차량 위생   차량 청소상태 불량 차량온도 및 표기 운반자 위생   운반자 위생불량 배송차량 안전   차량으로 인한 교내 사고 위생 관련 제출서류 위생관련 법정 서류 미제출 (건강진단 결과서 등) ➍   서비스(협조도) (Responsiveness) 클레임처리 협조도 반품 및 납품 거부 반품시 재납품 품질 불량 검수 협조도   대면검수 불이행 무책임한 배송(택배) 업무 협조도   시정서, 확인서 거부 및 미제출 ➎   기타 계약위임위탁   타업체 차량 이용 공급업체 점검   식약처 합동, 교육청 및 학교 자체 점검 시 지적발생(계약기간 내) 기타   그 외 식재료 납품 과실로 원활한 학교급식 운영에 차질을 발생한 경우 ※ 식재료 납품업체 평가결과 월 2회 이상 확인서를 제출한 자는 입찰참가자격 제한을 받게 됨. ※ 본 평가지표는 ｢ 학교급식 식재료 납품관리 매뉴얼｣ 에도 탑재되어 있음.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 201,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "12. 구비서류 제출 이행 여부",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 110,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "delivery": [
@@ -2607,35 +2801,40 @@
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 72,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑤ 조갯살, 새우살 등 패류는 물(얼음)을 뺀 실량으로 측정한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 44,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "②   계약상대자는   신선도를   유지하기   위해   항상   냉동 ․ 냉장차량을   이용하여   납품하는 식재료의   적정온도를   항상   유지해야   하며   납품   차량에는   온도계를   비치하여   항상 내부온도를 알 수 있도록 하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 39,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "⑨   냉동   및   냉장이   요구되는   제품은   납품시각까지   콜드체인시스템(Cold   Chain System)을 유지하여야 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 78,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           },
           {
             "text": "④ 학교장은 검수 결과 신선도, 품질, 규격 등에 이상이 있을 때에는 반품 등 필요한 조치를 할 수 있으며(반품시에는 반품확인서를 발급), 계약상대자는 즉시 이에 필요한 조치를 취하여 학교급식에 차질 없도록 하여야 한다. 이때 반품 등으로 발생하는 일체의 비용은 계약상대자의 부담으로 한다.",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F28&downFileName=%EA%B8%89%EC%8B%9D%EC%8B%9D%EC%9E%AC%EB%A3%8C%EA%B5%AC%EB%A7%A4%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4.pdf&svrFileName=20261228110312612.pdf",
             "file": "급식식재료구매특수조건.pdf",
             "line": 115,
-            "status": "source-confirmed"
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
           }
         ],
         "providedForms": [
@@ -2646,11 +2845,11 @@
           }
         ],
         "unknown": [
-          "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:00:27.754Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 4,
         "read": 4,
         "status": "all-readable-text",
@@ -2665,7 +2864,7 @@
             "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           },
           {
             "name": "급식식재료구매특수조건.pdf",
@@ -2677,9 +2876,15 @@
             "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
             "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
             "status": "read",
-            "scope": "common-rule"
+            "scope": "other"
           }
         ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "e916c942c106ef7073393b77a0ecd4f155e39681772f6d3fda87329819b8ac0d",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -2725,7 +2930,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:29.234Z",
         "specialStatus": "school-attachment-unavailable",
@@ -2829,7 +3034,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:28.868Z",
         "specialStatus": "school-attachment-read",
@@ -3018,7 +3223,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:28.474Z",
         "specialStatus": "school-attachment-read",
@@ -3186,7 +3391,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:29.616Z",
         "specialStatus": "school-attachment-read",
@@ -3368,7 +3573,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:30.959Z",
         "specialStatus": "school-attachment-read",
@@ -3563,7 +3768,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:31.781Z",
         "specialStatus": "school-attachment-read",
@@ -3763,7 +3968,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:30.488Z",
         "specialStatus": "school-attachment-read",
@@ -3969,7 +4174,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:29.987Z",
         "specialStatus": "school-attachment-read",
@@ -4158,7 +4363,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:31.407Z",
         "specialStatus": "school-attachment-unavailable",
@@ -4251,7 +4456,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:32.270Z",
         "specialStatus": "school-attachment-read",
@@ -4440,7 +4645,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:32.690Z",
         "specialStatus": "school-attachment-read",
@@ -4635,7 +4840,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:33.148Z",
         "specialStatus": "school-attachment-read",
@@ -4804,7 +5009,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:34.002Z",
         "specialStatus": "school-attachment-read",
@@ -4993,7 +5198,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:33.538Z",
         "specialStatus": "school-attachment-read",
@@ -5210,7 +5415,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:34.401Z",
         "specialStatus": "school-attachment-read",
@@ -5414,7 +5619,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:34.932Z",
         "specialStatus": "school-attachment-read",
@@ -5603,7 +5808,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:35.734Z",
         "specialStatus": "school-attachment-read",
@@ -5792,7 +5997,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:35.321Z",
         "specialStatus": "school-attachment-read",
@@ -5967,7 +6172,7 @@
         "amount": 1411130,
         "currency": "KRW",
         "vat": "excluded",
-        "scope": "mixed-food-total",
+        "scope": "seafood-total",
         "sourceText": "1411130"
       },
       "qualification": "수요기관별 1개 식품군 입찰 제한\nHACCP 인증업체 제한\n1. 지방자치단체를 당사자로하는 계약에관한 법률 시행령 제13조에 의한 자 및 관련\n법률에서정한 유자격자로, 농식품거래소에 등록및 승인을 필한 업체이어야 합니다\n2. 공직자의 이해충돌방지법 제12조에 따른 수의계약 체결 제한사유가 없는 업체이이\n여 합니다.(첨부의 계약이행통합서약서 작성 후 제출)",
@@ -5980,7 +6185,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -6149,7 +6354,7 @@
         "amount": 5756900,
         "currency": "KRW",
         "vat": "included",
-        "scope": "mixed-food-total",
+        "scope": "seafood-total",
         "sourceText": "5756900"
       },
       "qualification": "수요기관별 1개 식품군 입찰 제한\nHACCP 인증업체 제한\n1) 「농수산물 품질관리법」 제74조 및 같은 법 시행령 제24조에  따라 여건을 갖추고 해당 영업을 하는 업체이며, 식재료 공급에 필요한 시설이나 점포를 임차 또는 보유하고 있는 자로서 생산물배상책임보험에 가입하고 이를 증명할 수 있는 서류를 제시할 수 있는 자이어야 합니다.\n2) 방사능 검사 결과 확인서를 제출하여야 합니다.\n3) 「공직자의 이해충돌 방지법(2022. 5. 19. 시행)」제12조제1항 각 호에 해당하는자는 수의계약 체결이 제한되며, 같은 법 시행령 제14조제2항 및 「경상남도교육청 공직자의 이해충돌 방지제도 운영규정」 제10조에 따라 수의계약 체결 제한 대상인지를 확인하기 위하여 계약 체결 시 ‘계약이행통합서약서’를 별도 제출하여야 합니다.\n4)수산물 운반에 필요한 냉동·냉장 차량을 소유 또는 임차하고 있는 자로서 납품차량은 Neat배송차량 전수등록제도에 따라야 합니다. ",
@@ -6162,7 +6367,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -6397,7 +6602,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:36.142Z",
         "specialStatus": "school-attachment-read",
@@ -6603,7 +6808,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:36.724Z",
         "specialStatus": "school-attachment-unavailable",
@@ -6707,7 +6912,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:38.911Z",
         "specialStatus": "school-attachment-unavailable",
@@ -6800,7 +7005,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:38.510Z",
         "specialStatus": "school-attachment-read",
@@ -7041,7 +7246,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:39.237Z",
         "specialStatus": "school-attachment-read",
@@ -7227,7 +7432,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:37.611Z",
         "specialStatus": "school-attachment-read",
@@ -7427,7 +7632,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:38.030Z",
         "specialStatus": "school-attachment-read",
@@ -7633,7 +7838,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:37.111Z",
         "specialStatus": "school-attachment-read",
@@ -7860,7 +8065,7 @@
         "amount": 241580,
         "currency": "KRW",
         "vat": "included",
-        "scope": "mixed-food-total",
+        "scope": "seafood-total",
         "sourceText": "241580"
       },
       "qualification": "수요기관별 1개 식품군 입찰 제한\nHACCP 인증업체 제한\nHACCP인증업체로 참가자격을 제한합니다. (품목 : 수산물)\n1) HACCP인증업체로 참가자격을 제한합니다.\n2) 방사능 검사 결과 확인서를 제출하여야 합니다.\n3) 행안부 예규 및 지방계약법 시행령에 의거 수의결격대상 및 부정당업자가 아니어야 합니다.\n4) 공직자의 이해충돌 방지법 제12조에 따른 수의계약 체결 제한 대상이 아니어야 합니다.",
@@ -7873,7 +8078,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -8088,7 +8293,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:40.027Z",
         "specialStatus": "school-attachment-read",
@@ -8251,7 +8456,7 @@
       "title": "2027년 1,2월 구학초 학교급식 식재료(농수공) 구매 소액수의 견적공고 ",
       "organization": "구학초등학교",
       "region": "부산",
-      "locationAddress": "부산광역시 사상구 학감대로 49, 구학초 급식실 ",
+      "locationAddress": "부산광역시 사상구 학감대로 49, 구학초 급식실",
       "locationBasis": "official-delivery-address",
       "source": "eat",
       "url": "https://ns.eat.co.kr/NeaT/eats/index.html",
@@ -8288,7 +8493,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:39.636Z",
         "specialStatus": "school-attachment-unavailable",
@@ -8384,7 +8589,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:40.438Z",
         "specialStatus": "school-attachment-read",
@@ -8592,7 +8797,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:41.197Z",
         "specialStatus": "school-attachment-read",
@@ -8860,7 +9065,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:41.819Z",
         "specialStatus": "school-attachment-read",
@@ -9049,7 +9254,7 @@
         "text": "확인한 학교별 첨부에 장애인기업 우대·제한 명시 없음",
         "attachmentReview": "school-conditions-read"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:42.244Z",
         "specialStatus": "school-attachment-read",
@@ -9245,7 +9450,7 @@
         "text": "학교별 첨부 참가조건 미확인",
         "attachmentReview": "school-conditions-unavailable"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "checkedAt": "2027-01-02T04:00:42.618Z",
         "specialStatus": "school-attachment-unavailable",
@@ -9337,7 +9542,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -9471,7 +9676,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -9576,7 +9781,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -9779,7 +9984,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -10012,7 +10217,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:32.535Z",
@@ -10042,7 +10247,7 @@
         "files": []
       },
       "attachmentReviewAttempt": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 15,
         "read": 13,
         "status": "partial",
@@ -10141,7 +10346,7 @@
       },
       "conditionCollection": {
         "status": "partial",
-        "attemptedAt": "2027-01-02T04:57:45.361Z",
+        "attemptedAt": "2027-01-02T05:01:48.476Z",
         "version": "seafood-conditions-v1"
       }
     },
@@ -10187,7 +10392,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -10406,7 +10611,7 @@
         "amount": 3092540,
         "currency": "KRW",
         "vat": "included",
-        "scope": "mixed-food-total",
+        "scope": "seafood-total",
         "sourceText": "3092540"
       },
       "qualification": "수요기관별 1개 식품군 입찰 제한\n중요)계약시 실제 납품차량등록증/실제 납품기사 보건증 필히 제출\n납품시간(학기 8시:10-40분,방학 8:30-50분)엄수\n오후 배송 및 토요일 납품 있음.차량 청결상태 불량 3회 지적시 사유서 제출.\n영양사가 메일로 납품시 유의점 보내는것 잘 확인하고 첫날 서류(특히/보건증/차량등록증/배송기사사진) 챙겨서 납품. 김치는 숙성도 학교측과 협의하여 납품/시험증명서제출\n납품차량업체명 표기차량100미터육안으로 확인가능 차량 허용\n급식물품구매계약특수조건 필히 숙지후 입찰바람\n코로나19로 인한 학교학사일정 변경 및 천재지변으로 인한 입찰금액 변동될수 있음\n",
@@ -10419,7 +10624,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -10619,7 +10824,7 @@
         "amount": 12508920,
         "currency": "KRW",
         "vat": "included",
-        "scope": "mixed-food-total",
+        "scope": "seafood-total",
         "sourceText": "12508920"
       },
       "qualification": "수요기관별 1개 식품군 입찰 제한",
@@ -10632,7 +10837,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -10743,7 +10948,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -10848,7 +11053,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -11049,7 +11254,7 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
         "checkedAt": "2027-01-02T04:57:45.361Z",
@@ -11257,32 +11462,105 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:32.535Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 1,
         "disability": [],
         "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
-        "providedForms": [],
+        "requiredDocuments": [
+          {
+            "text": "⑤ 보건증이 있는 운반자가 급식 물품을 납품한다.",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F30&downFileName=%EA%B8%89%EC%8B%9D%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EB%B6%80%EC%8B%9D%29.hwp&svrFileName=20261230133053141.hwp",
+            "file": "급식계약 특수조건(부식).hwp",
+            "line": 12,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "냉장해동(10℃ 이하)",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F30&downFileName=%EA%B8%89%EC%8B%9D%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EB%B6%80%EC%8B%9D%29.hwp&svrFileName=20261230133053141.hwp",
+            "file": "급식계약 특수조건(부식).hwp",
+            "line": 74,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "providedForms": [
+          {
+            "name": "청렴서약서.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=ASIS%2F1803%2F30%2FFile&downFileName=%EC%B2%AD%EB%A0%B4%EC%84%9C%EC%95%BD%EC%84%9C.hwp&svrFileName=180330000000000.hwp",
+            "status": "attached-form-submission-timing-unconfirmed"
+          },
+          {
+            "name": "[용지]수의계약이행 통합서약서(부식+우수).hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F30&downFileName=%5B%EC%9A%A9%EC%A7%80%5D%EC%88%98%EC%9D%98%EA%B3%84%EC%95%BD%EC%9D%B4%ED%96%89+%ED%86%B5%ED%95%A9%EC%84%9C%EC%95%BD%EC%84%9C%28%EB%B6%80%EC%8B%9D%2B%EC%9A%B0%EC%88%98%29.hwp&svrFileName=20261230133053139.hwp",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:32.535Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "total": 7,
+        "read": 7,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "eat-2027년 1,2월 현품설명서(부식+우수식재료).xlsx",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F30&downFileName=eat-2027%EB%85%84+1%2C2%EC%9B%94+%ED%98%84%ED%92%88%EC%84%A4%EB%AA%85%EC%84%9C%28%EB%B6%80%EC%8B%9D%2B%EC%9A%B0%EC%88%98%EC%8B%9D%EC%9E%AC%EB%A3%8C%29.xlsx&svrFileName=20261230133053131.xlsx",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "청렴서약서.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=ASIS%2F1803%2F30%2FFile&downFileName=%EC%B2%AD%EB%A0%B4%EC%84%9C%EC%95%BD%EC%84%9C.hwp&svrFileName=180330000000000.hwp",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "급식계약 특수조건(부식).hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F30&downFileName=%EA%B8%89%EC%8B%9D%EA%B3%84%EC%95%BD+%ED%8A%B9%EC%88%98%EC%A1%B0%EA%B1%B4%28%EB%B6%80%EC%8B%9D%29.hwp&svrFileName=20261230133053141.hwp",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "eat-2027년 1,2월 식재료 발주서(부식+우수식재료).xlsx",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F30&downFileName=eat-2027%EB%85%84+1%2C2%EC%9B%94+%EC%8B%9D%EC%9E%AC%EB%A3%8C+%EB%B0%9C%EC%A3%BC%EC%84%9C%28%EB%B6%80%EC%8B%9D%2B%EC%9A%B0%EC%88%98%EC%8B%9D%EC%9E%AC%EB%A3%8C%29.xlsx&svrFileName=20261230133053117.xlsx",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "[용지]수의계약이행 통합서약서(부식+우수).hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F30&downFileName=%5B%EC%9A%A9%EC%A7%80%5D%EC%88%98%EC%9D%98%EA%B3%84%EC%95%BD%EC%9D%B4%ED%96%89+%ED%86%B5%ED%95%A9%EC%84%9C%EC%95%BD%EC%84%9C%28%EB%B6%80%EC%8B%9D%2B%EC%9A%B0%EC%88%98%29.hwp&svrFileName=20261230133053139.hwp",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
+            "status": "read",
+            "scope": "other"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "c8c9f33a49135ebc0b1ccbb267e5600c8c05ec9aa6b89b1a04cbcc7a4ccfec23",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -11327,32 +11605,73 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:32.535Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-unavailable",
         "specialDocumentCount": 0,
         "disability": [],
         "eligibility": [],
         "requiredDocuments": [],
         "delivery": [],
-        "providedForms": [],
+        "providedForms": [
+          {
+            "name": "청렴서약서.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=ASIS%2F1803%2F30%2FFile&downFileName=%EC%B2%AD%EB%A0%B4%EC%84%9C%EC%95%BD%EC%84%9C.hwp&svrFileName=180330000000000.hwp",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
           "개별 특수조건·공고문 판독 미확인",
           "필수서류·제출시점 미확인",
           "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "장애인기업 첨부 참가조건 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:32.535Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "total": 5,
+        "read": 5,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "농수공산품급식품구매예정량통계표(2027년1월2월)(입찰).xlsx",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F30&downFileName=%EB%86%8D%EC%88%98%EA%B3%B5%EC%82%B0%ED%92%88%EA%B8%89%EC%8B%9D%ED%92%88%EA%B5%AC%EB%A7%A4%EC%98%88%EC%A0%95%EB%9F%89%ED%86%B5%EA%B3%84%ED%91%9C%282027%EB%85%841%EC%9B%942%EC%9B%94%29%28%EC%9E%85%EC%B0%B0%29.xlsx&svrFileName=20261230113022312.xlsx",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "농수공산품현품설명서(2027년1월~2월).xlsx",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F12%2F30&downFileName=%EB%86%8D%EC%88%98%EA%B3%B5%EC%82%B0%ED%92%88%ED%98%84%ED%92%88%EC%84%A4%EB%AA%85%EC%84%9C%282027%EB%85%841%EC%9B%94%7E2%EC%9B%94%29.xlsx&svrFileName=20261230113022319.xlsx",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "청렴서약서.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=ASIS%2F1803%2F30%2FFile&downFileName=%EC%B2%AD%EB%A0%B4%EC%84%9C%EC%95%BD%EC%84%9C.hwp&svrFileName=180330000000000.hwp",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
+            "status": "read",
+            "scope": "other"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "31e1e2d5f7116711cd33e19d5550ba1c718f3fab7ff315250acce4f4d53025d2",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -11397,46 +11716,75 @@
         "status": "unconfirmed",
         "text": "첨부 명시 참가조건 미확인"
       },
-      "verifiedAt": "2027-01-02T04:55:07.385Z",
+      "verifiedAt": "2027-01-02T05:00:59.379Z",
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:57:32.535Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "specialStatus": "school-attachment-unavailable",
         "specialDocumentCount": 0,
         "disability": [],
         "eligibility": [],
         "requiredDocuments": [],
         "delivery": [],
-        "providedForms": [],
+        "providedForms": [
+          {
+            "name": "청렴서약서.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=ASIS%2F1803%2F30%2FFile&downFileName=%EC%B2%AD%EB%A0%B4%EC%84%9C%EC%95%BD%EC%84%9C.hwp&svrFileName=180330000000000.hwp",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
           "개별 특수조건·공고문 판독 미확인",
           "필수서류·제출시점 미확인",
           "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "장애인기업 첨부 참가조건 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:57:32.535Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "total": 3,
+        "read": 3,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "공공급식전자조달시스템 전자입찰유의서.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=COMM%2F2023%2F04%2F12&downFileName=%EA%B3%B5%EA%B3%B5%EA%B8%89%EC%8B%9D%EC%A0%84%EC%9E%90%EC%A1%B0%EB%8B%AC%EC%8B%9C%EC%8A%A4%ED%85%9C+%EC%A0%84%EC%9E%90%EC%9E%85%EC%B0%B0%EC%9C%A0%EC%9D%98%EC%84%9C.hwp&svrFileName=20230412174545509.hwp",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "청렴서약서.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=ASIS%2F1803%2F30%2FFile&downFileName=%EC%B2%AD%EB%A0%B4%EC%84%9C%EC%95%BD%EC%84%9C.hwp&svrFileName=180330000000000.hwp",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "[개정전문]지방자치단체 입찰 및 계약집행기준.hwp",
+            "source": "https://ns.eat.co.kr/innorix/exam/download.jsp?pathName=EP%2FTM%2F2026%2F11%2F01&downFileName=%5B%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8%5D%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4+%EC%9E%85%EC%B0%B0+%EB%B0%8F+%EA%B3%84%EC%95%BD%EC%A7%91%ED%96%89%EA%B8%B0%EC%A4%80.hwp&svrFileName=20261101000000001.hwp",
+            "status": "read",
+            "scope": "other"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "fingerprint": "046a279c614edb25522a8ed4c12777e05f8af89624c1aecb04e99048fdc9c3ef",
+        "version": "seafood-conditions-v1"
       }
     }
   ],
-  "conditionsCheckedAt": "2027-01-02T04:57:45.361Z",
+  "conditionsCheckedAt": "2027-01-02T05:01:48.476Z",
   "conditionCollection": {
-    "at": "2027-01-02T04:57:45.361Z",
+    "at": "2027-01-02T05:01:48.476Z",
     "run": {
-      "id": "53250866403",
+      "id": "53251432762",
       "event": "workflow_dispatch"
     },
     "reviewed": 16,
     "failed": 0,
-    "pending": 47,
-    "reused": 31,
+    "pending": 33,
+    "reused": 45,
     "partial": 2
   }
 }

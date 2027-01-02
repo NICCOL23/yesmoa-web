@@ -3936,7 +3936,7 @@
         "files": []
       },
       "attachmentReviewAttempt": {
-        "checkedAt": "2027-01-02T04:57:45.361Z",
+        "checkedAt": "2027-01-02T05:01:48.476Z",
         "total": 3,
         "read": 2,
         "status": "partial",
@@ -3963,7 +3963,7 @@
       },
       "conditionCollection": {
         "status": "partial",
-        "attemptedAt": "2027-01-02T04:57:45.361Z",
+        "attemptedAt": "2027-01-02T05:01:48.476Z",
         "version": "seafood-conditions-v1"
       }
     },
@@ -6604,17 +6604,17 @@
       }
     }
   ],
-  "conditionsCheckedAt": "2027-01-02T04:57:45.361Z",
+  "conditionsCheckedAt": "2027-01-02T05:01:48.476Z",
   "conditionCollection": {
-    "at": "2027-01-02T04:57:45.361Z",
+    "at": "2027-01-02T05:01:48.476Z",
     "run": {
-      "id": "53250866403",
+      "id": "53251432762",
       "event": "workflow_dispatch"
     },
     "reviewed": 16,
     "failed": 0,
-    "pending": 47,
-    "reused": 31,
+    "pending": 33,
+    "reused": 45,
     "partial": 2
   }
 }
