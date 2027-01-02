@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "domain": "scrap-metal-estimates",
+  "researchedAt": "2027-01-02",
+  "lookbackMonths": 1,
+  "cases": [
+    {
+      "id": "20261124005",
+      "name": "인천환경공단 선별 고철",
+      "region": "인천",
+      "date": "2026-12-04",
+      "quantity": 150000,
+      "unit": "kg",
+      "awardTotal": 48300000,
+      "group": "ferrous",
+      "note": "공고 수량 환산. 등급·세금·최종 실중량 미대조.",
+      "source": "https://www.re.or.kr/bid/viewBidResultPage.do?bidAdNum=20261124005&bidTimeNum=0",
+      "verifiedAt": "2027-01-02",
+      "result": "낙찰",
+      "priceType": "총액",
+      "derivedUnit": 322
+    },
+    {
+      "id": "20261125050",
+      "name": "안성시시설관리공단 고철류",
+      "region": "경기",
+      "date": "2026-12-07",
+      "quantity": 123000,
+      "unit": "kg",
+      "awardTotal": 36473000,
+      "group": "ferrous",
+      "note": "공고 수량 환산. 등급·세금·최종 실중량 미대조.",
+      "source": "https://www.re.or.kr/bid/viewBidResultPage.do?bidAdNum=20261125050&bidTimeNum=0",
+      "verifiedAt": "2027-01-02",
+      "result": "낙찰",
+      "priceType": "총액",
+      "derivedUnit": 296.5284552845528
+    },
+    {
+      "id": "20261202001",
+      "name": "양주권 자원회수시설 고철",
+      "region": "경기",
+      "date": "2026-12-10",
+      "quantity": 512000,
+      "originalQuantity": "512t",
+      "unit": "kg",
+      "awardTotal": 218294000,
+      "group": "ferrous",
+      "note": "공고512t를 kg로 환산. 소각/회수시설 성상 차이·세금 미대조.",
+      "source": "https://www.re.or.kr/bid/viewBidResultPage.do?bidAdNum=20261202001&bidTimeNum=0",
+      "verifiedAt": "2027-01-02",
+      "result": "낙찰",
+      "priceType": "총액",
+      "derivedUnit": 426.35546875
+    },
+    {
+      "id": "20261210042",
+      "name": "거창군 고철·캔류",
+      "region": "경남",
+      "date": "2026-12-21",
+      "quantity": 79000,
+      "unit": "kg",
+      "awardTotal": 41240000,
+      "group": "mixed-excluded",
+      "note": "경남 우선 참고. 고철·캔 혼합 총액이므로 순수 고철 계산 제외.",
+      "source": "https://www.re.or.kr/bid/viewBidResultPage.do?bidAdNum=20261210042&bidTimeNum=0",
+      "verifiedAt": "2027-01-02",
+      "result": "낙찰",
+      "priceType": "총액",
+      "derivedUnit": 522.0253164556962
+    }
+  ],
+  "records": [
+    {
+      "id": "onbid:202612-47292-00:2026-1200-072287",
+      "noticeNo": "920929",
+      "minimumBid": 36045000,
+      "vat": "면세",
+      "awardMode": "minimum-assumption",
+      "rows": [
+        {
+          "id": "sash",
+          "name": "알루미늄(샤시)",
+          "kg": 9150,
+          "grade": "샤시A",
+          "officialUnit": 2100,
+          "note": "A급 샤시 고시가 적용은 등급 가정. 원문 A급 확정 아님."
+        },
+        {
+          "id": "al-machine",
+          "name": "알루미늄(기계철)",
+          "kg": 9900,
+          "grade": null,
+          "officialUnit": 1700,
+          "note": "원문 품명 그대로 보존. 일반 기계철/고철로 바꾸지 않음. 공개 대응 시세 없어 공고 예정단가 가정."
+        }
+      ],
+      "warnings": [
+        "반출 요청일부터1일 이내 반출. 건물 내부 보관장소에서 직접 운반·상차, 인력·장비·비용 낙찰자 부담.",
+        "샤시·기계철을 분리 계근해 실중량으로 정산. 원문 제목은 안치단이며 표의 알루미늄 두 품목과 운영 제목을 함께 대조했다."
+      ],
+      "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920929&pbctNo=10134670",
+      "documents": [
+        {
+          "name": "920929-0.pdf",
+          "url": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17152011&atchSn=1&hashCrpsNo=BPNPHJPJGCHNFCNONNOLNNAGMALGJADMLNKFKKEPFFMHHOKICKOECNNJHOOFAPEP"
+        }
+      ],
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "onbid:202612-47844-00:2026-1200-072160",
+      "noticeNo": "921437",
+      "minimumBid": 49461333,
+      "vat": "포함",
+      "awardMode": "ferrous-reference",
+      "rows": [
+        {
+          "id": "mixed-iron",
+          "name": "비철금속 · 잡철 · 비압축",
+          "kg": 123653,
+          "grade": "경량A",
+          "officialUnit": 400,
+          "note": "원문 세부목록은 잡철. 경량A는 계산 가정이며 실제 등급 확정 아님. 소수점 예상량 미기재로 예정총액49,461,333원과 단순곱에133원 차이 원문 보존."
+        }
+      ],
+      "warnings": [
+        "연간 예상량,2주마다 반출. 총액입찰 후 kg 단가계약, 낙찰총액÷예상량 단가를 소수 첫째 자리에서 반올림.",
+        "공고 예정단가·최저가는 부가세 포함. 고시가는 별도이며 직접 동일 조건으로 비교하지 않는다."
+      ],
+      "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921437&pbctNo=10135871",
+      "documents": [
+        {
+          "name": "921437-0.hwp",
+          "url": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17151673&atchSn=5&hashCrpsNo=LECKFKEMLOFJCNBBDIAIAEMOELGGOIMGNMPBKKNDBPICJHFIPEPEBDJMBKNOEJEC"
+        },
+        {
+          "name": "921437-1.hwp",
+          "url": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17151673&atchSn=6&hashCrpsNo=LECKFKEMLOFJCNBBDIAIAEMOELGGOIMGNMPBKKNDBPICJHFIPEPEBDJMBKNOEJEC"
+        },
+        {
+          "name": "921437-2.hwp",
+          "url": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17151673&atchSn=7&hashCrpsNo=LECKFKEMLOFJCNBBDIAIAEMOELGGOIMGNMPBKKNDBPICJHFIPEPEBDJMBKNOEJEC"
+        }
+      ],
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "onbid:202612-47714-00:2026-1200-072844",
+      "noticeNo": "921307",
+      "minimumBid": 79481640,
+      "vat": "원문 확인 필요",
+      "awardMode": "ferrous-reference",
+      "rows": [
+        {
+          "id": "steel-structure",
+          "name": "고재 · steel beam, steel pipe 등",
+          "kg": 283863,
+          "grade": "중량B",
+          "officialUnit": 280,
+          "note": "중량B는 두께 미확인에 따른 계산 가정. 예정중량은 설계도서 추정치."
+        }
+      ],
+      "warnings": [
+        "미철거 상태. 전량 반출, 상차·운반·계근 비용 낙찰자 부담, 실중량 정산.",
+        "주된 영업소 경상북도 소재 유지 조건. 현장설명2027-01-04 10:00."
+      ],
+      "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921307&pbctNo=10135471",
+      "documents": [
+        {
+          "name": "921307-0.pdf",
+          "url": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17153324&atchSn=2&hashCrpsNo=CGMFDFJBLLLBEIOPFDIFMCNFFAFHEBLLKEKDAHNCFMMJHCEPDMONKPFGGBKOKCOI"
+        }
+      ],
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "onbid:202612-47544-00:2026-1200-070809",
+      "noticeNo": "921137",
+      "minimumBid": 15021000,
+      "vat": "원문 확인 필요",
+      "awardMode": "ferrous-reference",
+      "rows": [
+        {
+          "id": "iron",
+          "name": "고철(식용유통 포함) · 비압축",
+          "kg": 44300,
+          "grade": "경량A",
+          "officialUnit": 270,
+          "note": "경량A 가정. 실제 등급·불순물 현장 확인."
+        },
+        {
+          "id": "paint",
+          "name": "페인트통 · 비압축 · 무상",
+          "kg": 15900,
+          "grade": "free",
+          "officialUnit": 0,
+          "note": "무상 반출 품목. 회수 수입0원, 처리·운반 비용은 미확인."
+        },
+        {
+          "id": "spring",
+          "name": "침대스프링 · 비압축",
+          "kg": 15300,
+          "grade": "경량A",
+          "officialUnit": 200,
+          "note": "경량A 가정. 실제 등급 확정 아님."
+        }
+      ],
+      "warnings": [
+        "상반기 추정 매각량은 증감 가능. 종류별 예정단가 이상 입찰.",
+        "폐기물처리 관련 허가/신고와 품목 일치, 집게차 소유 또는 임차 증명 조건. 무상 페인트통 포함 반출·처리비 별도 확인."
+      ],
+      "source": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921137&pbctNo=10135176",
+      "documents": [
+        {
+          "name": "921137-0.hwpx",
+          "url": "https://www.onbid.co.kr/op/cm/syc/filemng/filemngprcs/FileMngPrcsController/dnldFile.do?atchFileLstNo=17152869&atchSn=1&hashCrpsNo=FMMKPBLELPDGCIFLFNLJCLNJMIFPOPNEPENDLGEJDFLLINBAGDHAKGNIJNFIOGCF"
+        }
+      ],
+      "verifiedAt": "2027-01-02"
+    }
+  ]
+}
