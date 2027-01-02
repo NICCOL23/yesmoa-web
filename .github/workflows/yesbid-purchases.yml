@@ -45,7 +45,7 @@ jobs:
             yesbid-purchase-state-v2-
       - name: Verify collection rules
         if: steps.existing.outputs.already != 'true'
-        run: node --test --test-isolation=none yesbid/purchase.test.cjs yesbid/notice-policy.test.cjs yesbid/recheck-region.test.cjs yesbid/purchase-cycle.test.cjs yesbid/audit-stages.test.cjs yesbid/disability-evidence.test.cjs yesbid/disability-scanner.test.mjs yesbid/purchase-transport.test.cjs yesbid/collection-attempt.test.cjs
+        run: node --test --test-isolation=none yesbid/purchase.test.cjs yesbid/notice-policy.test.cjs yesbid/recheck-region.test.cjs yesbid/purchase-cycle.test.cjs yesbid/audit-stages.test.cjs yesbid/disability-evidence.test.cjs yesbid/disability-scanner.test.mjs yesbid/purchase-transport.test.cjs yesbid/collection-attempt.test.cjs yesbid/preserve-regions.test.cjs
       - name: Check official HTTPS connectivity without credentials
         id: network
         if: steps.existing.outputs.already != 'true'
@@ -58,7 +58,6 @@ jobs:
         env:
           COLLECTOR_MAX_CALLS: '200'
           NETWORK_ATTEMPT: ${{ matrix.attempt }}
-          ONBID_SERVICE_KEY: ${{ secrets.ONBID_SERVICE_KEY }}
           G2B_SERVICE_KEY: ${{ secrets.G2B_SERVICE_KEY }}
         run: node yesbid/collection-attempt.cjs collect purchase
       - name: Publish collection result and verified feed
