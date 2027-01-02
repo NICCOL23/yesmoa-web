@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
   "kind": "sale",
-  "event": "workflow_dispatch",
-  "runId": "53222148138",
+  "event": "schedule",
+  "runId": "53270230170",
   "runAttempt": "1",
   "networkAttempt": "1",
-  "startedAt": "2027-01-02 09:21",
-  "finishedAt": "2027-01-02 09:22",
+  "startedAt": "2027-01-02 17:08",
+  "finishedAt": "2027-01-02 17:08",
   "status": "completed",
   "exitCode": 0,
   "count": 37,
   "sources": [
     {
       "source": "onbid",
-      "checkedAt": "2027-01-02 09:21",
+      "checkedAt": "2027-01-02 17:08",
       "count": 37
     },
     {
       "source": "g2b",
-      "checkedAt": "2027-01-02 09:21",
+      "checkedAt": "2027-01-02 17:08",
       "count": 0
     }
   ]
