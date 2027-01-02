@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "domain": "scrap-metal-price",
   "priceDate": "2027-01-02",
-  "checkedAt": "2027-01-02T01:00:35.932Z",
+  "checkedAt": "2027-01-02T01:08:31.850Z",
   "source": {
     "name": "다이렉트스크랩",
     "url": "https://www.directscrap.co.kr/html/scrapiron_main.php"
@@ -33,6 +33,18 @@
       "name": "경량A",
       "price": 300,
       "unit": "KRW/kg"
+    }
+  ],
+  "referenceRows": [
+    {
+      "name": "샤시A",
+      "price": 2500,
+      "unit": "KRW/kg",
+      "priceDate": "2027-01-02",
+      "source": "https://www.directscrap.co.kr/html2/main.php",
+      "minimumKg": 1000,
+      "vat": "별도",
+      "delivery": "도착도"
     }
   ]
 }
