@@ -2,7 +2,6 @@ name: YESBID purchase notice collection
 'on':
   workflow_dispatch:
   schedule:
-    - cron: '49 0 2 1 *' # temporary January 2 verification; remove after check
     - cron: '33 23,0-9 * * *'
 permissions:
   contents: write
