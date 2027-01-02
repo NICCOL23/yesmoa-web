@@ -1,440 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T15:51:35.302Z",
-  "feedCheckedAt": "2027-01-02 00:51",
+  "checkedAt": "2027-01-02T00:23:49.512Z",
+  "feedCheckedAt": "2027-01-02 09:21",
   "status": "partial",
   "total": 67,
-  "processed": 25,
+  "processed": 60,
   "confirmed": 0,
-  "pending": 3,
-  "failures": 1,
+  "pending": 65,
+  "failures": 58,
   "items": [
     {
-      "noticeId": "R26BK01906388-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "[붙임1] 입찰공고서 v1.1.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906388&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "991bdba2e792345ea14ebd42d3b91d01147818bd8b536f04075406ce964bd0f7",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[붙임2] 제안요청서(비상전력 설비 구매).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906388&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "4c9133f422f4cdfd230daf0ea853feec1da33b9cc45a0ee821219027320cc2d7",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[붙임1] 입찰공고서 v1.1.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906388&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "7f02d2dd51946d26a0a8f35d88b4774f089345263cd062baef49826812884cd8",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "(붙임4) 긴급입찰사유서(안).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906388&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "sha256": "8bd50cb375b4f305d7145280f47ba22ad5b0841052dbc92b27495cd732268843",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01925115-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "입찰공고문_1.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925115&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "8e612093399c4156a97a625597f5a65c9d3758d89ebe73ebed2755f50115566d",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2. 연구장비 규격서_GPU서버.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925115&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "d87b2de3c07c4b820ebf53237d4330e928ee73f8b1ad1b53b71df39ccb2bf466",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01923927-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "[공고문]_(전자입찰)_중앙도서관_평생교육원_시민평생교육_서버_구매.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923927&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "01db0f22465b6a4ceed4d96211484665e6b267083d50e23c011bfbb3af72e664",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[시방서-과업지시서]_중앙도서관_평생교육원_시민평생교육_관련_서버_구매_입찰(DST K shift 온오프라인 플랫폼 구축 서버 구매).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923927&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "d0e6ae7e3f6289ec5f2c6c7b38de590c2c50e89a6c6225acc121461a44428503",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[양식]_(공통)_개인정보수집및활용동의서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923927&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "48fac44cf0cb1aed623aa35d1ac9861f3b963ff0afd8c96fbd73bfee1b7b91bd",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[양식]_(공통)_청렴계약이행서약서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923927&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "sha256": "097c7fd842f602997602c947287ce980199d26192534b4a91c8737e051737f24",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[공고문]_(전자입찰)_중앙도서관_평생교육원_시민평생교육_서버_구매.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923927&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
-          "sha256": "8e01fbc528865966c80b1c338cebec340679496fb322e16d437b9b86e2cd5415",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01923253-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "[붙임1] [신산업분야특화선도대학] 2026년 신산업분야 특화 선도전문대학 지원사업 2.0 비품(노트북, 언어모델구축용장비) 구입 입찰 공고(재공고).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923253&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "534921da1ea23b6aefc2fe067ac47eb6a918ecceead251091a5fdbf8ffc2401d",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[붙임1] [신산업분야특화선도대학] 2026년 신산업분야 특화 선도전문대학 지원사업 2.0 비품(노트북, 언어모델구축용장비) 구입 입찰 공고(재공고).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923253&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "9db84ea237ce8dfb9576f878599d541c220c5ccd732d05dd4c4285a3586311dd",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[붙임2] 규격서.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923253&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "6de83d5ffcdf705111e683f10fc4d94c4a8ab4e3d996ac95dd74cd2470e46550",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[붙임3] 별지서식(재공고).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923253&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "sha256": "ce95bdf0693c67aacab77fbec886b7d064836c975c57c5cacf14b11aab7dbb9d",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01924022-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "입찰공고서_R26BK01924022.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924022&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "8bbb1cf994f93c8183a89f235533dae16ba5107ff44390c9c264e5dfde5e32ce",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "입찰공고서_R26BK01924022.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924022&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "49c341b77b536d50d46ccaeeb6f4cc7b28afa327308ac411ae48804b23b38a50",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "제주대학교 Coursera 교육 플랫폼 이용권 구매규격서(단일규격사유서포함).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924022&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "6474ee2be3a7713f3dea98a35b511d8983773fb43fae9a20d2f6ca69a8cf3a45",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "제주대학교 Coursera 교육 플랫폼 이용권 구매규격서(단일규격사유서포함).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924022&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "sha256": "97849b132fa5669e6769bb8be4dddad2d3f001fef758ff2b3ebb1ae949020838",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01924495-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "입찰공고.zip",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924495&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "cab20ec858e920a028559a0a326d1d3de352b0e6c1448a0794fb6016ddb66c67",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01922092-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "공고서_R26BK01922092-000.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922092&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "ba60c0923e0d7f613762a066237ce522ea25281c2bae115cf62e578a410233d9",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "공고서_R26BK01922092-000.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922092&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "a395123a1c50944b8cf2347734300f620eeb241796908cab62714d660c7ed490",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01920138-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "입찰공고문(나라장터)_터미널서버.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920138&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "c1c710d7cf8d68247f001fc879a1c29e46b9515118c7190b0dc077d8ce30b635",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "규격서_최종(터미널서버).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920138&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "5be71430c2f7ede335ff59a9013345e00f8998b70fc62bc8a9a14cda5b996209",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01919393-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "1. 입찰공고_[앵커] 데스크톱컴퓨터 구입.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919393&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "a026b071ebe6d431c5cb79cba6c95c42eecf32eeaf5d841926d667521df37302",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "1. 입찰공고_[앵커] 데스크톱컴퓨터 구입.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919393&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "a5a5b75786cfe710abf7b4d757249c034931b39ecc6541a286ce0485cc3ff1ed",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2. 데스크톱컴퓨터 규격서.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919393&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "42f21fde9f67a6d310230cc98376536d13bcb763111d84cfa3571640031af06d",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01917189-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "공고서(국가,고시이상,적격_대학 공용 소프트웨어(MS OVS-ES, UCM Lite, Adobe CCE)라이선스 구매).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917189&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "f4c5ee9334d209ebda36f52d23d81ac9427a4b4c9c84e367b0680ba7dc771834",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "공고서(국가,고시이상,적격_대학 공용 소프트웨어(MS OVS-ES, UCM Lite, Adobe CCE)라이선스 구매).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917189&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "007a00054c5b052feca517f4710f2477391badfc7c5c5ac590402d95a7686d75",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "규격서 등(대학 공용 소프트웨어(MS OVS-ES, UCM Lite, Adobe CCE) 라이선스 구매).zip",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917189&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "4dea3e4f125f5935d84aec6fb2e01d202bed08a15c0a74f64c2b239199374577",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01922704-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "붙임 1. 핵심기술과제 시제업체 선정 제안서 공모문 및 제안요청서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922704&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "9536541cf62eb4ba74667d56ebb6b43c969be0ec73bd539777eda2528102b248",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "붙임 1. 핵심기술과제 시제업체 선정 제안서 공모문 및 제안요청서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922704&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "10ef3149d7781b46d1864ce9a0684a42392b24c35fc5096c50f8c55f352454be",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01920113-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "0. 입찰공고문.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920113&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "d60ce625bfd4fe0676b436c9fe17c574f433fdea9c3a57f55a64e08d2f90cab8",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2. 규격서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920113&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "517868f2b79a856852c2dd44a27d9ba8dc2024175733a8a736a0c542e6697cc8",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01917049-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "공고서(국가_규가_고시금액 미만_공급).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917049&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "b8a6b2bd6e2dadbec99bd6a36ef1c89767094a88dd775027d32202aca269cbf7",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "공고서(국가_규가_고시금액 미만_공급).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917049&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "02fa3ebc988ac01333474db1ac6f71144de85d40ac1d3dcbd174f7504408bedc",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "규격서.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917049&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "468616eb5f7ea2ddde5b505ea42879904cb4fa294a1be9723bed4ff99a17a75e",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "규격서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917049&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "sha256": "824fcb3991e828d8a6fee2d29161f23a72f6753ed0b76b555f71649d5a55b0df",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01912045-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "공고서[R26BK01912045](국가,협상,고시이상).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912045&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "1185c0978ddf836ccad09fb996fdc9ff51398e381e157ba8f9237baa45e81388",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "공고서[R26BK01912045](국가,협상,고시이상).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912045&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "bc368a33d8f30eab19c89e2127851a3832068e0c68d32af58cac3881d088ee92",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01930518-000",
-      "status": "needs-review",
-      "error": "PDF_OCR_UNREADABLE",
-      "documents": [
-        {
-          "name": "0. 입찰공고문(R26BK01930518).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930518&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "6494921563b48c9be0dffc5b73a6aef05dcb3dc83bd30c6b3bc12d04a324a4cc",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "1. 규격서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930518&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "45e7e26d29fc75b80fa17b2683488fe22d4b4f6e5216155cdbac8b2c84f4576a",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "1. 규격서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930518&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "38977a450bf365d0dfe5ef83f17809e5c0f0fb3610ca2bd1205f40f07b65d1bc",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2. 제안요청서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930518&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "sha256": "aaaf07275d0c232d3bc6bcbba3c717f39cd1722eda6993781837f98de48aa258",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
-      "noticeId": "20170829903-007",
-      "status": "needs-review",
-      "documents": [
-        {
-          "name": "공고서_레이저프린터외2종_20170829903-07.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20170829903&bidPbancOrd=007&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "32659e4c86108f7f5808992b5b3133763caff2fd399ed80084098fbe4295f1ae",
-          "status": "needs-review"
-        }
-      ]
-    },
-    {
-      "noticeId": "R26BK01927166-000",
-      "status": "needs-review",
-      "documents": [
-        {
-          "name": "부평공업고등학교 기자재(공정제어실험장치) 입찰 공고.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "850fcd3761b26565501bb198b62404adb8dc1d0b6b0bcba309712cf3a3c44620",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2026학년도 기자재 구매 제안요청서.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "db612475dc00db73913a4fb6ac4c3dbebb69f1375a7f4f0ba9b6fdb302f6b07a",
-          "status": "needs-review"
-        },
-        {
-          "name": "부평공업고등학교 기자재(공정제어실험장치) 입찰 공고.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "6586192c1c6d51065d7354c892cbb1cf66f9f943b3667a91726164e87c4c0f2d",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "기자재 규격서(공정제어실험장치).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
-          "sha256": "3951f6e843d4b4c8eef8ba6c737ac8966dfe575986303f1ca0c9434d2ac5bd95",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "계약 특수조건.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927166&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
-          "sha256": "cca6f2d1bf8e6e3d8adf7bb707d116b3ce6b5a0a54d55d51d5ca32d20a8cd494",
-          "status": "no-direct-evidence"
-        }
-      ]
-    },
-    {
       "noticeId": "R26BK01931498-001",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "(붙임1) 공고문.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "acdcaa50f48506a192be40463814a5309b75fbdedacb249275adb6f6b5138066",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "(붙임2) 규격서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "57358e48be573b8a1a1d6c9b43e2ea3c889250dbc7f54ce1b952e2e42128b0fb",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "(붙임3) 규격검토확인서.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "728fed66b59df7d9edc19377aec2a3ddd02861a2d6fea21452cefb8d435666b8",
-          "status": "no-direct-evidence"
-        }
-      ]
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
     },
     {
       "noticeId": "R26BK01931589-000",
@@ -448,111 +27,345 @@
     },
     {
       "noticeId": "R26BK01931779-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "입찰공고문.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931779&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "0b16fa07be32ba91fe35b4e2a80f239c5e1320a9ec6530b16d5fdfe81d71fc34",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "[서식] 입찰등록양식.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931779&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "ef10dd7bdfd24784875b68a20cb945fca0335e7738ae985b1ac9415fce239d2b",
-          "status": "no-direct-evidence"
-        }
-      ]
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
     },
     {
       "noticeId": "R26BK01932450-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "2026-05 규격서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932450&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "90a7dfca0758f1975e4e8d5b820b0bd7d8f864bf6ff909ec0715e579972c17f0",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2026-05 입찰공고문.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932450&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "56c6825b4dba12ff8ef2a31f6884b033d7feaf2fd7855a294fa3c7d50db1f9ba",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2026-05 입찰참가서류양식.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932450&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "9641ebe6fda27732d01d587dbcc05066ec8490b972c59b36b0b081838dbb2aea",
-          "status": "no-direct-evidence"
-        }
-      ]
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
     },
     {
       "noticeId": "R26BK01931391-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "(1.붙임)공고서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931391&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "58b596288d1435eb6e04c9bab2a560f4941e03b4fce4f7373201ea4f3555f080",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "(1.붙임)규격서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931391&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "647f0b3e86a2131868b40e6eb7edb252b6e7c06786432917033a2ab5ea838b41",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "(1.붙임)입찰 참가 양식.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931391&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "2d6f91516554acd667ec7f4000c820a9e585e6017e21a0367034c75272ec11b2",
-          "status": "no-direct-evidence"
-        }
-      ]
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
     },
     {
       "noticeId": "R26BK01931974-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "1. 입찰공고(2026-306).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931974&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "42c3d8c653d9a57826206b2656f4246730582ad04545ad63ea2342733921d58d",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2. 프린터 토너(잉크) 및 드럼 구매 특수조건.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931974&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "120ddae657079aa1af034a04f185ee371f13abfc386fd8245c9854d562f8d45b",
-          "status": "no-direct-evidence"
-        }
-      ]
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
     },
     {
       "noticeId": "R26BK01932234-000",
-      "status": "no-direct-evidence",
-      "documents": [
-        {
-          "name": "1. 입찰공고문_(혁신)AI-Care 365 시스템 지원 GPU 서버 1세트 구매.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932234&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "sha256": "291bca2a0ca6300062cd8a3529730b0128f08ab0a2833774e4559b6590e58bf4",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "1. 입찰공고문_(혁신)AI-Care 365 시스템 지원 GPU 서버 1세트 구매.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932234&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "sha256": "f689fce7f27731db72808311b62486876b9f3a12c9a8f8c2d370be6861c272b1",
-          "status": "no-direct-evidence"
-        },
-        {
-          "name": "2. 물품 총괄표 및 사양서_(혁신)AI-Care 365 시스템 지원 GPU 서버 1세트 구매.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932234&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "sha256": "b673315a764c519d82fa37b0fc8df78f5a0b04ec309128b4d46db9ed6aa4a9a4",
-          "status": "no-direct-evidence"
-        }
-      ]
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01931521-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01931756-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01926689-001",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01932073-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01930392-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929648-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01930518-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01930991-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01931008-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01931020-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929856-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929843-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929424-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929577-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01930454-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929603-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01931255-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01931244-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "20170829903-007",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R25BK01244337-003",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929248-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929306-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01925670-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01922478-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01928927-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929386-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929109-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01927358-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01929008-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01927542-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01928341-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01928459-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01915598-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01927989-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01927323-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01927166-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01926074-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01925570-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01926369-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01926879-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01926661-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01924869-001",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01927014-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01926516-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01925985-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01906388-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01925115-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01923927-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01923253-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01924022-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01924495-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
+    },
+    {
+      "noticeId": "R26BK01922092-000",
+      "status": "needs-review",
+      "error": "DOCUMENT_CHECK_FAILED",
+      "documents": []
     }
   ]
 }
