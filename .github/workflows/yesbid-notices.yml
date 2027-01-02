@@ -2,6 +2,7 @@ name: YESBID official notice collection
 'on':
   workflow_dispatch:
   schedule:
+    - cron: '47 0 2 1 *' # temporary January 2 verification; remove after check
     - cron: '27 23,0-9 * * *'
 permissions:
   contents: write
