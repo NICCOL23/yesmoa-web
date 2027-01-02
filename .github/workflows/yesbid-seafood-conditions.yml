@@ -1,0 +1,67 @@
+name: YESBID seafood attachment conditions
+'on':
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['YESBID seafood supply notices']
+    types: [completed]
+  schedule:
+    - cron: '17,47 23,0-9 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: yesbid-seafood-conditions
+  cancel-in-progress: false
+jobs:
+  review:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/cache/restore@v4
+        with:
+          path: yesbid-seafood/condition-cache.json
+          key: seafood-conditions-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: seafood-conditions-v1-
+      - name: Install existing official document readers
+        run: npm ci --prefix yesbid --ignore-scripts --no-audit --no-fund
+      - name: Verify condition classification and preservation
+        run: node --test --test-isolation=none yesbid-seafood/attachment-conditions.test.cjs
+      - name: Read official seafood attachments
+        id: review
+        continue-on-error: true
+        run: node yesbid-seafood/condition-runner.cjs
+      - name: Publish sourced conditions and explicit unknown states
+        if: always() && (steps.review.outcome == 'success' || steps.review.outcome == 'failure')
+        shell: bash
+        run: |
+          test -f yesbid-seafood/condition-status.json
+          git add -- yesbid-seafood/notices.json yesbid-seafood/busan-open-quotes.json yesbid-seafood/condition-status.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh sourced seafood attachment conditions'
+            git fetch origin yesbid-notice-feed
+            git rebase origin/yesbid-notice-feed
+            git push origin HEAD:yesbid-notice-feed
+          fi
+          node -e "const f=require('./yesbid-seafood/condition-status.json');if(f.run.id!==process.env.GITHUB_RUN_ID)process.exit(1);console.log(JSON.stringify(f));"
+      - uses: actions/cache/save@v4
+        if: always() && (steps.review.outcome == 'success' || steps.review.outcome == 'failure')
+        with:
+          path: yesbid-seafood/condition-cache.json
+          key: seafood-conditions-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seafood-conditions-status
+          path: yesbid-seafood/condition-status.json
+          if-no-files-found: ignore
+      - name: Report incomplete transport checks honestly
+        if: steps.review.outcome == 'failure'
+        run: exit 1
