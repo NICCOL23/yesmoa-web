@@ -1,0 +1,397 @@
+{
+  "snapshotAt": "2027-01-02 00:51",
+  "verificationTime": null,
+  "description": "Previously published official institution addresses; retained as last-known data and revalidated, not newly verified.",
+  "notices": [
+    {
+      "institutionCode": "7002476",
+      "locationAddress": "서울특별시 종로구 대학로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "1210000",
+      "locationAddress": "세종특별자치시  국세청로",
+      "region": "세종",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "1210000",
+      "locationAddress": "세종특별자치시  국세청로",
+      "region": "세종",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7002329",
+      "locationAddress": "충청남도 아산시 배방읍 호서로79번길",
+      "region": "충남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z060088",
+      "locationAddress": "서울특별시 성북구 삼선교로16길",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z017161",
+      "locationAddress": "대구광역시 북구 영송로",
+      "region": "대구",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z003969",
+      "locationAddress": "전북특별자치도 전주시 덕진구 건지로",
+      "region": "전북",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7007813",
+      "locationAddress": "전북특별자치도 전주시 완산구 천잠로",
+      "region": "전북",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z010161",
+      "locationAddress": "경기도 성남시 수정구 복정동",
+      "region": "경기",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z015413",
+      "locationAddress": "세종특별자치시  장군면 대학길",
+      "region": "세종",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z010741",
+      "locationAddress": "서울특별시 노원구 공릉로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7000463",
+      "locationAddress": "부산광역시 금정구 부산대학로63번길",
+      "region": "부산",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7003452",
+      "locationAddress": "경상북도 경산시 하양읍 가마실길",
+      "region": "경북",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "C135546",
+      "locationAddress": "전북특별자치도 전주시 덕진구 백제대로",
+      "region": "전북",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "C015580",
+      "locationAddress": "대구광역시 북구 대학로",
+      "region": "대구",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z017878",
+      "locationAddress": "서울특별시 관악구 관악로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z017878",
+      "locationAddress": "서울특별시 관악구 관악로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z017878",
+      "locationAddress": "서울특별시 관악구 관악로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7002261",
+      "locationAddress": "경상북도 포항시 북구 흥해읍 남송리",
+      "region": "경북",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7002261",
+      "locationAddress": "경상북도 포항시 북구 흥해읍 남송리",
+      "region": "경북",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "C100208",
+      "locationAddress": "서울특별시 관악구 관악로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "9740794",
+      "locationAddress": "전북특별자치도 전주시 덕진구 가인로",
+      "region": "전북",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7008146",
+      "locationAddress": "서울특별시 종로구 필운대로1길",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7008143",
+      "locationAddress": "경기도 성남시 수정구 성남대로",
+      "region": "경기",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7002109",
+      "locationAddress": "경상남도 김해시 어방동",
+      "region": "경남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7002109",
+      "locationAddress": "경상남도 김해시 어방동",
+      "region": "경남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "C697000",
+      "locationAddress": "서울특별시 종로구 성균관로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7007822",
+      "locationAddress": "서울특별시 동작구 흑석로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7008297",
+      "locationAddress": "경상남도 창원시 의창구 창원대학로",
+      "region": "경남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7003481",
+      "locationAddress": "광주광역시 광산구 남부대길",
+      "region": "광주",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "9710000",
+      "locationAddress": "서울특별시 영등포구 의사당대로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7007822",
+      "locationAddress": "서울특별시 동작구 흑석로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "9710000",
+      "locationAddress": "서울특별시 영등포구 의사당대로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "B350021",
+      "locationAddress": "대전광역시 유성구 대학로",
+      "region": "대전",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "C015350",
+      "locationAddress": "대구광역시 북구 대학로",
+      "region": "대구",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "B550935",
+      "locationAddress": "전남광주통합특별시 북구 첨단과기로",
+      "region": "전남 광주",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z028543",
+      "locationAddress": "서울특별시 서대문구 연세로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "B550935",
+      "locationAddress": "전남광주통합특별시 북구 첨단과기로",
+      "region": "전남 광주",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7004123",
+      "locationAddress": "충청남도 천안시 동남구 병천면 가전리",
+      "region": "충남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7008143",
+      "locationAddress": "경기도 성남시 수정구 성남대로",
+      "region": "경기",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z010161",
+      "locationAddress": "경기도 성남시 수정구 복정동",
+      "region": "경기",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7310093",
+      "locationAddress": "인천광역시 부평구 주부토로",
+      "region": "인천",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "B350021",
+      "locationAddress": "대전광역시 유성구 대학로",
+      "region": "대전",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "9010151",
+      "locationAddress": "경상남도 창원시 성산구 두대로",
+      "region": "경남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7240144",
+      "locationAddress": "대구광역시 수성구 교학로",
+      "region": "대구",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7004123",
+      "locationAddress": "충청남도 천안시 동남구 병천면 가전리",
+      "region": "충남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7004123",
+      "locationAddress": "충청남도 천안시 동남구 병천면 가전리",
+      "region": "충남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z062245",
+      "locationAddress": "서울특별시 성동구 성수일로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "9710000",
+      "locationAddress": "서울특별시 영등포구 의사당대로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z001345",
+      "locationAddress": "경상남도 진주시 충의로",
+      "region": "경남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z001337",
+      "locationAddress": "대구광역시 달서구 성서공단로11길",
+      "region": "대구",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "C100208",
+      "locationAddress": "서울특별시 관악구 관악로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "ZT01938",
+      "locationAddress": "서울특별시 서대문구 연세로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z010652",
+      "locationAddress": "대전광역시 서구 혜천로",
+      "region": "대전",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "C661000",
+      "locationAddress": "서울특별시 중랑구 용마산로90길",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7000974",
+      "locationAddress": "제주특별자치도 제주시 제주대학로",
+      "region": "제주",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7007844",
+      "locationAddress": "서울특별시 광진구 능동로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "C100208",
+      "locationAddress": "서울특별시 관악구 관악로",
+      "region": "서울",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z009998",
+      "locationAddress": "충청북도 청주시 서원구 충대로",
+      "region": "충북",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "Z010622",
+      "locationAddress": "광주광역시 동구 필문대로",
+      "region": "광주",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "C015350",
+      "locationAddress": "대구광역시 북구 대학로",
+      "region": "대구",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "B550234",
+      "locationAddress": "대전광역시 유성구 북유성대로488번길",
+      "region": "대전",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7007346",
+      "locationAddress": "대구광역시 달서구 달구벌대로",
+      "region": "대구",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7006033",
+      "locationAddress": "경상남도 창원시 의창구 창원대학로",
+      "region": "경남",
+      "regionBasis": "institution-address"
+    },
+    {
+      "institutionCode": "7000463",
+      "locationAddress": "부산광역시 금정구 부산대학로63번길",
+      "region": "부산",
+      "regionBasis": "institution-address"
+    }
+  ]
+}
