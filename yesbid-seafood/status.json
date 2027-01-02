@@ -1,4 +1,9 @@
 {
-  "status": "not-run",
-  "lastSuccessAt": null
+  "at": "2027-01-02 10:52",
+  "runId": "53232058059",
+  "event": "workflow_dispatch",
+  "attempt": "1",
+  "status": "completed",
+  "lastSuccessAt": "2027-01-02 10:55",
+  "count": 42
 }
