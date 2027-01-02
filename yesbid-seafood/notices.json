@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "domain": "seafood-supply-notices",
-  "checkedAt": "2027-01-02 11:00",
+  "checkedAt": "2027-01-02 11:09",
   "run": {
-    "id": "53232689091",
+    "id": "53233616411",
     "attempt": "1",
     "event": "workflow_dispatch"
   },
@@ -15,19 +15,19 @@
   },
   "location": {
     "status": "complete",
-    "checkedAt": "2027-01-02 10:58",
+    "checkedAt": null,
     "lastSuccessAt": "2027-01-02 10:58",
-    "lookups": 71,
+    "lookups": 0,
     "unavailable": false,
     "errorCode": null,
-    "verified": 31,
-    "total": 31
+    "verified": 30,
+    "total": 30
   },
   "review": {
     "candidates": 44,
     "documentsProcessed": 44,
     "pending": 0,
-    "unconfirmedScope": 13
+    "unconfirmedScope": 14
   },
   "notices": [
     {
@@ -82,7 +82,7 @@
       "contractMethod": "일반경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "2027 식자재 납품업체 입찰 공고문.hwp",
@@ -158,14 +158,14 @@
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
-        "text": "현황 보관창고( ㎡),냉동고( ㎡),냉장고( ㎡), 숙성실( ㎡), 전처리 작업공간( ㎡) 농약검사실( ㎡),기타( ㎡) 필수 3 축ㆍ수산물 작업 동물복지인증서.HACCP 적용인증서 1부 ※최근서류 사본 첨부 1. 최근 인증일자 : 2. 인증확인서류 제출 해당 업체 4 냉동ㆍ냉장 탑차 현황 ※전 차량등록증 사",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        "text": "치고자 다음과 같이 공고합니다. 氠瑢 관 리 번 호 : 경어 : 2026-12 계 약 방 법 : 제한경쟁 품 목 : 곡류 ,농산물류, 축산물류, 수산물류, 건어물류, 가금류, 공산품류, 냉동식품류, 야채류 등 수 량 : 1 단 위 : 식( g , kg ) 입 찰",
+        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927110&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
       },
       "documentsPossiblyTruncated": false,
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "2027 물품구매특수조건.hwp",
@@ -239,7 +239,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "서천군노인복지관_입찰공고_제2026-8호_재공고.pdf",
@@ -314,7 +314,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "1. 2027년 입찰 모집공고.hwp",
@@ -400,7 +400,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "1.보현요양원 입찰 공고문 26.12.24.hwp",
@@ -480,14 +480,14 @@
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
-        "text": "㎡), 냉동고( ㎡), 냉장고( ㎡), 숙성실( ㎡), 전처리 작업공간( ㎡), 농약검사실( ㎡), 기타( ㎡) 필수 3 축ㆍ수산물 작업 HACCP 적용인증서 1부 ※최근서류 사본 첨부 1. 최근 인증일자 : 2. 인증확인서류 제출 여부 : 해당 업체 4 냉동ㆍ냉장 탑차 현황 ※엘림사랑의집 납품차량",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928839&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        "text": "업 명: 엘림사랑의집 2027년 식자재 납품업체 선정 재입찰 공고 나. 계약기간: 2027년 1월 6일 ~ 2027년 12월 31일 (12개월간) 다. 납품품목: 식자재 납품 (농산물류, 수산물류, 축산물류, 가금류, 곡류 및 공산품류 등) 라. 납품장소 및 일시: 엘림사랑의집 식당 (주 5일 이상 오전 6시~오전 9시, 상황에 따라 변경될 수 있음) 마. 예 산 액:",
+        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928839&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
       },
       "documentsPossiblyTruncated": false,
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "2027년 식자재 납품업체 선정 입찰 (유의사항 및 관련서식).hwp",
@@ -570,7 +570,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "2027년 그린환경센터 구내식당 식재료 품목내역서.xlsx",
@@ -636,14 +636,14 @@
       "items": "[1^5046700101^배추김치] · 배추김치",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
-        "text": ". 마. 담당자의 요구 사항에 따라 절단해서 납품한다. 바. 납품 시 요청마다 도축 검사증명서, 축산물등급판정확인서 사본 각 1부를 제출하고, 원본 제출을 요구할 경우 이를 제시하여야 한다. 4. 수산물 가. 원산지를 견적서 및 거래명세서에도 표기한다. 나. 냉장온도 0~10℃, 냉동온도 -18℃ 이하가 되도록 하며 해동 흔적이 없어야 한다. 다. 물과 얼음을 보냉물로 사용한 경우 원료가 물과 얼",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927587&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        "text": ", 허위서류 제출, 계약 불이행 등의 행위를 한 경우 「지방계약법」 제31조에 따라 입찰참가자격 제한 등의 제재를 받을 수 있습니다. 다. 납품 식자재는 「식품위생법」, 「축산물 위생관리법」, 「농수산물의 원산지 표시 등에 관한 법률」, 「수입식품안전관리 특별법」 등 관계 법령을 준수하여야 하며, 원산지 표시 대상 품목은 견적서 및 거래명세표에 원산지를 표기하여야 합니다. 라. 국가종합전자조달 홈",
+        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927587&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
       },
       "documentsPossiblyTruncated": false,
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "계약특수조건_2027_재공고.docx",
@@ -715,14 +715,14 @@
       "items": "[1^5011159801^식육류] · 식육류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
-        "text": "업종코드 5246] 또는 식품판매업(기타 식품판매업)[업종코드 5212] 로 입찰참가 등록한 업체이어야 합니다. - 최근 5년간(공고일 전일로부터) 해당종목(농산물, 축산물, 수산물, 공산품 등)에 대하여 납품 실적이 한 군데 업체(사업장)에 연간 1억원 이상(VAT포함)이상 납품 실적이 있는 업체 - 출동 경비함정 특성 상 비상업무 등 긴급사유에 의한 당일(주말, 공휴일 불",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924765&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        "text": "처리에 공백이 발생하지 않도록 하여야 한다. ⑤ 실온제품은 종이박스에 포장하며, 냉장제품은 냉장차량을 가동하고, 냉동상품의 경우 별도의 아이스팩(박스)에 담아 납품하고, 특히 육류는 진공포장, 수산물은 랩핑 포장을 해서 납품해야 한다. 제7조(품목 및 가격) ① 주문품목은 첨부한 구매품목과 같이 770종으로 하며 최초 계약 내용에 포함되어 있지 않은 품목은 “발주기관”과 “계약상대자”가",
+        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924765&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
       },
       "documentsPossiblyTruncated": false,
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "전자입찰 안내 공고(2027년도 경비함정 주부식 공급 단가계약).pdf",
@@ -812,7 +812,7 @@
         "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920972&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
       },
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "안성시장애인복지관 2027 단가 견적표 (1).xlsx",
@@ -888,7 +888,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "2027년 제주소년원 학생급식 부식류 구매 입찰 공고(변환용).pdf",
@@ -970,7 +970,7 @@
       "contractMethod": "일반경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "행복재활원 식자재단가리스트 및 산출내역서 양식.xlsx",
@@ -1051,7 +1051,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "01. 2027 서울경찰청어린이집 식자재 납품업체 선정 공고.hwp",
@@ -1138,7 +1138,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "1. 관악경찰서경찰서어린이집식자재납품업체 선정 공고(2027).hwpx",
@@ -1221,7 +1221,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "1.2027년 상반기 식자재 입찰공고 2차 (1).pdf",
@@ -1294,7 +1294,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "2027년 주몽재활원 식자재납품업체 선정 공고서.hwp",
@@ -1369,7 +1369,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "1. 2027년 노아의집 식자재 납품입찰 공고문(긴급공고).pdf",
@@ -1448,7 +1448,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "로뎀나무_규격서.xlsx",
@@ -1466,73 +1466,6 @@
             "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
             "status": "read",
             "characters": 13478
-          }
-        ],
-        "complete": false
-      }
-    },
-    {
-      "id": "R26BK01918365-000",
-      "number": "R26BK01918365",
-      "order": "000",
-      "title": "2027년 부송종합사회복지관 경로식당  식자재 납품업체 선정 입찰 공고",
-      "organization": "부송종합사회복지관",
-      "institutionCode": "Z009467",
-      "publishedAt": "2026-12-21",
-      "deadline": "2027-01-11 14:00",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918365&bidPbancOrd=000",
-      "source": "g2b",
-      "kind": "supplier",
-      "cancelled": false,
-      "documents": [
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918365&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-          "name": "2027년 식자재 구매 전자입찰 공고문_부송종합사회복지관.pdf"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918365&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-          "name": "2027년 식자재 구매 전자입찰 관련 서식_부송종합사회복지관.hwp"
-        },
-        {
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918365&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-          "name": "2027년 식자재 규격 및 기초단가표_부송종합사회복지관.xlsx"
-        }
-      ],
-      "locationAddress": "전북특별자치도 익산시 무왕로22길",
-      "regionBasis": "institution-address",
-      "disability": {
-        "status": "unverified",
-        "clauses": []
-      },
-      "region": "전북",
-      "items": "[1^5022110101^곡류] · 곡류",
-      "scope": "attachment-confirmed",
-      "scopeEvidence": {
-        "text": "보관창고( ㎡), 냉동고( ㎡), 냉장고( ㎡), 숙성실( ㎡), 전처리 작업공간( ㎡) 농약검사실( ㎡), 기타( ㎡) 필수 3 축ㆍ수산물 작업 HACCP 적용인증서 1부 ※최근서류 사본 첨부 1. 최근 인증일자 : 2. 인증확인서류 제출 해당 업체 4 냉동ㆍ냉장 탑차 현황 ※ 전 차량등록증 사본 (지입차",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918365&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
-      },
-      "documentsPossiblyTruncated": false,
-      "contractMethod": "제한경쟁",
-      "bidMethod": "전자입찰",
-      "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
-        "reports": [
-          {
-            "name": "2027년 식자재 구매 전자입찰 공고문_부송종합사회복지관.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918365&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 2782
-          },
-          {
-            "name": "2027년 식자재 구매 전자입찰 관련 서식_부송종합사회복지관.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918365&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-            "status": "read",
-            "characters": 5308
-          },
-          {
-            "name": "2027년 식자재 규격 및 기초단가표_부송종합사회복지관.xlsx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918365&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
-            "status": "unreadable"
           }
         ],
         "complete": false
@@ -1575,14 +1508,14 @@
       "items": "[1^5040990101^채소류] · 채소류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
-        "text": "기준에 맞는 식재료로 재 납품하며, 반품 시에는 반품확인서를 발행하여 3회 이상 위반 시는 계약기간에 상관없이 납품업체를 즉시 교체함. 라. 원산지 표시 대상 품목 기준 1)농수산물품질관리법 제15조에 의거 원산지 표시 대상 품목은 원산지 표기를 해야하며(포장지 및 거래명세서에 반드시 표기), 동법 제17조에 의거 허위표시를 금하며 허위표시가 의심될 때 관련기관에 검사를 의뢰",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        "text": "삼천일백만원정(￦331,000,000) / 부가가치세 포함 ※ 예정금액은 2026년 예산액으로 산정했으며 운영 사정에 따라 가감될 수 있습니다. 다. 납품품목: 급식물품 (농산물류, 수산물류, 축산물류, 육류, 김치류, 곡류, 공산품류, 기타) 라. 공고기간: 2026. 12. 21.(월)~2027. 1. 11.(월) 마. 납품(계약)기간: 2027. 2. 1.~20",
+        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
       },
       "documentsPossiblyTruncated": false,
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
@@ -1654,7 +1587,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "2027년 입찰 재공고문.hwp",
@@ -1728,14 +1661,14 @@
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
-        "text": "현황 보관창고( ㎡),냉동고( ㎡),냉장고( ㎡), 숙성실( ㎡), 전처리 작업공간( ㎡) 농약검사실( ㎡),기타( ㎡) 필수 3 축ㆍ수산물 작업 동물복지인증서.HACCP 적용인증서 1부 ※최근서류 사본 첨부 1. 최근 인증일자 : 2. 인증확인서류 제출 해당 업체 4 냉동ㆍ냉장 탑차 현황 ※전 차량등록증 사",
-        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        "text": "호 : 경북경찰청어린이집 2027-01 수 요 기 관 : 경북경찰청어린이집 계 약 방 법 : 제한경쟁 품 명 : 식품판매업(집단급식소 식품판매업) 품 목 : 곡류 ,농산물류, 축산물류, 수산물류, 건어물류, 가금류, 공산품류, 냉동식품류, 야채류 등(규격서 참조) 수 량 : 1 단 위 : 식( g , kg ) 입 찰 방 법 : 제한(총액) 협상에 의한 계약 납 품 기 한 : 20",
+        "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
       },
       "documentsPossiblyTruncated": false,
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "경북경찰청어린이집식자재납품업체_선정입찰참가신청서.hwp",
@@ -1814,7 +1747,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
@@ -1886,7 +1819,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
@@ -1964,7 +1897,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
@@ -2046,7 +1979,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "1. 입찰공고.hwpx",
@@ -2133,7 +2066,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "1. 입찰공고.hwpx",
@@ -2220,7 +2153,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:00",
+        "checkedAt": "2027-01-02 11:09",
         "reports": [
           {
             "name": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
@@ -2299,7 +2232,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "2026. 12월 규격서22수정.xlsx",
@@ -2367,14 +2300,14 @@
       "items": "[1^5022110101^곡류] · 곡류",
       "scope": "attachment-confirmed",
       "scopeEvidence": {
-        "text": ") ○ 시설현황 보관창고( ㎡),냉동고( ㎡),냉장고( ㎡), 숙성실( ㎡), 전처리 작업공간( ㎡) 농약검사실( ㎡),기타( ㎡) 필수 3 축ㆍ수산물 작업 동물복지인증서.HACCP 적용인증서 1부 ※최근서류 사본 첨부 1. 최근 인증일자 : 2. 인증확인서류 제출 해당 업체 4 냉동ㆍ냉장 탑차 현황 ※전 차량등록증 사본 (지입차량불",
+        "text": "생시설(소독실, 소독기, 소독발판, 세면실, 배수 및 환기시설) 관리 적절성 ※ 소단위 포장 작업장을 대상으로 평가 우수 10 보통 8 미흡 6 다. 납품 품목의 품질관리 적절성 - 축/수산물 등급판정서 및 원산지 증명서 제공여부 - 산지, 생산(제조)일자, 유통·소비기한 표기관리 - 농축산물 작업 HACCP 적용인증 여부 - 유기농 제품 적용여부 등 - 동물 복지축산물 ,",
         "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=2&prcmBsneSeCd=01"
       },
       "documentsPossiblyTruncated": false,
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
@@ -2461,7 +2394,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 10:59",
+        "checkedAt": "2027-01-02 11:08",
         "reports": [
           {
             "name": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
