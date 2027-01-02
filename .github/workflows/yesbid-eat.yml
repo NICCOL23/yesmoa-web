@@ -50,7 +50,9 @@ jobs:
           git add -- yesbid-seafood/eat-status.json
           if [ "${{ steps.collect.outcome }}" = "success" ]; then
             git add -- yesbid-seafood/busan-open-quotes.json
-            if [ -f yesbid-seafood/purchase-status.json ]; then git add -- yesbid-seafood/estimates.json yesbid-seafood/purchase-costs.json yesbid-seafood/purchase-status.json; fi
+            if node -e "for(const name of ['estimates','purchase-costs','purchase-status']){const f=require('./yesbid-seafood/'+name+'.json');if(f.run?.id!==process.env.GITHUB_RUN_ID||f.run?.event!==process.env.GITHUB_EVENT_NAME||f.run?.attempt!==process.env.GITHUB_RUN_ATTEMPT)process.exit(1);}"; then
+              git add -- yesbid-seafood/estimates.json yesbid-seafood/purchase-costs.json yesbid-seafood/purchase-status.json
+            fi
             if [ -f yesbid-seafood/condition-status.json ]; then git add -- yesbid-seafood/notices.json yesbid-seafood/condition-status.json; fi
           fi
           if ! git diff --cached --quiet; then
