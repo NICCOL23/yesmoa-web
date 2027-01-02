@@ -1,0 +1,86 @@
+name: YESBID seafood supply notices
+'on':
+  workflow_dispatch:
+  schedule:
+    - cron: '05 23,0-9 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: yesbid-seafood-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: windows-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        attempt: [1, 2, 3]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - name: Check this run completion
+        id: existing
+        run: |
+          node -e "const fs=require('fs');let f={};try{f=JSON.parse(fs.readFileSync('yesbid-seafood/notices.json'))}catch{};fs.appendFileSync(process.env.GITHUB_OUTPUT,'already='+Boolean(f.run?.id===process.env.GITHUB_RUN_ID&&f.run?.attempt===process.env.GITHUB_RUN_ATTEMPT)+'\n')"
+      - uses: actions/setup-node@v4
+        if: steps.existing.outputs.already != 'true'
+        with:
+          node-version: '24'
+      - uses: actions/cache/restore@v4
+        if: steps.existing.outputs.already != 'true'
+        with:
+          path: yesbid-seafood/cache.json
+          key: yesbid-seafood-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.attempt }}
+          restore-keys: yesbid-seafood-${{ runner.os }}-
+      - name: Install official document readers
+        if: steps.existing.outputs.already != 'true'
+        run: npm ci --prefix yesbid --ignore-scripts --no-audit --no-fund
+      - name: Verify seafood rules
+        if: steps.existing.outputs.already != 'true'
+        run: node --test --test-isolation=none yesbid-seafood/collector.test.cjs
+      - name: Collect seafood notices and official attachments
+        id: collection
+        if: steps.existing.outputs.already != 'true'
+        continue-on-error: true
+        env:
+          G2B_SERVICE_KEY: ${{ secrets.G2B_SERVICE_KEY }}
+          COLLECTOR_MAX_CALLS: '200'
+        run: node yesbid-seafood/collector.cjs
+      - name: Publish separate seafood feed
+        if: steps.collection.outcome == 'success' || steps.collection.outcome == 'failure'
+        run: |
+          git add -- yesbid-seafood/status.json
+          if [ "${{ steps.collection.outcome }}" = "success" ]; then git add -- yesbid-seafood/notices.json; fi
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update independent seafood supply notices'
+            for attempt in 1 2 3; do
+              git fetch origin yesbid-notice-feed
+              git rebase origin/yesbid-notice-feed
+              if git push origin HEAD:yesbid-notice-feed; then break; fi
+              if [ "$attempt" -eq 3 ]; then exit 1; fi
+              sleep $((attempt * 2))
+            done
+          fi
+      - uses: actions/cache/save@v4
+        if: always() && (steps.collection.outcome == 'success' || steps.collection.outcome == 'failure')
+        with:
+          path: yesbid-seafood/cache.json
+          key: yesbid-seafood-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.attempt }}
+  verify:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - name: Require this run's actual published collection
+        run: node -e "const f=require('./yesbid-seafood/notices.json');if(f.run?.id!==process.env.GITHUB_RUN_ID||f.run?.attempt!==process.env.GITHUB_RUN_ATTEMPT||!f.checkedAt)process.exit(1);console.log(f.notices.length+' seafood notices, '+f.checkedAt+', event='+f.run.event)"
