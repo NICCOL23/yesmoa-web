@@ -3670,29 +3670,176 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 3,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
+        "eligibility": [
+          {
+            "text": "가.   지방자치단체를당사자로하는계약에관한법률시행령   제   조에   의한   유자격자로 13 주된   영업소가   서울, 경기도 에   소재한   자로   농산물   육류   공산품 식잡 은   도 소매 ,   ,   (   )   ․ 사업 허가를 획득한 자이어야 하며   식품위생법 제   조에 따라 ,   37   집단급식소 식품판 “ 매업”   신고가 되어 있는 자 나   당 .   해 입찰목적물의 운반 및 보관에 필요한 차량 보 냉탑 차   및 시설   점포를 보유 또 (   ,   )   , 는 임차하고 있는 자 냉동탑차로 납품 차량내부온도 확인할 수 있는 온도계비치 (   ,   )",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 2027년 노아의집 식자재 납품입찰 공고문(긴급공고).pdf",
+            "line": 32,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "나.   낙찰자가 계약을 체결하지 않은 경우 입찰보증금은 노아의집에 귀속한다.   단   납부를 , 면제받은 경우에는 해당금액을 현금으로 납부하여야 함. 입찰의 무효 4. 가   지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제   조 제 항   제   조 및 .   39   4   ,   92 동법시행규칙 제   조에 의함 42   . 규격심사 서류 제출안내 5. 가   투찰시 낙찰하한율은 없으며 입찰마감 전 서류제출을 완료하여야 함 .   . 나   제출기간   화   월   까지 .   : 2026. 12. 29.(   ) 09:00 ~ 2027. 1. 11.(   ) 10:00 다   접수장소   노아의집 사무실 .   : 라   제출방법   제출 기한 내 직접제출 .   :   ( 우편접수 불가 ) 사본에는 반드시 -   원본대조필 “   ”   날인하여야 하며   대리인이 접수할 경우 위임장 및 , 신분증   재직증명서 첨부해야 함 ,   . 마   제출서류 . 입찰참가 신청서 서식   호   부   대리인의 경우 재직증명서 포함 1)   1   1   (   ) 【   】   ※ 업체기초조사표 2)   서식   호 2 【   】 납품 거래 실적 현황   부 서식   호 3)   1   3 【   】 서약서   서식   호 4)   4 【   】 개인정보 수집ㆍ이용ㆍ제공 동의서 서식   호 5)   5 【   】 청렴계약이행서약서   서식   호 6)   6 【   】 입찰결과 이행각서 7)   서식   호 7 【   】 사업자등록증 사본   부 또는 법인등기부등본   부 법인에 한함 8)   1   1   (   ) 영업신고증 사본   부 9)   1 보험관련가입서류 10) 인증서 사본   부 11) HACCP   1 법인 또는 개인 인감증명서 사용인감사용시 사용인감계 제출   부 12)   (   ) 1 기업신용평가등급확인서   입찰공고일 기준 최근   년 이내에 평가한 서류 13)   (   1   ) ※ 급식물품 단가견적서   부 14)   1 낙찰자 결정방법   단계 경쟁입찰 6.   : 2   (규격 가격 동시) ∙",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 2027년 노아의집 식자재 납품입찰 공고문(긴급공고).pdf",
+            "line": 56,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "6) 식품 취급자 및 운반자는 정기적인 건강진단과 위생교육을 실시한다.(요구시 언제든지 확인이 가능하도록 배송자 건강진단증 사본을 차량에 비치 할 것)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 식자재구매계약특수조건.hwp",
+            "line": 66,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "나.   낙찰자가 계약을 체결하지 않은 경우 입찰보증금은 노아의집에 귀속한다.   단   납부를 , 면제받은 경우에는 해당금액을 현금으로 납부하여야 함. 입찰의 무효 4. 가   지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제   조 제 항   제   조 및 .   39   4   ,   92 동법시행규칙 제   조에 의함 42   . 규격심사 서류 제출안내 5. 가   투찰시 낙찰하한율은 없으며 입찰마감 전 서류제출을 완료하여야 함 .   . 나   제출기간   화   월   까지 .   : 2026. 12. 29.(   ) 09:00 ~ 2027. 1. 11.(   ) 10:00 다   접수장소   노아의집 사무실 .   : 라   제출방법   제출 기한 내 직접제출 .   :   ( 우편접수 불가 ) 사본에는 반드시 -   원본대조필 “   ”   날인하여야 하며   대리인이 접수할 경우 위임장 및 , 신분증   재직증명서 첨부해야 함 ,   . 마   제출서류 . 입찰참가 신청서 서식   호   부   대리인의 경우 재직증명서 포함 1)   1   1   (   ) 【   】   ※ 업체기초조사표 2)   서식   호 2 【   】 납품 거래 실적 현황   부 서식   호 3)   1   3 【   】 서약서   서식   호 4)   4 【   】 개인정보 수집ㆍ이용ㆍ제공 동의서 서식   호 5)   5 【   】 청렴계약이행서약서   서식   호 6)   6 【   】 입찰결과 이행각서 7)   서식   호 7 【   】 사업자등록증 사본   부 또는 법인등기부등본   부 법인에 한함 8)   1   1   (   ) 영업신고증 사본   부 9)   1 보험관련가입서류 10) 인증서 사본   부 11) HACCP   1 법인 또는 개인 인감증명서 사용인감사용시 사용인감계 제출   부 12)   (   ) 1 기업신용평가등급확인서   입찰공고일 기준 최근   년 이내에 평가한 서류 13)   (   1   ) ※ 급식물품 단가견적서   부 14)   1 낙찰자 결정방법   단계 경쟁입찰 6.   : 2   (규격 가격 동시) ∙",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 2027년 노아의집 식자재 납품입찰 공고문(긴급공고).pdf",
+            "line": 56,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "가.   단계   규격심사 1   : 나라장터 투찰 시 -   단가견적서가 첨부파일로 첨부된 건만을 인정함 투찰시 낙찰하한율은 없으며 투찰금액은 -   단가총합계 로 투찰한 금액 만 인정합니다. 입찰시 필요한 서류를 모두 제출한 업체 - 규격심사 적격업체에 한하여 가격입찰 개찰 - 나   단계   가격심사 . 2   : 입찰자 중 최저가격을 제출한 업체를 낙찰자로 결정 - 동일가격으로 입찰한 낙찰적격자가   인 이상인 경우 규격심사 결과 -   2 우위자를 낙찰자로 결정하며   단계 결과도 동일한 때는 추첨에 의하 , 2 여 낙찰자를 결정 다   지방자치단체를 당사자로 하는   계약에   관한   법률 시행령   제   조에   의거   규격 가격 .   18   ․ 동시   입찰로   진행되며   규격제안서를   제출   받아   평가   실시   후   평가점수가   점 ,   ,   100 만점에   점 이상인 업체를 적격업체로 선정함 85   . * 평가기준에 대하여는   평가표   참조 ‘   ’ 청렴계약이행서약서 제출 7.   서식   호 6 【   】",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 2027년 노아의집 식자재 납품입찰 공고문(긴급공고).pdf",
+            "line": 84,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "제5조(공급업체) 식품종목을 취급할 수 있는 사업자등록증을 가진 위생적이고 안전한 업체로, 냉동․냉장이 필요한 식품의 경우 관련 시설물을 갖춘 차량 등을 가진 업체이어야 한다. 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법시행규칙 제14조의 규정에 따른 요건을 갖춘 자로서 주된 영업소의 소재지가 서울특별시 또는 경기도여야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 식자재구매계약특수조건.hwp",
+            "line": 7,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "8) 사업자등록증 사본 1부 또는 법인등기부등본 1부(법인에 한함)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "file": "4. 2027년 노아의집 식자재 납품입찰 공고문.pdf",
+            "line": 77,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "가.   지방자치단체를당사자로하는계약에관한법률시행령   제   조에   의한   유자격자로 13 주된   영업소가   서울, 경기도 에   소재한   자로   농산물   육류   공산품 식잡 은   도 소매 ,   ,   (   )   ․ 사업 허가를 획득한 자이어야 하며   식품위생법 제   조에 따라 ,   37   집단급식소 식품판 “ 매업”   신고가 되어 있는 자 나   당 .   해 입찰목적물의 운반 및 보관에 필요한 차량 보 냉탑 차   및 시설   점포를 보유 또 (   ,   )   , 는 임차하고 있는 자 냉동탑차로 납품 차량내부온도 확인할 수 있는 온도계비치 (   ,   )",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 2027년 노아의집 식자재 납품입찰 공고문(긴급공고).pdf",
+            "line": 32,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "5.물품 납품 시 위생적이고 안전한 상태로 운송하지 않을 경우(냉장ㆍ냉동탑차를 가동하여 운송)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 식자재구매계약특수조건.hwp",
+            "line": 31,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑤“을”은 냉동ㆍ냉장시설을 갖춘 적재고가 설치된 운반차량이 있어야 하며 차량에는 온도계를 비치하여 항상 적정온도를 유지하고 납품시 온도기록지를 제출하도록 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 식자재구매계약특수조건.hwp",
+            "line": 14,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "- 냉장식품 : 10℃이하",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 식자재구매계약특수조건.hwp",
+            "line": 70,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "제5조(공급업체) 식품종목을 취급할 수 있는 사업자등록증을 가진 위생적이고 안전한 업체로, 냉동․냉장이 필요한 식품의 경우 관련 시설물을 갖춘 차량 등을 가진 업체이어야 한다. 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법시행규칙 제14조의 규정에 따른 요건을 갖춘 자로서 주된 영업소의 소재지가 서울특별시 또는 경기도여야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 식자재구매계약특수조건.hwp",
+            "line": 7,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 식재료 검수 결과 신선도, 품질 등에 이상이 있거나 규격기준에 맞지 않는 식재료는 반품하고, 검수 기준에 맞는 식재료로 재 납품하며, 반품 시에는 반품확인서를 발행하여 3회 이상 위반 시는 계약기간에 상관없이 납품업체를 즉시 교체함.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 식자재구매계약특수조건.hwp",
+            "line": 53,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "4.지정된 시간과 장소에 물품이 납품되지 않을 경우(또는 제8조 및 제9조의 변상사유 발생의 경우)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 식자재구매계약특수조건.hwp",
+            "line": 30,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
         "providedForms": [],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 5,
+        "read": 5,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "1. 2027년 노아의집 식자재 납품입찰 공고문(긴급공고).pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2. 노아의집 식자재 납품 업체 제출서류 및 규격심사표.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "3. 식자재구매계약특수조건.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "4. 2027년 노아의집 식자재 납품입찰 공고문.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 식자재 입찰 품목 리스트.xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927059&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "b38250bdf1aa62930c3ceb6221fbc5becf9491232d341d3243884b3a9fb84e6d",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -3777,7 +3924,8 @@
           "필수서류·제출시점 미확인",
           "첨부의 추가 납품조건 미확인",
           "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "자동 첨부 조사 순환 대기",
+          "판독 미완료: 로뎀나무_규격서.xlsx"
         ]
       },
       "attachmentReview": {
@@ -3786,6 +3934,37 @@
         "read": 0,
         "status": "partial",
         "files": []
+      },
+      "attachmentReviewAttempt": {
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 3,
+        "read": 2,
+        "status": "partial",
+        "files": [
+          {
+            "name": "로뎀나무_규격서.xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "unreadable",
+            "scope": "other"
+          },
+          {
+            "name": "2027년 로뎀나무 공고문.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 로뎀나무 공고문.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "partial",
+        "attemptedAt": "2027-01-02T04:41:11.001Z",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -3857,29 +4036,164 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 3,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
+        "eligibility": [
+          {
+            "text": "지방자치단체를 당사자로 하는 계약 법률 시행령 제37조 및 동법 시행규칙 제43조에 의하여 예정가격(금액)의 5/100이상을 입찰신청 마감일까지 입찰보증보험증권(보증서)을 제출하여야 한다. 단, 국가기관으로부터 면허, 허가 등을 받아 입찰 신청마감일 현재 1년 이상 사업을 영위하고 있는 법인 및 개인은 입찰보증보험증권(보증서)를 면제한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 식자재납품업체선정 입찰공고.hwp",
+            "line": 30,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "7) 사업면허 및 영업허가증 사본 각 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 식자재납품업체선정 입찰공고.hwp",
+            "line": 49,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "6) 식품 취급자 및 운반자는 정기적인 건강진단과 위생교육을 실시한다.(요구시 언제든지 확인이 가능하도록 배송자 건강진단증 사본을 차량에 비치 할 것)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
+            "line": 70,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "5. 제안서 및 입찰제출 서류",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 식자재납품업체선정 입찰공고.hwp",
+            "line": 34,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "가. 입찰에 참가하는 업체는 아래의 서류를 제출하여야 하며, 해당 조건이나 서류 미비시 서류심사에서 제외 될 수 있다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 식자재납품업체선정 입찰공고.hwp",
+            "line": 35,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "제5조(급식공급업체) 식품종목을 취급할 수 있는 사업자등록증을 가진 위생적이고 안전한 업체로, 냉동․냉장이 필요한 식품의 경우 관련 시설물을 갖춘 차량 등을 가진 업체이어야 한다. 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법시행규칙 제14조의 규정에 따른 요건을 갖춘 자이어야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
+            "line": 6,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "3) 사업자등록증 사본 1부. (원본대조필 작성)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 식자재납품업체선정 입찰공고.hwp",
+            "line": 45,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "5. 물품 납품 시 위생적이고 안전한 상태로 운송하지 않을 경우(냉장ㆍ냉동탑차를 가동하여",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
+            "line": 31,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "바. 물품 운송에 필요한 냉장·냉동장치가 설치된 차량으로 납품가능한 업체(냉장⋅냉동 탑차로 납품, 차량내부 온도를 확인할 수 있는 온도계 및 탑차 온도 기록지 출력이 가능한 기기 비치)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 식자재납품업체선정 입찰공고.hwp",
+            "line": 23,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "- 냉장식품 : 10℃이하",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
+            "line": 74,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "- 냉동식품 : 냉동 상태유지(-18℃이하), 녹은 흔적, 재동결 흔적이 없을 것",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
+            "line": 75,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "제5조(급식공급업체) 식품종목을 취급할 수 있는 사업자등록증을 가진 위생적이고 안전한 업체로, 냉동․냉장이 필요한 식품의 경우 관련 시설물을 갖춘 차량 등을 가진 업체이어야 한다. 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법시행규칙 제14조의 규정에 따른 요건을 갖춘 자이어야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
+            "line": 6,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑤“을”은 냉동ㆍ냉장시설을 갖춘 적재고가 설치된 운반차량이 있어야 하며 차량에는 온도계를 비치하여 항상 적정온도를 유지하고 내부온도를 알 수 있도록 해야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
+            "line": 12,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "4. 지정된 시간과 장소에 물품이 납품되지 않을 경우(또는 제8조 및 제9조의 변상사유",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
+            "line": 29,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
         "providedForms": [],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 3,
+        "read": 3,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 경로식당 식자재납품업체선정 입찰공고.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 경로식당 식자재납품업체선정 입찰공고.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916212&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "b69b7859e50986b743180e188d9fe14c10ae575fb48ba6c32ddf56006b908dca",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -3960,29 +4274,106 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 2,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
+        "eligibility": [
+          {
+            "text": "나. 개찰 이후 공고상의 자격요건 등을 충족하지 못하거나, 계약 상대자의 부도, 영업정지 등 영업에 관한 등록·인가·허가 등의 취소, 그 밖의 사유로 계약이행이 곤란하다고 인정되는 경우 낙찰자 선정 단계에서 제외됨.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 입찰 재공고문.hwp",
+            "line": 63,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "5. 입찰 제출 서류",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 입찰 재공고문.hwp",
+            "line": 44,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 모든 서류의 사본은 인감으로 원본대조필 날인하여 제출하여야 함",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 입찰 재공고문.hwp",
+            "line": 67,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "사. 식품 냉동, 냉장 탑차 차량등록증 및 소독필증 각 1부.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 입찰 재공고문.hwp",
+            "line": 52,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "사. 식품 냉동, 냉장 탑차 차량등록증 및 소독필증 각 1부.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 입찰 재공고문.hwp",
+            "line": 52,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "라. 물품 운송에 필요한 냉장·냉동 장치 및 온도기록장치가 부착된 차량 소유 사업자",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년 입찰 재공고문.hwp",
+            "line": 38,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
         "providedForms": [],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 4,
+        "read": 4,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "2027년 입찰 재공고문.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "입찰 붙임 서식.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "2027년 단가표.xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "2027년 입찰 재공고문.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928790&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "a2a328e1cc3080925faf903a2e65259f8d1642550aba1266ecb95b44598fc1db",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -4073,29 +4464,134 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 3,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
-        "providedForms": [],
+        "eligibility": [
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "file": "2027년 경북경찰청어린이집식자재납품업체_선정_공고_.pdf",
+            "line": 51,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "⑪ 식품취급자, 차량배송 담당자의 건강진단 여부(건강진단증명서 사본 첨부)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "file": "2027년 경북경찰청어린이집식자재납품업체_선정_공고_.pdf",
+            "line": 60,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 제 안 서 : 증빙서류 포함된 대표 제안서 1부 심사용 7 부 25페이지 이내 사업자 현황 및 운영내용식자재 발주 마감시간, 추가 발주 시 대처법 및 대처 시간 , 교육 지원 및   다양한 활동 지원 방법 등 포함 작성 ⚫ 기타서류 : 나라장터 출력 “경쟁 입찰 참가자격등록증”,   가격입찰서   등",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "file": "2027년 경북경찰청어린이집식자재납품업체_선정_공고_.pdf",
+            "line": 44,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "아.   제출된 서류 중 내용이 허위임이 발견되거나 서류작성이 현저히 부실하여   객관 적인 평가가 어렵다고 판단 될 경우에는 평가에서 제외합니다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "file": "2027년 경북경찰청어린이집식자재납품업체_선정_공고_.pdf",
+            "line": 80,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "file": "2027년 경북경찰청어린이집식자재납품업체_선정_공고_.pdf",
+            "line": 51,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑤   식품판매업신고필증(영업의   형태가   집단급식소   식품판매업인   업체)   사본   1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "file": "2027년 경북경찰청어린이집식자재납품업체_선정_공고_.pdf",
+            "line": 53,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "마. 납품은 냉장·냉동장치가 설치된 차량(냉장·냉동 탑차 등, 차량 내부온도를 확인할 수 있는",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "file": "물품구매_특수조건.hwp",
+            "line": 9,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "온도계 및 탑차 온도, 기록지 출력이 가능한 기기 비치로 하여야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "file": "물품구매_특수조건.hwp",
+            "line": 10,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "providedForms": [
+          {
+            "name": "경북경찰청어린이집식자재납품업체_선정입찰참가신청서.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 5,
+        "read": 5,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "경북경찰청어린이집식자재납품업체_선정입찰참가신청서.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "경북찰청어린이집__식자재_규격_(예시안).xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "물품구매_특수조건.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 경북경찰청어린이집식자재납품업체_선정_공고_.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 경북경찰청어린이집식자재납품업체_선정_공고_.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926371&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "f823d6b8dacc0f13ce433e6a350b229a5911205458e24d3dab214f92d505169d",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -4167,29 +4663,122 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 2,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
-        "providedForms": [],
+        "eligibility": [
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
+            "line": 45,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑩ 동물복지 인증서, HACCP 인증서(적용업소지정서) 각 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
+            "line": 52,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "⑪ 식품취급자, 차량배송담당자의 건강진단 여부(건강진단증명서 사본 첨부)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
+            "line": 53,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 제안서는 : 8부 20페이지 이내 (증빙서류 등 포함) 사업자 현황 및 운영내용 식자재 발주 마감 시간, 추가 발주 시 대처법 및 대처 시간 등 포함 작성 ⚫ 정성적 제안서, 정량적 제안서(증빙서류 포함), 발표자료(필요시 요청함) ⚫ 기타서류 : 나라장터 출력 “경쟁 입찰 참가자격등록증”, 가격입찰서등",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
+            "line": 39,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 평가서류는 공개하지 아니하며, 제출서류는 반환하지 않습니다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
+            "line": 96,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
+            "line": 45,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑤   식품판매업신고필증(영업의   형태가   집단급식소   식품판매업인   업체)   사본   1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
+            "line": 47,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "⑧ 소유 냉동 탑차 차량 소독필증 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
+            "line": 50,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "providedForms": [
+          {
+            "name": "첨부3. 강릉경찰서폴키즈어린이집_입찰참가신청서2026.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 3,
+        "read": 3,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "첨부2. 강릉경찰서폴키즈어린이집_물품구매특수조건2026.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "첨부3. 강릉경찰서폴키즈어린이집_입찰참가신청서2026.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931801&bidPbancOrd=002&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "form"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "48417002e3f9609ea73ba20b28ccabb42c148dd4c9f95bda98be8cbeb3525367",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -4271,29 +4860,136 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 3,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
-        "providedForms": [],
+        "eligibility": [
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
+            "line": 45,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑩ 동물복지 인증서, HACCP 인증서(적용업소지정서) 각 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
+            "line": 51,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "⑪ 식품취급자, 차량배송담당자의 건강진단 여부(건강진단증명서 사본 첨부)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
+            "line": 52,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 제안서: 8부 20페이지 이내 (증빙서류 등 포함)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
+            "line": 37,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⚫정성적 제안서, 정량적 제안서(증빙서류 포함), 발표자료(필요시 요청함)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
+            "line": 39,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⚫기타서류 : 나라장터 출력 “경쟁 입찰 참가자격등록증”, 가격입찰서 등",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
+            "line": 40,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
+            "line": 45,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "⑧ 소유 냉동 탑차 차량 소독필증 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
+            "line": 49,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "마. 납품은 냉장·냉동장치가 설치된 차량(냉장·냉동 탑차 등, 차량 내부온도를 확인할 수    있는 온도계 및 탑차 온도 기록지 출력이 가능한 기기 비치로 하여야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "첨부2. 삼척경찰서어린이집_물품구매특수조건2027.hwp",
+            "line": 9,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "providedForms": [
+          {
+            "name": "첨부3. 삼척경찰서어린이집_입찰참가신청서2027.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 4,
+        "read": 4,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "첨부2. 삼척경찰서어린이집_물품구매특수조건2027.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "첨부3. 삼척경찰서어린이집_입찰참가신청서2027.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929870&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "97aa14690bee0e866623796209a15864952d216ea8be2057a2f4143b802df149",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -4375,29 +5071,136 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 3,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
-        "providedForms": [],
+        "eligibility": [
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
+            "line": 52,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑩ 동물복지 인증서, HACCP 인증서(적용업소지정서) 각 1부 (해당업체만)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
+            "line": 58,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "⑪ 식품취급자, 차량배송담당자의 건강진단 여부(건강진단증명서 사본 첨부)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
+            "line": 59,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 제안서는 7부 20페이지 이내 (증빙서류 등 포함) 사업자 현황 및 운영내용",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
+            "line": 46,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⚫정성적 제안서, 정량적 제안서(증빙서류 포함), 발표자료(필요시 요청함)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
+            "line": 48,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⚫기타서류 : 나라장터 출력 “경쟁 입찰 참가자격등록증”, 가격입찰서 등",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
+            "line": 49,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
+            "line": 52,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "⑧ 소유 냉동 탑차 차량 소독필증 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
+            "line": 56,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "마. 납품은 냉장·냉동장치가 설치된 차량(냉장·냉동 탑차 등, 차량 내부온도를          확인할 수 있는 온도계 및 탑차온도, 기록지 출력이 가능한 기기 비치로            하여야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "1-3.대구경찰어린이집-2026년 물품구매 특수조건 (1).hwpx",
+            "line": 13,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "providedForms": [
+          {
+            "name": "1-2.대구경찰청어린이집-2027년 식자재납품업체 선정입찰참가신청서 등 (1).hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 4,
+        "read": 4,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "1-2.대구경찰청어린이집-2027년 식자재납품업체 선정입찰참가신청서 등 (1).hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "1-3.대구경찰어린이집-2026년 물품구매 특수조건 (1).hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928229&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "b400884abfc284410c4cc34e9a9a8e6e83db33163e1ca372b8431da7c2fb5b5c",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -4488,29 +5291,150 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 3,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
-        "providedForms": [],
+        "eligibility": [
+          {
+            "text": "① 「식품위생법 시행령」 제25조에 의거 집단급식소 식품납품·판매업 영업신고를 필한 업체",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 36,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "④ 사업자등록증 사본 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 55,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "⑫ 식품취급자 및 차량배송 담당자의 건강진단결과서(보건증, 평가일 기준 1년 이내) 사본 각 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 63,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 제안서 규격 및 부수: 증빙서류가 포함된 원본 제안서 1부, 심사용 제안서 5부(총 6부, 25페이지 이내 권장)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 49,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "라. 제출서류 목록 (순서대로 편철하여 제출)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 51,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "① 「식품위생법 시행령」 제25조에 의거 집단급식소 식품납품·판매업 영업신고를 필한 업체",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 36,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "③ 나라장터 출력 「경쟁입찰참가자격등록증」 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 54,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "⑤ 냉동·냉장 탑차(차량 내부 온도기록장치 부착) 및 영업배상·음식물배상책임보험(1사고당 3억원 이상)을 보유·가입한 업체",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 40,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑤ 납품은 냉장·냉동장치가 완비된 전용 탑차(차량 내부 온도를 확인할 수 있는 온도계 및 온도기록지 출력 기기 비치)를 이용하여 적정 온도를 유지한 상태로 운송하여야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 입찰특수구매.hwpx",
+            "line": 14,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑧ 자사 소유 냉동·냉장 납품차량 등록증 사본 및 차량 정기 소독필증 각 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 59,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "providedForms": [
+          {
+            "name": "2. 입찰신청서.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 5,
+        "read": 5,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "1. 입찰공고.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2. 입찰신청서.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "3. 입찰특수구매.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "4. 식자재_규격서_및_단가견적서.xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "1. 입찰공고.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932141&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "3c646405412e8a4534bdffcb06cc39a4efa79b0f08baccf20cd74951b660ad21",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -4601,29 +5525,150 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 3,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
-        "providedForms": [],
+        "eligibility": [
+          {
+            "text": "① 「식품위생법 시행령」 제25조에 의거 집단급식소 식품납품·판매업 영업신고를 필한 업체",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 36,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "④ 사업자등록증 사본 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 55,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "⑫ 식품취급자 및 차량배송 담당자의 건강진단결과서(보건증, 평가일 기준 1년 이내) 사본 각 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 63,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 제안서 규격 및 부수: 증빙서류가 포함된 원본 제안서 1부, 심사용 제안서 5부(총 6부, 25페이지 이내 권장)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 49,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "라. 제출서류 목록 (순서대로 편철하여 제출)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 51,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "① 「식품위생법 시행령」 제25조에 의거 집단급식소 식품납품·판매업 영업신고를 필한 업체",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 36,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "③ 나라장터 출력 「경쟁입찰참가자격등록증」 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 54,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "⑤ 냉동·냉장 탑차(차량 내부 온도기록장치 부착) 및 영업배상·음식물배상책임보험(1사고당 3억원 이상)을 보유·가입한 업체",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 40,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑤ 납품은 냉장·냉동장치가 완비된 전용 탑차(차량 내부 온도를 확인할 수 있는 온도계 및 온도기록지 출력 기기 비치)를 이용하여 적정 온도를 유지한 상태로 운송하여야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "file": "3. 입찰특수구매.hwpx",
+            "line": 14,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑧ 자사 소유 냉동·냉장 납품차량 등록증 사본 및 차량 정기 소독필증 각 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 입찰공고.hwpx",
+            "line": 59,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "providedForms": [
+          {
+            "name": "2. 입찰신청서.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 5,
+        "read": 5,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "1. 입찰공고.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "1. 입찰공고.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2. 입찰신청서.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "3. 입찰특수구매.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "4. 식자재_규격서_및_단가견적서.xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R27BK01932523&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "dea1a19593fc96e5bde25689a338e7ec84815227f7da54d7a6edaca6a829f520",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -4714,29 +5759,152 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 2,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
+        "eligibility": [
+          {
+            "text": "※입찰보증금 납부면제 – 지방계약법시행령 제37조 제3항에 의거 국가기관으로부터 면           허, 허가를 받아 입찰일 현재 1년 이상 사업을 영위하고 있는 업체 보증금지급확약서           로 대체가능.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 60,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "11) 축·수산물 작업장 HACCP 적용인증서 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 99,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "6) 식품취급 종사자의 건강진단증을 소지하고 입찰 시 제출 가능한 업체",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 53,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "12) 사업장(작업장) 및 냉동·냉장차량의 정기소독 필증 / 식품취급자 건강진단 여부(보건증 사본)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 100,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "참가서류 및 신청서 제출방법",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 29,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 입찰서류 제출 업체 중 서류 미비한 대상은 입찰에서 제외(입찰 대상자 유선 통보)한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 80,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "5) 사업자등록증 사본 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 93,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "10) 냉동·냉장차량 보유현황 및 차량등록증 사본 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 98,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "2) 물품 운반 및 보관에 필요한 차량(냉장·냉동탑차) 및 시설, 점포를 보유 또는 임차하고        있는 사업자(냉장·냉동 탑차로 납품, 차량내부 온도를 확인할 수 있는 온도계 비치)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 49,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "10) 냉동·냉장차량 보유현황 및 차량등록증 사본 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 98,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "12) 사업장(작업장) 및 냉동·냉장차량의 정기소독 필증 / 식품취급자 건강진단 여부(보건증 사본)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "line": 100,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
         "providedForms": [],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 5,
+        "read": 5,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년_식자재_공개입찰관련서류_우리들의집.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "2027년_우리들의집_과업지시서 (1).hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "2027년_식자재입찰_견적리스트.xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919774&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "0779ce47a2fcb4cb5a29c89d848f2b08d51cb15cb52b7bad40ae6e54b67c881e",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -4807,29 +5975,180 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 2,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
+        "eligibility": [
+          {
+            "text": "집단급식소 식품판매업 영업허가증, 영업신고증",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.hwp",
+            "line": 94,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "② 식자재의 단가는 \"을\"이 계약 당시 제출한 산출내역서에 포함되지 않은 품목에 대하여 는 \"갑\"과 \"을\"이 상호 협의하여 계약당사자 전자발주시스템에 등재된 최저가격을 납품 단가로 적용함을 원칙으로 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 245,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "11) 운반자의 위생상태(복장, 건강진단증, 식품 취급방법 등)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 352,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "7) 식품 취급자 및 운반자는 정기적인 건강진단과 위생교육을 실시한다.(요구시 언 제든지 확인이 가능하도록 배송자 건강진단증 사본을 차량에 비치 할 것)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 377,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "자. 낙찰자는 계약시 입찰자격과 관련한 증빙서류의 원본 또는 사본을 제출하여야 합니다. ※ 개찰결과 1순위로 선정된 업체가 자격기준 및 서류가 미비하여 낙찰 취소될 경우 2순 위 업체의 자격기준 및 서류를 심사하여 식자재 납품업체로 선정 함.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 101,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "12) 구비서류 제출 이행 여부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 353,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "2026. 12. 23. 광주영광원장 영업배상책임보험, 생산물배상책임보험(1사고당 1 억원이상)가입 증명서   급식으로 인한 사고예방 대책 사업장 및 식품취급차량의 전문업체 소독필증 감염병예방법   제51조,   동법 시행령   제24조   동법   시행규 칙 제36조 사업자등록증,   법인등기부등본,   인감증명서,   사용 인감계, 개인정보수집 및 활용동의서 지방계약법   시행령   제13조, 지방계약법 시행규칙 제14조 납세완납 증명서(국세, 지방세)   국세징수법 제5조 단가견적서(서면 및 엑셀파일 제출) 납품실적증명서 기타(부정당업자, 하도급위반업자 등) 계약시 제출 계약이행보증보험증권 지방계약법   제15조,   지방계약 법   시행령   제51조   내지   제53 조 청렴계약이행 서약서   지방계약법 제6조의 2 인지세납부증명서   인지세법 검수 과정   원산지 확인 가능한 거래명세서   농수산물의 원산지 표시에 관 한 법률 제5조 【서식1】 청렴계약 이행서약서 당사는「부패 없는   투명한   기업경영과   공정한   행정」이   사회발전과   국가 경쟁력에 중요한 관건이   됨을   깊이   인식하며,   국제적으로도   OECD   뇌물방지   협약이   발효되었고   부패기업   및 국가에 대한 제재가 강화되는 추세에 맞추어 청렴계약 취지에 적극 호응하여 「광주영광원」 에서 발주하는 식자재 납품 입찰에 참여함에 있어 당사 임직원은 아래의 사항을 준수할 것을 서약합니다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 154,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "제6조(급식공급업체)   식품   종목을   취급할   수 있는   사업자등록증을   가지고,   식자재   제 조·가공·운반과정에서   오염되지 않도록   시설·설비   등을 갖추고,   항상 청결히   관 리하고, 정기적인 소독을 실시하는 위생적이고 안전한 업체이어야 한다. 냉동 ․ 냉장이 필요한 식품의 경우 관련 시설물을 갖춘 차량 등을 가진 업체이어야 한다. 지방자치 단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법시행규칙 제14조의 규정에 따른 요건을 갖춘 자이어야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 251,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "마. 급식품 운반 및 보관에 필요한 차량(냉동탑차로 납품, 차량내부 온도를 확인할 수 있는 온 도계 비치) 및 시설, 점포를 보유 또는 임차하고 있고, 차량보험 및 생산물책임보험, 영업 배상책임보험에 가입한 업체이어야 합니다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 43,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "5. 물품 납품 시 위생적이고 안전한 상태로 운송하지 않을 경우(냉장ㆍ냉동탑차를 가동 하여 운송)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 305,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "10) 운반차량 위생상태(청소상태, 온도, 납품 시 차량 온도기록지 제출)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 351,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "10) 납품 시 표면온도는 아래의 온도를 유지하여 납품한다. - 냉장식품 : 10℃이하 - 냉동식품 : 냉동 상태유지(-18℃이하), 녹은 흔적, 재동결 흔적이 없을 것 - 신선도 확인 채소 및 전처리채소 : 10℃이하 - 일반채소 : 15～25℃ (상온)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 383,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "2) 수산물 - 「수산물품질관리법」 및 「대외무역법」에 따른 원산지 표시가 된 수산물 또는 상품가치가 “상”이상에 해당하는 것으로 납품한다. - 전 처리수산물의 경우 제품명, 업소명, 제조년월일, 전처리 전 식자재의 품질, 내 용량, 보관 및 취급 방법 등이 표시된 것으로 납품한다. - 제조일로부터 1년 이내 제품의 것으로 납품한다. - 개수 확인을 요구하는 수산물은 적정한 개수와 중량으로 납품토록 한다. - 수입수산물은 납품할 경우도 위의 기준과 동일하다. - 국내산 수산물의 경우 「수산물 수매 확인서 또는 원산지 증명서」등을 원본대 조필하여 사본을 첨부한다. - 조갯살, 새우살 등 어패류는 물(얼음)을 뺀 실량으로 측정하여 납품한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 403,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "- 조갯살, 새우살 등 어패류는 물(얼음)을 뺀 실량으로 측정하여 납품한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.hwp",
+            "line": 260,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "제6조(급식공급업체)   식품   종목을   취급할   수 있는   사업자등록증을   가지고,   식자재   제 조·가공·운반과정에서   오염되지 않도록   시설·설비   등을 갖추고,   항상 청결히   관 리하고, 정기적인 소독을 실시하는 위생적이고 안전한 업체이어야 한다. 냉동 ․ 냉장이 필요한 식품의 경우 관련 시설물을 갖춘 차량 등을 가진 업체이어야 한다. 지방자치 단체를 당사자로 하는 계약에 관한 법률 시행령 제13조 및 동법시행규칙 제14조의 규정에 따른 요건을 갖춘 자이어야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 251,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⑤“을”은 냉동ㆍ냉장시설을 갖춘 적재고가 설치된 운반 차량이 있어야 하며 항상 청결 히 관리하고 내부 온도계를 비치하여 운반 시 적정온도를 유지하고 내부온도 변화를 확인· 출력할 수 있는 기기를 갖추어야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "공고문 및 자료.pdf",
+            "line": 268,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
         "providedForms": [],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 3,
+        "read": 3,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "2026. 12월 규격서22수정.xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "공고문 및 자료.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "공고문 및 자료.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922994&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "c2176a0f07ea4bb073c73cd0daaed4d500ce87fa1e080b6f8dab99181533b157",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -4920,29 +6239,150 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 3,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
-        "providedForms": [],
+        "eligibility": [
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
+            "line": 59,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "동물복지 인증서, HACCP 인증서(적용업소지정서) 각 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
+            "line": 66,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "⑪ 식품취급자, 차량배송담당자의 건강진단 여부(건강진단증명서 사본 첨부)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
+            "line": 67,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 제안서는 6부 20페이지 이내 (증빙서류 등 포함) 사업자 현황 및 운영내용",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
+            "line": 51,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⚫정성적 제안서, 정량적 제안서(증빙서류 포함)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
+            "line": 53,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⚫기타서류 : 나라장터 출력 “경쟁 입찰 참가자격등록증”, 가격입찰서 등",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
+            "line": 54,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
+            "line": 59,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "⑧ 소유 냉동 탑차 차량 소독필증 1부",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
+            "line": 63,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "마. 납품은 냉장·냉동장치가 설치된 차량(냉장·냉동 탑차 등, 차량 내부온도를           확인할 수 있는 온도계 및 탑차 온도 기록지 출력이 가능한 기기 비치로           하여야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "1-3.물품구매 특수조건(2027).hwpx",
+            "line": 11,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "가. 식자재 납품은 구매요청일 즉 매일 지정된 장소, 지정된 시간대에 납품하여야       한다. (주 5회 이상)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "1-3.물품구매 특수조건(2027).hwpx",
+            "line": 7,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "providedForms": [
+          {
+            "name": "1-2.식자재납품업체 선정입찰참가신청서 등(2027).hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 5,
+        "read": 5,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "1-2.식자재납품업체 선정입찰참가신청서 등(2027).hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "1-3.물품구매 특수조건(2027).hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "1-4.식자재 규격 1 (예시안).xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925864&bidPbancOrd=003&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "dd67464e7b9277d018d096ad4619acdcbb534a28ca125fa2b78426e823cd7745",
+        "version": "seafood-conditions-v1"
       }
     },
     {
@@ -5033,42 +6473,148 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 3,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
-        "providedForms": [],
+        "eligibility": [
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1부.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
+            "line": 52,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "⑪ 식품취급자, 차량배송담당자의 건강진단 여부(건강진단증명서 사본 첨부) .",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
+            "line": 61,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "다. 제안서는 5부 25페이지 이내 (증빙서류 등 포함) 사업자 현황 및 운영내용",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
+            "line": 43,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⚫정성적 제안서, 정량적 제안서(증빙서류 포함), 발표자료(필요시 요청 함)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
+            "line": 46,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "⚫기타서류 : 나라장터 출력 “경쟁 입찰 참가자격등록증”, 가격입찰서 등",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
+            "line": 47,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "③ 사업자등록증 1부, 법인등기부등본(법인에 한함) 1부, 영업신고증 사본 1부.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
+            "line": 52,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "⑧ 소유 냉동 탑차 차량 소독필증 1부.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "file": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
+            "line": 57,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "마. 납품은 냉장·냉동장치가 설치된 차량(냉장·냉동 탑차 등, 차량 내부온도를 확인할 수 있는 온도계",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "file": "3. 물품구매 특수조건.hwp",
+            "line": 10,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "providedForms": [
+          {
+            "name": "2. 수원장안경찰서어린이집식자재납품업체 선정입찰참가신청서 등.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "attached-form-submission-timing-unconfirmed"
+          }
+        ],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기"
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
-        "status": "partial",
-        "files": []
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "total": 5,
+        "read": 5,
+        "status": "all-readable-text",
+        "files": [
+          {
+            "name": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2. 수원장안경찰서어린이집식자재납품업체 선정입찰참가신청서 등.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "form"
+          },
+          {
+            "name": "3. 물품구매 특수조건.hwp",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "4. 식자재_규격1(예시안).xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "other"
+          },
+          {
+            "name": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01928271&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
+      },
+      "conditionCollection": {
+        "status": "completed",
+        "checkedAt": "2027-01-02T04:41:11.001Z",
+        "fingerprint": "f310944cd6a7fe461aa84f3bcc5c402f10136f55948e49c217116dde2b18e19f",
+        "version": "seafood-conditions-v1"
       }
     }
   ],
-  "conditionsCheckedAt": "2027-01-02T04:38:36.324Z",
+  "conditionsCheckedAt": "2027-01-02T04:41:11.001Z",
   "conditionCollection": {
-    "at": "2027-01-02T04:38:36.324Z",
+    "at": "2027-01-02T04:41:11.001Z",
     "run": {
-      "id": "53249252180",
+      "id": "53249504671",
       "event": "workflow_dispatch"
     },
     "reviewed": 16,
     "failed": 0,
-    "pending": 60,
-    "reused": 0
+    "pending": 44,
+    "reused": 16,
+    "partial": 1
   }
 }
