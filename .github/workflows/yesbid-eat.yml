@@ -51,9 +51,13 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m 'Refresh independent eaT seafood notices and attachment evidence'
-            git fetch origin yesbid-notice-feed
-            git rebase origin/yesbid-notice-feed
-            git push origin HEAD:yesbid-notice-feed
+            for retry in 1 2 3; do
+              git fetch origin yesbid-notice-feed
+              git rebase origin/yesbid-notice-feed
+              if git push origin HEAD:yesbid-notice-feed; then break; fi
+              if [ "$retry" -eq 3 ]; then exit 1; fi
+              sleep $((retry * 2))
+            done
           fi
           node -e "const f=require('./yesbid-seafood/busan-open-quotes.json');if(f.run?.id!==process.env.GITHUB_RUN_ID||f.run?.event!==process.env.GITHUB_EVENT_NAME)process.exit(1);console.log(JSON.stringify({run:f.run,count:f.notices.length,checkedAt:f.checkedAt,coverage:f.coverage}));"
       - uses: actions/cache/save@v4
