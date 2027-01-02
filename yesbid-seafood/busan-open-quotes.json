@@ -8433,5 +8433,16 @@
       }
     }
   ],
-  "conditionsCheckedAt": "2027-01-02T04:03:16.785Z"
+  "conditionsCheckedAt": "2027-01-02T04:38:36.324Z",
+  "conditionCollection": {
+    "at": "2027-01-02T04:38:36.324Z",
+    "run": {
+      "id": "53249252180",
+      "event": "workflow_dispatch"
+    },
+    "reviewed": 16,
+    "failed": 0,
+    "pending": 60,
+    "reused": 0
+  }
 }
