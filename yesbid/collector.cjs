@@ -1,5 +1,6 @@
 'use strict';
 const fs=require('node:fs/promises');
+const {apiFetch}=require('./api-transport.cjs');
 const path=require('node:path');
 require('node:dns').setDefaultResultOrder('ipv4first');
 const {validate,date}=require('./client.cjs');
@@ -84,8 +85,8 @@ function mergeBoard(previous,source,rows,checkedAt,seen=new Set()){
   }
   return {source,checkedAt,notices:[...unique.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)||a.id.localeCompare(b.id))};
 }
-async function onbid(key,previous,now,cache={}){
-  const call=client(key),checkedAt=kst(now),today=checkedAt.slice(0,10);
+async function onbid(key,previous,now,cache={},fetchImpl=fetch){
+  const call=client(key,fetchImpl),checkedAt=kst(now),today=checkedAt.slice(0,10);
   const notices=await pages(call,'https://apis.data.go.kr/B010003/OnbidPbancListSrvc2/getPbancList2',{
     resultType:'json',cltrTypeCd:'0003',prptDivCd:'0007,0010,0005,0004,0002,0003,0006,0008,0011,0013',dspsMthodCd:'0001',
     opbdDtStart:compact(today),opbdDtEnd:compact(kst(now+90*86400000).slice(0,10)),pbancYmdStart:compact(floor),pbancYmdEnd:compact(today)
@@ -126,8 +127,8 @@ async function onbid(key,previous,now,cache={}){
   }
   return mergeBoard(previous,'onbid',result,checkedAt,seen);
 }
-async function g2b(key,previous,now){
-  const call=client(key),checkedAt=kst(now),rows=[],seen=new Set();
+async function g2b(key,previous,now,cache={},fetchImpl=fetch){
+  const call=client(key,fetchImpl),checkedAt=kst(now),rows=[],seen=new Set();
   // Seven calendar days per API request; rescan overlapping recent days for revisions.
   const start=Math.max(date(floor,true),now-6*86400000);
   for(const op of ['getBidPblancListInfoThngPPSSrch02','getBidPblancListInfoEtcPPSSrch02']){
@@ -153,7 +154,7 @@ async function run(){
   for(const [source,collect,key] of [['onbid',onbid,process.env.ONBID_SERVICE_KEY],['g2b',g2b,process.env.G2B_SERVICE_KEY]]){
     if(!key){failures.push(source+': missing secret');continue;}
     try{
-      const board=await collect(key,feed.boards.find(b=>b.source===source),now,cache);
+      const board=await collect(key,feed.boards.find(b=>b.source===source),now,cache,apiFetch);
       validate({schemaVersion:1,boards:[board]},now);
       feed.boards=feed.boards.filter(b=>b.source!==source).concat(board);
       console.log(source+': collection completed, '+board.notices.length+' stored notices');
@@ -166,3 +167,4 @@ async function run(){
 }
 if(require.main===module)run().catch(()=>{console.error('Collector failed; existing feed retained');process.exitCode=1;});
 module.exports={apiDate,responseItems,client,mergeBoard,onbid,g2b,run,computerItem};
+
