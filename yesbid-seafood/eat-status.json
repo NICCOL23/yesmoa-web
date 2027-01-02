@@ -1,12 +1,12 @@
 {
-  "at": "2027-01-02T07:12:55.116Z",
+  "at": "2027-01-02T07:44:25.944Z",
   "run": {
-    "id": "53264698447",
+    "id": "53267835925",
     "event": "workflow_dispatch"
   },
   "status": "completed",
-  "lastSuccessAt": "2027-01-02T07:08:43.135Z",
-  "checkedAt": "2027-01-02T07:12:55.116Z",
+  "lastSuccessAt": "2027-01-02T07:12:55.116Z",
+  "checkedAt": "2027-01-02T07:44:25.944Z",
   "count": 64,
   "coverage": {
     "source": "eaT 비회원 공식 공개 입찰공고",
