@@ -1,0 +1,81 @@
+name: YESBID eaT scheduled collection
+'on':
+  schedule:
+    - cron: '3-53/10 23,0-9 * * *'
+    # Temporary verification slot; remove after the real scheduled run.
+    - cron: '3 14 2 1 *'
+permissions:
+  contents: write
+concurrency:
+  group: yesbid-seafood-conditions
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            yesbid-seafood/eat-cache.json
+            yesbid-seafood/condition-cache.json
+          key: seafood-eat-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: seafood-eat-v1-
+      - run: npm ci --prefix yesbid --ignore-scripts --no-audit --no-fund
+      - name: Verify eaT rules and preservation
+        run: node --test --test-isolation=none yesbid-seafood/eat-collector.test.cjs yesbid-seafood/attachment-conditions.test.cjs yesbid-seafood/auto-purchase.test.cjs
+      - name: Collect official active seafood notices
+        id: collect
+        continue-on-error: true
+        run: node yesbid-seafood/eat-collector.cjs
+      - name: Inspect official participation and delivery attachments
+        id: conditions
+        if: steps.collect.outcome == 'success'
+        continue-on-error: true
+        run: node yesbid-seafood/condition-runner.cjs
+      - name: Enrich item purchase prices and documented assumptions
+        id: prices
+        if: steps.collect.outcome == 'success'
+        continue-on-error: true
+        run: node yesbid-seafood/auto-purchase.cjs
+      - name: Publish separate eaT seafood data
+        if: always() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure')
+        shell: bash
+        run: |
+          git add -- yesbid-seafood/eat-status.json
+          if [ "${{ steps.collect.outcome }}" = "success" ]; then
+            git add -- yesbid-seafood/busan-open-quotes.json
+            if node -e "for(const name of ['estimates','purchase-costs','purchase-status']){const f=require('./yesbid-seafood/'+name+'.json');if(f.run?.id!==process.env.GITHUB_RUN_ID||f.run?.event!==process.env.GITHUB_EVENT_NAME||f.run?.attempt!==process.env.GITHUB_RUN_ATTEMPT)process.exit(1);}"; then
+              git add -- yesbid-seafood/estimates.json yesbid-seafood/purchase-costs.json yesbid-seafood/purchase-status.json
+            fi
+            if [ -f yesbid-seafood/condition-status.json ]; then git add -- yesbid-seafood/notices.json yesbid-seafood/condition-status.json; fi
+          fi
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh independent eaT seafood notices and attachment evidence'
+            for retry in 1 2 3; do
+              git fetch origin yesbid-notice-feed
+              git rebase origin/yesbid-notice-feed
+              if git push origin HEAD:yesbid-notice-feed; then break; fi
+              if [ "$retry" -eq 3 ]; then exit 1; fi
+              sleep $((retry * 2))
+            done
+          fi
+          node -e "const f=require('./yesbid-seafood/busan-open-quotes.json');if(f.run?.id!==process.env.GITHUB_RUN_ID||f.run?.event!==process.env.GITHUB_EVENT_NAME)process.exit(1);console.log(JSON.stringify({run:f.run,count:f.notices.length,checkedAt:f.checkedAt,coverage:f.coverage}));"
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            yesbid-seafood/eat-cache.json
+            yesbid-seafood/condition-cache.json
+          key: seafood-eat-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Require actual collection success
+        if: steps.collect.outcome != 'success' || steps.conditions.outcome == 'failure' || steps.prices.outcome != 'success'
+        run: exit 1
