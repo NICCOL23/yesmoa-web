@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "domain": "scrap-metal-price",
   "priceDate": "2027-01-02",
-  "checkedAt": "2027-01-02T00:58:10.519Z",
+  "checkedAt": "2027-01-02T01:00:35.932Z",
   "source": {
     "name": "다이렉트스크랩",
     "url": "https://www.directscrap.co.kr/html/scrapiron_main.php"
