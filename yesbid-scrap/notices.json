@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "domain": "scrap-metal",
-  "checkedAt": "2027-01-02 12:31",
+  "checkedAt": "2027-01-02 20:31",
   "sources": {
     "g2b": {
-      "checkedAt": "2027-01-02 12:31",
+      "checkedAt": "2027-01-02 20:31",
       "status": "completed",
       "count": 0
     },
     "onbid": {
-      "checkedAt": "2027-01-02 12:31",
+      "checkedAt": "2027-01-02 20:31",
       "status": "completed",
       "count": 4
     }
@@ -32,7 +32,7 @@
       "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=920929&pbctNo=10134670",
       "disposition": "sale",
       "cancelled": false,
-      "verifiedAt": "2027-01-02 12:31"
+      "verifiedAt": "2027-01-02 20:31"
     },
     {
       "id": "onbid:202612-47844-00:2026-1200-072160",
@@ -51,7 +51,7 @@
       "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921437&pbctNo=10135871",
       "disposition": "sale",
       "cancelled": false,
-      "verifiedAt": "2027-01-02 12:31"
+      "verifiedAt": "2027-01-02 20:31"
     },
     {
       "id": "onbid:202612-47714-00:2026-1200-072844",
@@ -70,7 +70,7 @@
       "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921307&pbctNo=10135471",
       "disposition": "sale",
       "cancelled": false,
-      "verifiedAt": "2027-01-02 12:31"
+      "verifiedAt": "2027-01-02 20:31"
     },
     {
       "id": "onbid:202612-47544-00:2026-1200-070809",
@@ -89,7 +89,7 @@
       "url": "https://www.onbid.co.kr/op/cltrpbancinf/pbanc/pbancdtlinf/PbancDtlInqController/mvmnPbancDtl.do?onbidPbancNo=921137&pbctNo=10135176",
       "disposition": "sale",
       "cancelled": false,
-      "verifiedAt": "2027-01-02 12:31"
+      "verifiedAt": "2027-01-02 20:30"
     }
   ],
   "collectionStatus": "completed"

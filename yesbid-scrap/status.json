@@ -1,21 +1,21 @@
 {
   "domain": "scrap-metal",
-  "startedAt": "2027-01-02 12:31",
+  "startedAt": "2027-01-02 20:30",
   "event": "schedule",
-  "runId": "53242390867",
+  "runId": "53291145799",
   "runAttempt": "1",
   "sources": {
     "onbid": {
-      "checkedAt": "2027-01-02 12:31",
+      "checkedAt": "2027-01-02 20:31",
       "status": "completed",
       "count": 4
     },
     "g2b": {
-      "checkedAt": "2027-01-02 12:31",
+      "checkedAt": "2027-01-02 20:31",
       "status": "completed",
       "count": 0
     }
   },
   "status": "completed",
-  "finishedAt": "2027-01-02 12:31"
+  "finishedAt": "2027-01-02 20:31"
 }
