@@ -2,8 +2,6 @@ name: YESBID eaT scheduled collection
 'on':
   schedule:
     - cron: '3-53/10 23,0-9 * * *'
-    # Temporary verification slot; remove after the real scheduled run.
-    - cron: '3 14 2 1 *'
 permissions:
   contents: write
 concurrency:
