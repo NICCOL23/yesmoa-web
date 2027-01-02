@@ -3910,33 +3910,122 @@
       },
       "conditions": {
         "version": "seafood-conditions-v1",
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "specialStatus": "school-attachment-unavailable",
-        "specialDocumentCount": 0,
+        "checkedAt": "2027-01-02T07:09:29.624Z",
+        "specialStatus": "school-attachment-read",
+        "specialDocumentCount": 2,
         "disability": [],
-        "eligibility": [],
-        "requiredDocuments": [],
-        "delivery": [],
+        "eligibility": [
+          {
+            "text": "나. 「식품위생법」에 따른 식품판매업(집단급식소 식품판매업) 또는 식품소분·판매업 영업신고를 필한 업체(가공식품·공산품·전처리 식자재 등 납품 대상 품목 취급에 필요한 영업신고 보유)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 로뎀나무 공고문.hwpx",
+            "line": 28,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "아. 육류의 경우 HACCP 인증 또는 지정업체이거나 거래업체이어야 합니다.(계약시 증빙서류제출)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 로뎀나무 공고문.hwpx",
+            "line": 34,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "requiredDocuments": [
+          {
+            "text": "아. 육류의 경우 HACCP 인증 또는 지정업체이거나 거래업체이어야 합니다.(계약시 증빙서류제출)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 로뎀나무 공고문.hwpx",
+            "line": 34,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "② 대금은 납품 완료 및 검수 이상 없음이 확인된 후 거래명세서·영수증 등 증빙서류를 기준으로 매 납품 시 신용카드 또는 체크카드로 결제하는 것을 원칙으로 한다. 다만 카드 결제 시스템·한도 등 불가피한 사유가 있는 경우 상호 협의하여 계좌이체 등 다른 결제수단으로 처리할 수 있다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 로뎀나무 공고문.hwpx",
+            "line": 154,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "나. 「식품위생법」에 따른 식품판매업(집단급식소 식품판매업) 또는 식품소분·판매업 영업신고를 필한 업체(가공식품·공산품·전처리 식자재 등 납품 대상 품목 취급에 필요한 영업신고 보유)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 로뎀나무 공고문.hwpx",
+            "line": 28,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
+        "delivery": [
+          {
+            "text": "마. 물품 운송에 필요한 냉장·냉동장치가 설치된 차량 소유 사업자(냉동탑차로 납품, 차량 내부 온도를 확인할 수 있는 온도계 비치)",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 로뎀나무 공고문.hwpx",
+            "line": 31,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "7. 식품 납품시 위생적이고 안전한 상태로 운송(냉장․냉동탑차 등)하지 않은 경우",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 로뎀나무 공고문.hwpx",
+            "line": 107,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "5. 냉장식품(육․어패류 5℃이하, 전처리 채소류 10℃이하)과 냉동식품(-18℃유지)이     적정온도를 유지하고 있지 않을 경우",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 로뎀나무 공고문.hwpx",
+            "line": 105,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          },
+          {
+            "text": "②납품 품목 중 다음 각호에 해당할 경우 즉시 반품하며, 계약상대자는 동종의 새로운 제품을 반품된 당일 내에 납품․검수를 받아야 한다.",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "file": "2027년 로뎀나무 공고문.hwpx",
+            "line": 100,
+            "status": "source-confirmed",
+            "review": "automatic-source-excerpt-not-eligibility-decision"
+          }
+        ],
         "providedForms": [],
         "unknown": [
-          "공식 첨부 미확인",
-          "개별 특수조건·공고문 판독 미확인",
-          "필수서류·제출시점 미확인",
-          "첨부의 추가 납품조건 미확인",
-          "장애인기업 첨부 참가조건 미확인",
-          "자동 첨부 조사 순환 대기",
+          "확인한 개별 첨부에 장애인기업 참가조건 명시 조항 미확인",
           "판독 미완료: 로뎀나무_규격서.xlsx"
         ]
       },
       "attachmentReview": {
-        "checkedAt": "2027-01-02T04:38:36.324Z",
-        "total": 0,
-        "read": 0,
+        "checkedAt": "2027-01-02T07:09:29.624Z",
+        "total": 3,
+        "read": 2,
         "status": "partial",
-        "files": []
+        "files": [
+          {
+            "name": "로뎀나무_규격서.xlsx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+            "status": "unreadable",
+            "scope": "other"
+          },
+          {
+            "name": "2027년 로뎀나무 공고문.hwpx",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          },
+          {
+            "name": "2027년 로뎀나무 공고문.pdf",
+            "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01929080&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+            "status": "read",
+            "scope": "school-condition"
+          }
+        ]
       },
       "attachmentReviewAttempt": {
-        "checkedAt": "2027-01-02T05:01:48.476Z",
+        "checkedAt": "2027-01-02T07:09:29.624Z",
         "total": 3,
         "read": 2,
         "status": "partial",
@@ -3963,7 +4052,9 @@
       },
       "conditionCollection": {
         "status": "partial",
-        "attemptedAt": "2027-01-02T05:01:48.476Z",
+        "attemptedAt": "2027-01-02T07:09:29.624Z",
+        "checkedAt": "2027-01-02T07:09:29.624Z",
+        "fingerprint": "31f242abfff97386642241187101b53c9e0069c83ff5037823bef799704de2d3",
         "version": "seafood-conditions-v1"
       }
     },
@@ -6604,17 +6695,17 @@
       }
     }
   ],
-  "conditionsCheckedAt": "2027-01-02T05:01:48.476Z",
+  "conditionsCheckedAt": "2027-01-02T07:09:29.624Z",
   "conditionCollection": {
-    "at": "2027-01-02T05:01:48.476Z",
+    "at": "2027-01-02T07:09:29.624Z",
     "run": {
-      "id": "53251432762",
+      "id": "53264221282",
       "event": "workflow_dispatch"
     },
     "reviewed": 16,
     "failed": 0,
-    "pending": 33,
-    "reused": 45,
+    "pending": 19,
+    "reused": 59,
     "partial": 2
   }
 }
