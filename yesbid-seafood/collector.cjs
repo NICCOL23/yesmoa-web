@@ -27,16 +27,17 @@ function normalize(n,now){
  return valid(row,now)?row:null;
 }
 function excerpts(text,term,radius=180){const out=[];let p=0;while(out.length<4&&(p=text.indexOf(term,p))>=0){out.push(text.slice(Math.max(0,p-radius),p+term.length+radius).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,' ').replace(/\s+/g,' ').trim());p+=term.length}return out;}
+function proofScore(text,name){let score=0;if(/납\s*품\s*품\s*목|품\s*명|품\s*목/.test(text))score+=7;if(/농산물|축산물|공산품|가금류|곡류/.test(text))score+=2;if(/공고|규격|내역/.test(name))score+=3;if(/원산지|냉장온도|냉동온도|국내산/.test(text))score+=2;if(/신청서|신청\s*서류|입찰서류|별지/.test(name))score-=7;if(/현황|㎡|인증확인서류|해당\s*업체/.test(text))score-=8;if(/농수산물품질관리법|농수산물의\s*원산지|확인요령/.test(text))score-=5;return score;}
 async function inspect(row,cache,readDoc,fetchImpl=fetch){
- const fingerprint=JSON.stringify(['raw-food-v2',row.title,row.deadline,row.documents]);const old=cache[row.id];
+ const fingerprint=JSON.stringify(['raw-food-v3',row.title,row.deadline,row.documents]);const old=cache[row.id];
  if(old?.fingerprint===fingerprint&&Date.now()-old.checkedAt<4*3600000)return {...row,...old.result};
- const reports=[],clauses=[];let scope=row.scope,evidence=row.scopeEvidence;let delivery=null;
+ const reports=[],clauses=[];let scope=row.scope,evidence=row.scopeEvidence,best=-Infinity;let delivery=null;
  for(const d of row.documents){try{
   const response=await fetchImpl(d.url,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw Error('Document HTTP');const b=Buffer.from(await response.arrayBuffer());if(b.length>16e6)throw Error('Document size');
   const text=await readDoc(b,d.name,{ocr:false});if(text.trim().length<80)throw Error('Unreadable document');
   reports.push({name:d.name,url:d.url,status:'read',characters:text.length});
   const proof=excerpts(text,'수산물',110).concat(excerpts(text,'어패류',110));
-  if(scope==='attachment-required'&&proof.length){scope='attachment-confirmed';evidence={text:proof[0],source:d.url};}
+  if(row.scope==='attachment-required')for(const quote of proof){const score=proofScore(quote,d.name);if(score>=3&&score>best){best=score;scope='attachment-confirmed';evidence={text:quote,source:d.url};}}
   const conditionText=text.replace(/중[·ㆍ․\s]*소기업[·ㆍ․\s]*소상공인\s*및\s*장애인기업\s*확인요령/g,'중소기업 확인요령');
   for(const quote of excerpts(conditionText,'장애인기업',260))clauses.push({text:quote,source:d.url,name:d.name,review:'automatic-excerpt-not-eligibility-decision'});
   const address=text.replace(/[\x00-\x1f]/g,' ').match(/납\s*품\s*장\s*소\s*[:：\-]?\s*(?:[①-⑳\d.)\s]*)(부산광역시|울산광역시|경상남도|서울특별시|경기도|대구광역시|경상북도|전라남도|전라북도|충청남도|충청북도|인천광역시|대전광역시|광주광역시|강원특별자치도|제주특별자치도)[^\n\r]{0,120}/);
@@ -60,7 +61,7 @@ async function collect(key,previous,cache={},now=Date.now(),options={}){
  // Resume least recently reviewed candidates first, rather than starving rows beyond the batch.
  normalized.sort((a,b)=>(docs[a.id]?.checkedAt||0)-(docs[b.id]?.checkedAt||0));
  const reviewStart=Date.now();for(const n of normalized){if(missing.has(n.number))continue;
-  const fresh=docs[n.id]?.fingerprint===JSON.stringify(['raw-food-v2',n.title,n.deadline,n.documents])&&Date.now()-docs[n.id].checkedAt<4*3600000;
+  const fresh=docs[n.id]?.fingerprint===JSON.stringify(['raw-food-v3',n.title,n.deadline,n.documents])&&Date.now()-docs[n.id].checkedAt<4*3600000;
   if(!fresh&&(processed>=60||Date.now()-reviewStart>360000)){pending++;if(n.scope!=='attachment-required')checked.push(n);continue}
   checked.push(await inspect(n,docs,readDocument,options.documentFetch));if(!fresh)processed++;
  }
