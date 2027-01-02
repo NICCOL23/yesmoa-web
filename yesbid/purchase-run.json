@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
   "kind": "purchase",
-  "event": "workflow_dispatch",
-  "runId": "53225493044",
+  "event": "schedule",
+  "runId": "53271207476",
   "runAttempt": "1",
   "networkAttempt": "1",
-  "startedAt": "2027-01-02 09:51",
-  "finishedAt": "2027-01-02 09:52",
+  "startedAt": "2027-01-02 17:18",
+  "finishedAt": "2027-01-02 17:18",
   "status": "completed",
   "exitCode": 0,
   "count": 67,
   "collection": {
     "status": "completed",
-    "startedAt": "2027-01-02 09:51",
-    "checkedAt": "2027-01-02 09:51",
+    "startedAt": "2027-01-02 17:18",
+    "checkedAt": "2027-01-02 17:18",
     "searchCompleted": 30,
     "searchTotal": 30,
     "rechecked": 67,
     "recheckTotal": 67,
     "unverifiedCount": 0,
-    "apiCalls": 174,
+    "apiCalls": 97,
     "confirmedCount": 67,
-    "lastSuccessAt": "2027-01-02 09:51"
+    "lastSuccessAt": "2027-01-02 17:18"
   }
 }
