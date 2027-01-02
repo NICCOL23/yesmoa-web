@@ -26,8 +26,9 @@
     "lookups": 100,
     "unavailable": false,
     "errorCode": null,
-    "verified": 37,
-    "total": 67
+    "verified": 65,
+    "total": 67,
+    "preservedFromPublished": 28
   },
   "notices": [
     {
@@ -66,9 +67,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 종로구 대학로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01931589-000",
@@ -276,9 +277,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "전북특별자치도 전주시 덕진구 건지로",
+      "region": "전북",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01932234-000",
@@ -316,9 +317,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "전북특별자치도 전주시 완산구 천잠로",
+      "region": "전북",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01931521-000",
@@ -395,9 +396,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "세종특별자치시  장군면 대학길",
+      "region": "세종",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01926689-001",
@@ -434,9 +435,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 노원구 공릉로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01932073-000",
@@ -655,9 +656,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 관악구 관악로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01931008-000",
@@ -698,9 +699,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 관악구 관악로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01931020-000",
@@ -741,9 +742,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 관악구 관악로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01929856-000",
@@ -1231,9 +1232,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 동작구 흑석로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01925670-000",
@@ -1377,9 +1378,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 영등포구 의사당대로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01929386-000",
@@ -1421,9 +1422,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 동작구 흑석로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01929109-000",
@@ -1469,9 +1470,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 영등포구 의사당대로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01927358-000",
@@ -1513,9 +1514,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "대전광역시 유성구 대학로",
+      "region": "대전",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01929008-000",
@@ -1628,9 +1629,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 서대문구 연세로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01928459-000",
@@ -1707,9 +1708,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "충청남도 천안시 동남구 병천면 가전리",
+      "region": "충남",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01927989-000",
@@ -1832,9 +1833,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "인천광역시 부평구 주부토로",
+      "region": "인천",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01926074-000",
@@ -1875,9 +1876,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "대전광역시 유성구 대학로",
+      "region": "대전",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01925570-000",
@@ -1962,9 +1963,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "대구광역시 수성구 교학로",
+      "region": "대구",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01926879-000",
@@ -2002,9 +2003,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "충청남도 천안시 동남구 병천면 가전리",
+      "region": "충남",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01926661-000",
@@ -2041,9 +2042,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "충청남도 천안시 동남구 병천면 가전리",
+      "region": "충남",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01924869-001",
@@ -2127,9 +2128,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 영등포구 의사당대로",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01926516-000",
@@ -2213,9 +2214,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "대구광역시 달서구 성서공단로11길",
+      "region": "대구",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01906388-000",
@@ -2340,9 +2341,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "대전광역시 서구 혜천로",
+      "region": "대전",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01923253-000",
@@ -2383,9 +2384,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "서울특별시 중랑구 용마산로90길",
+      "region": "서울",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01924022-000",
@@ -2529,9 +2530,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "충청북도 청주시 서원구 충대로",
+      "region": "충북",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01919393-000",
@@ -2642,9 +2643,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "대전광역시 유성구 북유성대로488번길",
+      "region": "대전",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01920113-000",
@@ -2677,9 +2678,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "대구광역시 달서구 달구벌대로",
+      "region": "대구",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01917049-000",
@@ -2720,9 +2721,9 @@
       ],
       "documentsPossiblyTruncated": false,
       "restrictedToNamedSupplier": false,
-      "locationAddress": "",
-      "region": "",
-      "regionBasis": "unknown"
+      "locationAddress": "경상남도 창원시 의창구 창원대학로",
+      "region": "경남",
+      "regionBasis": "institution-address"
     },
     {
       "id": "R26BK01912045-000",
