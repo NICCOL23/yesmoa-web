@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-02 09:21",
+  "checkedAt": "2027-01-02 09:51",
   "recheckCursor": 0,
   "recheckedCount": 67,
   "verification": {
@@ -9,26 +9,25 @@
   },
   "collection": {
     "status": "completed",
-    "startedAt": "2027-01-02 09:21",
-    "checkedAt": "2027-01-02 09:21",
+    "startedAt": "2027-01-02 09:51",
+    "checkedAt": "2027-01-02 09:51",
     "searchCompleted": 30,
     "searchTotal": 30,
     "rechecked": 67,
     "recheckTotal": 67,
     "unverifiedCount": 0,
-    "apiCalls": 197,
+    "apiCalls": 174,
     "confirmedCount": 67
   },
   "location": {
-    "status": "pending",
-    "checkedAt": "2027-01-02 09:21",
-    "lastSuccessAt": "2027-01-02 09:21",
-    "lookups": 100,
+    "status": "partial",
+    "checkedAt": "2027-01-02 09:51",
+    "lastSuccessAt": "2027-01-02 09:51",
+    "lookups": 77,
     "unavailable": false,
     "errorCode": null,
     "verified": 65,
-    "total": 67,
-    "preservedFromPublished": 28
+    "total": 67
   },
   "notices": [
     {
