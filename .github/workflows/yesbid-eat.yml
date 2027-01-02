@@ -1,0 +1,68 @@
+name: YESBID eaT seafood collection
+'on':
+  workflow_dispatch:
+  schedule:
+    - cron: '7,17,27,37,47,57 23,0-9 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: yesbid-seafood-conditions
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: yesbid-notice-feed
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            yesbid-seafood/eat-cache.json
+            yesbid-seafood/condition-cache.json
+          key: seafood-eat-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: seafood-eat-v1-
+      - run: npm ci --prefix yesbid --ignore-scripts --no-audit --no-fund
+      - name: Verify eaT rules and preservation
+        run: node --test --test-isolation=none yesbid-seafood/eat-collector.test.cjs yesbid-seafood/attachment-conditions.test.cjs
+      - name: Collect official active seafood notices
+        id: collect
+        continue-on-error: true
+        run: node yesbid-seafood/eat-collector.cjs
+      - name: Inspect official participation and delivery attachments
+        id: conditions
+        if: steps.collect.outcome == 'success'
+        continue-on-error: true
+        run: node yesbid-seafood/condition-runner.cjs
+      - name: Publish separate eaT seafood data
+        if: always() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure')
+        shell: bash
+        run: |
+          git add -- yesbid-seafood/eat-status.json
+          if [ "${{ steps.collect.outcome }}" = "success" ]; then
+            git add -- yesbid-seafood/busan-open-quotes.json
+            if [ -f yesbid-seafood/condition-status.json ]; then git add -- yesbid-seafood/notices.json yesbid-seafood/condition-status.json; fi
+          fi
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh independent eaT seafood notices and attachment evidence'
+            git fetch origin yesbid-notice-feed
+            git rebase origin/yesbid-notice-feed
+            git push origin HEAD:yesbid-notice-feed
+          fi
+          node -e "const f=require('./yesbid-seafood/busan-open-quotes.json');if(f.run?.id!==process.env.GITHUB_RUN_ID||f.run?.event!==process.env.GITHUB_EVENT_NAME)process.exit(1);console.log(JSON.stringify({run:f.run,count:f.notices.length,checkedAt:f.checkedAt,coverage:f.coverage}));"
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            yesbid-seafood/eat-cache.json
+            yesbid-seafood/condition-cache.json
+          key: seafood-eat-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Require actual collection success
+        if: steps.collect.outcome != 'success' || steps.conditions.outcome == 'failure'
+        run: exit 1
