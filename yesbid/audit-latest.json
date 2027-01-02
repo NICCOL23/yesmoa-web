@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T13:05:34.287Z",
+  "checkedAt": "2027-01-02T03:37:40.718Z",
   "trigger": "schedule",
   "checks": [
     {
@@ -24,35 +24,34 @@
     }
   ],
   "errors": [
-    "schedule: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'failure'\n- 'success'\n",
-    "collection: failed",
+    "schedule: Scheduled collection is stale",
     "location: partial",
     "website: live 1280: page.waitForFunction: Timeout 75000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
   ],
   "collectionRun": {
     "url": "https://github.com/NICCOL23/yesmoa-web/actions/runs/53140363029",
     "status": "completed",
-    "conclusion": "failure",
+    "conclusion": "success",
     "createdAt": "2027-01-01T12:45:28Z"
   },
-  "feedCheckedAt": "2027-01-01 18:28",
+  "feedCheckedAt": "2027-01-02 09:51",
   "sections": {
     "schedule": {
       "status": "failed",
-      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'failure'\n- 'success'\n"
+      "error": "Scheduled collection is stale"
     },
     "collection": {
-      "status": "failed",
-      "checkedAt": "2027-01-01 21:47",
-      "lastSuccessAt": "2027-01-01 18:28",
-      "feedCheckedAt": "2027-01-01 18:28",
+      "status": "completed",
+      "checkedAt": "2027-01-02 09:51",
+      "lastSuccessAt": "2027-01-02 09:51",
+      "feedCheckedAt": "2027-01-02 09:51",
       "count": 67,
       "unverifiedCount": 0
     },
     "location": {
       "status": "partial",
-      "checkedAt": "2027-01-01 18:28",
-      "lastSuccessAt": "2027-01-01 18:28",
+      "checkedAt": "2027-01-02 09:51",
+      "lastSuccessAt": "2027-01-02 09:51",
       "lookups": 77,
       "unavailable": false,
       "errorCode": null,
@@ -64,5 +63,5 @@
       "error": "live 1280: page.waitForFunction: Timeout 75000ms exceeded.; live 390: page.waitForFunction: Timeout 75000ms exceeded."
     }
   },
-  "status": "failed"
+  "status": "partial"
 }
