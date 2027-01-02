@@ -1,8 +1,6 @@
 name: YESBID eaT seafood collection
 'on':
   workflow_dispatch:
-  schedule:
-    - cron: '3-53/10 23,0-9 * * *'
 permissions:
   contents: write
 concurrency:
