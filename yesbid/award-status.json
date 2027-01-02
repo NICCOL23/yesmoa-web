@@ -1,6 +1,5 @@
 {
-  "state": "collecting",
-  "checkedAt": "2027-01-01T13:00:02.657Z",
-  "reviewed": 54,
-  "total": 100
+  "state": "failed",
+  "attemptedAt": "2027-01-02T03:33:24.611Z",
+  "code": "API_HTTP_504"
 }
