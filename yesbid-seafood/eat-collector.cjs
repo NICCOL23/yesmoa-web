@@ -10,7 +10,7 @@ const deadline=n=>Date.parse((n.deadline||'').replace(' ','T')+':00+09:00');
 const active=(r,now)=>r.USE_YN!=='N'&&r.ETN_BID_STT_NM==='진행중'&&!/취소|철회|매각|폐기물|용역/.test(r.BID_NM||'')&&Date.parse(stamp(r.BID_END_DT).replace(' ','T')+':00+09:00')>now;
 const candidate=r=>/수산|농수|어패류|생선|해산물/.test(r.BID_NM||'')||(/식재료|식자재|부식|급식품|농공/.test(r.BID_NM||'')&&!/축산|육류|우유|가금|김치|쌀|양곡|공산품류/.test(r.BID_NM||''));
 function normalize(d,list,now){const r=d.ds_info?.[0];if(!r||r.ELCTRN_BID_NO!==list.ETN_BID_NO||!active({...list,...r,ETN_BID_STT_NM:r.ELCTRN_BID_STT_NM||list.ETN_BID_STT_NM},now))return null;
- const itemNames=(d.ds_itemList||[]).map(x=>x.MLFD_CLASS_NM||'').filter(Boolean);const proof=[r.BID_NM,...itemNames].join(' · ');if(!/수산|농수|어패류|생선|해산물/.test(proof))return null;
+ const itemNames=[...(d.ds_mainItemlist||[]).map(x=>x.MAIN_ITEM_NM||''),...(d.ds_itemList||[]).map(x=>x.MLFD_CLASS_NM||'')].filter(Boolean);const proof=[r.BID_NM,...itemNames].join(' · ');if(!/수산|농수|어패류|생선|해산물/.test(proof))return null;
  const amount=r.BGNG_PRC_RLS_YN==='Y'&&/^\d+(\.\d+)?$/.test(r.BGNG_PRC||'')?Number(r.BGNG_PRC):null;
  const method=r.TP_NM||'',kind=/업체.{0,10}(?:모집|선정|등록)/.test(r.BID_NM)?'supplier':/수의|견적/.test(method+' '+r.BID_NM)?'quote':'bid';
  const time=v=>/^\d{4}$/.test(v||'')?v.slice(0,2)+'시'+v.slice(2)+'분':'';
@@ -25,7 +25,7 @@ async function collect(previous,cache={},options={}){const now=options.now||Date
  const candidates=[...latest.values()].filter(r=>active(r,now)&&candidate(r));const existing=new Map((previous.notices||[]).map(n=>[n.id,n]));cache.details||={};
  candidates.sort((a,b)=>priority(a.DLVRY_PLACE||'')-priority(b.DLVRY_PLACE||'')||(cache.details[a.ETN_BID_NO]?.at||0)-(cache.details[b.ETN_BID_NO]?.at||0));
  const result=[],errors=[],pending=[];let processed=0;const start=Date.now();
- for(const r of candidates){const id=r.ETN_BID_NO,fp=hash([r.ETN_BID_ID,r.LAST_CHG_DT,r.BID_END_DT,r.STRPRCE,r.BID_NM]),old=existing.get(id),entry=cache.details[id];let n;
+ for(const r of candidates){const id=r.ETN_BID_NO,fp=hash(['eat-v2-main-items',r.ETN_BID_ID,r.LAST_CHG_DT,r.BID_END_DT,r.STRPRCE,r.BID_NM]),old=existing.get(id),entry=cache.details[id];let n;
   if(entry?.fingerprint===fp&&now-entry.at<3600000)n=entry.record;
   else if(processed>=(options.limit||100)||Date.now()-start>(options.budgetMs||300000)){pending.push(id);if(old&&deadline(old)>now)result.push(old);continue;}
   else{processed++;try{const d=await call('/nm/ep/600/selectBidDtl.do','ds_searchParam',{ELCTRN_BID_ID:r.ETN_BID_ID,ACT_TYPE:'',SUCBID_RSN:''});n=normalize(d,r,now);cache.details[id]={fingerprint:fp,at:now,record:n};}catch{errors.push(id);if(old&&deadline(old)>now)result.push(old);continue;}}
