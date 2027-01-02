@@ -1,9 +1,9 @@
 {
-  "at": "2027-01-02 11:07",
-  "runId": "53233616411",
-  "event": "workflow_dispatch",
+  "at": "2027-01-02 18:00",
+  "runId": "53275500971",
+  "event": "schedule",
   "attempt": "1",
   "status": "completed",
-  "lastSuccessAt": "2027-01-02 11:09",
+  "lastSuccessAt": "2027-01-02 18:03",
   "count": 30
 }

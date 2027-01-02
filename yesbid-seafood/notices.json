@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "domain": "seafood-supply-notices",
-  "checkedAt": "2027-01-02 11:09",
+  "checkedAt": "2027-01-02 18:03",
   "run": {
-    "id": "53233616411",
+    "id": "53275500971",
     "attempt": "1",
-    "event": "workflow_dispatch"
+    "event": "schedule"
   },
   "coverage": {
     "g2b": "completed",
@@ -24,10 +24,10 @@
     "total": 30
   },
   "review": {
-    "candidates": 44,
-    "documentsProcessed": 44,
+    "candidates": 43,
+    "documentsProcessed": 43,
     "pending": 0,
-    "unconfirmedScope": 14
+    "unconfirmedScope": 13
   },
   "notices": [
     {
@@ -82,7 +82,7 @@
       "contractMethod": "일반경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "2027 식자재 납품업체 입찰 공고문.hwp",
@@ -354,7 +354,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "2027 물품구매특수조건.hwp",
@@ -553,7 +553,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:01",
         "reports": [
           {
             "name": "서천군노인복지관_입찰공고_제2026-8호_재공고.pdf",
@@ -701,7 +701,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:01",
         "reports": [
           {
             "name": "1. 2027년 입찰 모집공고.hwp",
@@ -894,7 +894,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:01",
         "reports": [
           {
             "name": "1.보현요양원 입찰 공고문 26.12.24.hwp",
@@ -1146,7 +1146,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "2027년 식자재 납품업체 선정 입찰 (유의사항 및 관련서식).hwp",
@@ -1354,7 +1354,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:01",
         "reports": [
           {
             "name": "2027년 그린환경센터 구내식당 식재료 품목내역서.xlsx",
@@ -1618,7 +1618,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "계약특수조건_2027_재공고.docx",
@@ -1826,7 +1826,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:03",
         "reports": [
           {
             "name": "전자입찰 안내 공고(2027년도 경비함정 주부식 공급 단가계약).pdf",
@@ -2047,7 +2047,7 @@
         "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01920972&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
       },
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:01",
         "reports": [
           {
             "name": "안성시장애인복지관 2027 단가 견적표 (1).xlsx",
@@ -2269,7 +2269,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:03",
         "reports": [
           {
             "name": "2027년 제주소년원 학생급식 부식류 구매 입찰 공고(변환용).pdf",
@@ -2525,7 +2525,7 @@
       "contractMethod": "일반경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "행복재활원 식자재단가리스트 및 산출내역서 양식.xlsx",
@@ -2749,7 +2749,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "01. 2027 서울경찰청어린이집 식자재 납품업체 선정 공고.hwp",
@@ -2976,7 +2976,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "1. 관악경찰서경찰서어린이집식자재납품업체 선정 공고(2027).hwpx",
@@ -3198,7 +3198,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:03",
         "reports": [
           {
             "name": "1.2027년 상반기 식자재 입찰공고 2차 (1).pdf",
@@ -3422,7 +3422,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "2027년 주몽재활원 식자재납품업체 선정 공고서.hwp",
@@ -3634,7 +3634,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "1. 2027년 노아의집 식자재 납품입찰 공고문(긴급공고).pdf",
@@ -3886,7 +3886,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "로뎀나무_규격서.xlsx",
@@ -4102,7 +4102,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:01",
         "reports": [
           {
             "name": "2027년 경로식당 구매계약_특수조건_및_품목별_입찰단가표.hwp",
@@ -4335,7 +4335,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "2027년 입찰 재공고문.hwp",
@@ -4519,7 +4519,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "경북경찰청어린이집식자재납품업체_선정입찰참가신청서.hwp",
@@ -4729,7 +4729,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "첨부1. 강릉경찰서어린이집_식자재입찰공고문2026.pdf",
@@ -4920,7 +4920,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "첨부1. 삼척경찰서어린이집_식자재입찰공고문2027.hwp",
@@ -5131,7 +5131,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "1-1.대구경찰어린이집-2027년 식자재납품업체 선정공고(최종).hwpx",
@@ -5346,7 +5346,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "1. 입찰공고.hwpx",
@@ -5580,7 +5580,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:03",
         "reports": [
           {
             "name": "1. 입찰공고.hwpx",
@@ -5814,7 +5814,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:09",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "2027년_식자재_납품업체_공고문(우리들의집) (1) (1).hwp",
@@ -6042,7 +6042,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:01",
         "reports": [
           {
             "name": "2026. 12월 규격서22수정.xlsx",
@@ -6294,7 +6294,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "1-1. 평택남부경찰서어린이집 식자재납품업체선정 입찰공고서(2027).hwpx",
@@ -6528,7 +6528,7 @@
       "contractMethod": "제한경쟁",
       "bidMethod": "전자입찰",
       "documentReview": {
-        "checkedAt": "2027-01-02 11:08",
+        "checkedAt": "2027-01-02 18:02",
         "reports": [
           {
             "name": "1. 수원장안경찰서어린이식자재납품업체선정 입찰공고서.hwp",
@@ -6694,18 +6694,5 @@
         "version": "seafood-conditions-v1"
       }
     }
-  ],
-  "conditionsCheckedAt": "2027-01-02T07:44:38.086Z",
-  "conditionCollection": {
-    "at": "2027-01-02T07:44:38.086Z",
-    "run": {
-      "id": "53267835925",
-      "event": "workflow_dispatch"
-    },
-    "reviewed": 6,
-    "failed": 0,
-    "pending": 0,
-    "reused": 88,
-    "partial": 3
-  }
+  ]
 }
