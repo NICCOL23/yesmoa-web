@@ -21,7 +21,8 @@
     "lookups": 100,
     "unavailable": false,
     "errorCode": null,
-    "verified": 37,
-    "total": 67
+    "verified": 65,
+    "total": 67,
+    "preservedFromPublished": 28
   }
 }
