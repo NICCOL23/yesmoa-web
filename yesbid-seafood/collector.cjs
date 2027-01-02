@@ -50,12 +50,21 @@ async function collect(key,previous,cache={},now=Date.now(),options={}){
  const missing=new Set();for(const n of (previous.notices||[]).filter(n=>valid(n,now))){const exact=(await pages('getBidPblancListInfoThng02',{inqryDiv:2,bidNtceNo:n.number})).filter(x=>String(x.bidNtceNo)===n.number);if(!exact.length)missing.add(n.number);else raw.push(...exact);}
  const latest=new Map();for(const n of raw){if(!n.bidNtceNo)continue;const old=latest.get(n.bidNtceNo);if(!old||Number(n.bidNtceOrd)>=Number(old.bidNtceOrd))latest.set(n.bidNtceNo,n)}
  const normalized=[...latest.values()].map(n=>normalize(n,now)).filter(Boolean);
+ console.log('Seafood search completed: '+normalized.length+' open food candidates; '+(call.callsUsed?.()||0)+' API calls');
  let {readDocument}=options.readDocument?{readDocument:options.readDocument}:await import('../yesbid/disability-documents.mjs');
- const checked=[];let processed=0;for(const n of normalized){if(missing.has(n.number))continue;if(processed>=60){if(n.scope!=='attachment-required')checked.push(n);continue}checked.push(await inspect(n,cache.documents||(cache.documents={}),readDocument,options.documentFetch));processed++;}
+ const docs=cache.documents||(cache.documents={}),checked=[];let processed=0,pending=0;
+ // Resume least recently reviewed candidates first, rather than starving rows beyond the batch.
+ normalized.sort((a,b)=>(docs[a.id]?.checkedAt||0)-(docs[b.id]?.checkedAt||0));
+ const reviewStart=Date.now();for(const n of normalized){if(missing.has(n.number))continue;
+  const fresh=docs[n.id]?.fingerprint===JSON.stringify([n.title,n.deadline,n.documents])&&Date.now()-docs[n.id].checkedAt<4*3600000;
+  if(!fresh&&(processed>=60||Date.now()-reviewStart>360000)){pending++;if(n.scope!=='attachment-required')checked.push(n);continue}
+  checked.push(await inspect(n,docs,readDocument,options.documentFetch));if(!fresh)processed++;
+ }
+ console.log('Seafood original attachments: '+processed+' candidates reviewed; '+pending+' pending');
  const notices=checked.filter(n=>n.scope!=='attachment-required'&&valid(n,Date.now()));
  const location=await enrichRegions(notices,call,cache.regions||(cache.regions={}),now,Math.min(80,call.remaining?.()??80));
  notices.sort((a,b)=>Number(!['부산','울산','경남'].includes(a.region))-Number(!['부산','울산','경남'].includes(b.region))||a.deadline.localeCompare(b.deadline));
- return {schemaVersion:1,domain:'seafood-supply-notices',checkedAt:stamp(Date.now()),run:{id:process.env.GITHUB_RUN_ID||null,attempt:process.env.GITHUB_RUN_ATTEMPT||null,event:process.env.GITHUB_EVENT_NAME||'local'},coverage:{g2b:'completed',eat:'not-integrated',s2b:'not-integrated',regionalBoards:'route-links-only'},location,review:{candidates:normalized.length,documentsProcessed:processed,pending:normalized.length-processed,unconfirmedScope:checked.filter(n=>n.scope==='attachment-required').length},notices};
+ return {schemaVersion:1,domain:'seafood-supply-notices',checkedAt:stamp(Date.now()),run:{id:process.env.GITHUB_RUN_ID||null,attempt:process.env.GITHUB_RUN_ATTEMPT||null,event:process.env.GITHUB_EVENT_NAME||'local'},coverage:{g2b:'completed',eat:'not-integrated',s2b:'not-integrated',regionalBoards:'route-links-only'},location,review:{candidates:normalized.length,documentsProcessed:processed,pending,unconfirmedScope:checked.filter(n=>n.scope==='attachment-required').length},notices};
 }
 async function main(){const dir=__dirname,read=async(name,fallback)=>{try{return JSON.parse(await fs.readFile(path.join(dir,name),'utf8'))}catch{return fallback}};
  const previous=await read('notices.json',{schemaVersion:1,domain:'seafood-supply-notices',checkedAt:null,notices:[]}),cache=await read('cache.json',{}),status={at:stamp(Date.now()),runId:process.env.GITHUB_RUN_ID,event:process.env.GITHUB_EVENT_NAME,attempt:process.env.GITHUB_RUN_ATTEMPT,status:'failed',lastSuccessAt:previous.checkedAt};
