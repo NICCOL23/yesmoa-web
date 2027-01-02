@@ -4,6 +4,8 @@ const {client,apiDate}=require('./collector.cjs');
 const {classifyPurchase,validPurchase}=require('./purchase-rules.cjs');
 const {regionFromAddress}=require('./notice-policy.cjs');
 const {enrichRegions}=require('./institution-regions.cjs');
+const {seedPublishedRegions}=require('./preserve-regions.cjs');
+const publishedRegions=require('./institution-fallback.json');
 
 const {apiFetch:purchaseFetch}=require('./api-transport.cjs');
 
@@ -76,6 +78,7 @@ async function collect(key,previous,now=Date.now(),options={}){
  const missing=new Set(cp.unverified),completionNow=options.completionNow?options.completionNow():now;
  const notices=merge({notices:Array.from(unique.values())},cp.raw,completionNow).filter(n=>!missing.has(number(n)));
  let location={status:'not-checked',checkedAt:null,lastSuccessAt:null,lookups:0,verified:notices.filter(n=>n.region).length,total:notices.length};
+ if(options.regionCache)seedPublishedRegions(notices,options.regionCache,publishedRegions);
  if(options.regionCache)location=await enrichRegions(notices,options.regionCall||call,options.regionCache,completionNow);
  state.quarantined=Array.from(unique.values()).filter(n=>missing.has(number(n))&&validPurchase(n,completionNow)).map(n=>({...n,verificationStatus:'unverified',verificationCheckedAt:kst(completionNow)}));
  const collection={...progress('completed'),checkedAt:kst(completionNow),confirmedCount:notices.length};
